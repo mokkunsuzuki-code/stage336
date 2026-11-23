@@ -1,7 +1,7 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-11-22T05:46:14.345520+00:00",
+  "generated_at": "2026-11-23T06:32:29.666014+00:00",
   "mode": "safe-metadata-only",
   "item_count": 46,
   "items": [
@@ -690,17 +690,17 @@
       }
     },
     {
-      "id": "df3c21dd9a5ff893",
+      "id": "c23d673bfa50adb5",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Posterior Matching Distillation",
-      "summary": "Diffusion distillation accelerates image and video generation by compressing a pretrained teacher's iterative sampling process into a few network evaluations. Distribution-based methods achieve this by matching the student's output distribution to the teacher's. This matching is often driven by reverse-KL objectives, whose mode-seeking bias favors dominant teacher modes at the expense of diversity across samples. We introduce Posterior Matching Distillation (PMD), a new member of the distributio",
-      "published": "2026-11-19T18:59:57Z",
+      "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
+      "summary": "Deploying large language models (LLMs) in long-horizon and continual interactions requires maintaining reusable memory states for future inference, posing challenges for existing architectures. Standard Transformers accumulate layer-wise, token-level KV caches, incurring linear GPU memory growth and quadratic computational complexity as the context expands. In contrast, linear-time architectures compress history into fixed-size states, but struggle to retain fine-grained details. We introduce Me",
+      "published": "2026-11-20T18:51:29Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.CV"
+        "cs.CL"
       ],
-      "url": "https://arxiv.org/abs/2611.26629v1",
+      "url": "https://arxiv.org/abs/2611.27973v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -709,18 +709,134 @@
       }
     },
     {
-      "id": "1d5e0ccd4737506d",
+      "id": "81d5713812e6898b",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "RL Post-Training in Diffusion Transformers Is Activation Steering",
-      "summary": "Reinforcement learning (RL) post-training substantially improves the visual quality, text rendering, and compositional accuracy of diffusion transformers. Because capabilities such as rendering requested text or composing multiple objects are inherently prompt-dependent, a natural hypothesis is that improving them requires learning complex, input-dependent transformations. To isolate how much of these gains an input-independent shift explains, we probe each RL-tuned model with a deliberately sim",
-      "published": "2026-11-19T18:59:53Z",
+      "title": "Your Camera Can Hear You: Side-Channel Acoustic Eavesdropping via Android Camera2 Metadata",
+      "summary": "To prevent motion sensors from acting as covert microphones, Android 12+ caps SensorManager gyroscope and accelerometer rates at 200 Hz by default, requires HIGH_SAMPLING_RATE_SENSORS for higher rates, and throttles sensors back to 200 Hz when the microphone toggle is off. We show that Android's Camera2 subsystem bypasses these defenses. During an active Camera2 session, Camera HAL stabilization pipelines record high-rate gyroscope measurements and export them via vendor CaptureResult metadata. ",
+      "published": "2026-11-20T18:45:48Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2611.27964v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "4eb80990a0c2368a",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Explicational statistics: research for an AI age",
+      "summary": "AI is dramatically changing the statistical research landscape. I argue that production of a distinct category of statistical knowledge, which I refer to as explicational statistics, is actually becoming more valuable as AI increasingly automates other parts of the research process. I define explicational statistics, contextualize it in terms of other forms of statistical knowledge, and explain why I think the rise of AI makes it more valuable. I demonstrate my framework by first developing a ne",
+      "published": "2026-11-20T18:41:17Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "stat.OT",
+        "stat.AP",
+        "stat.ME"
+      ],
+      "url": "https://arxiv.org/abs/2611.27961v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "806c6f69554785bf",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Perceived Differences in Activity and Experience Between Developing Software With and Without AI",
+      "summary": "The fundamental changes in software engineering driven by generative AI will have profound effects not only on the number of available software engineering jobs but also on what software engineering itself looks like. As the career evolves, questions arise about what the skillset and interests of the next generation of software engineers will be and whether long-time engineers will continue to be attracted to the career. In this paper, we contribute to answering these questions by studying how s",
+      "published": "2026-11-20T18:18:55Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.SE"
+      ],
+      "url": "https://arxiv.org/abs/2611.27947v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "46d0f4557d97c716",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "A Coats-Based Formulation for Multiphase Reactive Transport Accounting for Aqueous Phase Disappearance",
+      "summary": "As part of the energy transition, underground hydrogen (H2) storage in porous media has emerged as an alternative solution for large-scale energy storage to salt caverns. Assessing the feasibility of such systems and ensuring their operation requires accurate modeling of the geochemical processes that may alter the composition of the stored gas. This results in a highly nonlinear coupled system of partial differential equations, ordinary differential equations, and algebraic constraints, calling",
+      "published": "2026-11-20T18:06:32Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.NA"
+      ],
+      "url": "https://arxiv.org/abs/2611.27930v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "efc7f7e5ef4060ba",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language Models",
+      "summary": "Neural network weights are usually treated as opaque artifacts of gradient descent. Recent work on weight space programming, however, suggests that large language models can inspect and rewrite another network's parameters directly. In this paper, we ask whether a general language model can turn a natural language backdoor specification into persistent, selective weight edits on its own, without gradient training, layer hints, external corpora, or a prescribed editing formula. Using DeepSeek Fla",
+      "published": "2026-11-20T17:57:44Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2611.27920v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d77a4f8c6c4fa549",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulation",
+      "summary": "Encrypted voice communication systems commonly protect call content but expose significant metadata, including the network identities of both parties, call timing, and traffic patterns. Simultaneously, advances in quantum computing threaten the asymmetric primitives underlying conventional key exchange, creating a harvest-now, decrypt-later risk for long-lived sensitive communications. Existing systems address at most one of these concerns: secure VoIP applications such as Signal and Wire rely o",
+      "published": "2026-11-20T17:47:48Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2611.27909v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "6ae0a7479bb54fc8",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "AnimalFarm: Auditing the Generation and Detection of Hateful Images Featuring Anthropomorphic Characters",
+      "summary": "Anthropomorphic non-human characters have long been used to convey hateful messages targeting human groups, from Nazi-era propaganda to recent AI-generated imagery on social media. However, the safety risks posed by such imagery remain largely unexplored. We thus conduct the first systematic study of hateful image generation and detection involving anthropomorphic non-human characters. We construct a benchmark from conservatively screened source scenes, covering five character types and three im",
+      "published": "2026-11-20T17:44:55Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CV",
-        "cs.LG"
+        "cs.CR"
       ],
-      "url": "https://arxiv.org/abs/2611.26627v1",
+      "url": "https://arxiv.org/abs/2611.27905v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -729,97 +845,17 @@
       }
     },
     {
-      "id": "9e5fbb271d1c148a",
+      "id": "a7c35ce5b7e85cdd",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
-      "summary": "Recent AI agents can generate playable games, but these games are not necessarily engaging. Mastery is a key source of engagement, yet designing for it requires extensive human play and tuning. We propose PlayCraft, an automated framework that uses a vision-based agent to play games and draws on its detailed play experience to revise them for mastery. Starting from an initial game, PlayCraft alternates between playing and crafting. In the playing stage, a player agent watches the game screen, us",
-      "published": "2026-11-19T18:59:34Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI",
-        "cs.CV"
-      ],
-      "url": "https://arxiv.org/abs/2611.26624v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "6d23d3c86fdabf97",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management and Layer-Wise Streaming",
-      "summary": "Hybrid architectures have become mainstream among open-weight language models. Their global-attention and bounded-state layers maintain heterogeneous caches whose demands vary with context length and concurrency. We present TideCache, a serving system on CPU--GPU superchips with three components for allocating GPU memory among caches and managing their residency across GPU and host memory. The Transparent Cache Pool redistributes physical pages among cache components behind fixed virtual address",
-      "published": "2026-11-19T18:58:31Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.DC",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2611.26619v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "80385527e375805d",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Bridging the Discovery Gap in Solid Dataspaces with a Semantic Data Catalog",
-      "summary": "Dataspaces are an emerging concept to enable secure and controlled data sharing between multiple stakeholders. However, most existing dataspace architectures, such as those based on the concepts of IDSA (International Data Spaces Association) and Gaia-X, are heavily concept-driven and require significant effort to implement, making it difficult to quickly build a functional dataspace. Solid (Social Linked Data) offers a compelling alternative by providing a lighter and more practical approach. H",
-      "published": "2026-11-19T18:57:17Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.DB"
-      ],
-      "url": "https://arxiv.org/abs/2611.26611v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f5c126eed0b33c25",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research",
-      "summary": "LLM-based agents are becoming increasingly capable at discovering, validating and patching vulnerabilities in real software, and vendors and researchers report that this is already changing how vulnerabilities are found and fixed. These claims, however, are scattered across papers, vendor reports and disclosures and are rarely comparable. We introduce a framework that rates these capabilities on an autonomy scale modeled on the levels of driving automation, and qualifies each claim by its correc",
-      "published": "2026-11-19T18:54:19Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR",
-        "cs.AI",
-        "cs.SE"
-      ],
-      "url": "https://arxiv.org/abs/2611.26601v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "dfb5af51313e373e",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
-      "summary": "Code2Video uses agent-authored 3D proxies to guide video generation, enabling explicit control over structure and dynamics. However, how to construct proxies and prompts for optimal downstream quality remains underexplored, as do the capabilities and limitations of this paradigm. Through controlled experiments and blinded human evaluation, we study proxy granularity, physics simulation, and prompting. The results reveal task-dependent trade-offs: coarse proxies favor natural motion, while medium",
-      "published": "2026-11-19T18:51:58Z",
+      "title": "QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers",
+      "summary": "Streaming visual geometry transformers retain historical key-value (KV) states as cross-view geometric memory, but growing caches constrain long-sequence inference. We systematically characterize KV quantization in streaming geometry and uncover two linked challenges: Nonuniform Geometric Sensitivity and Cache-Geometry Mismatch. Quantization sensitivity varies across precision choices and cache locations, while perturbed retrieval changes geometry-head inputs and propagates through subsequent pr",
+      "published": "2026-11-20T17:38:48Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CV"
       ],
-      "url": "https://arxiv.org/abs/2611.26595v1",
+      "url": "https://arxiv.org/abs/2611.27901v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -828,61 +864,18 @@
       }
     },
     {
-      "id": "de4d23a10be8dd0d",
+      "id": "78deb50810958126",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification under Correlated Reasoning",
-      "summary": "Self-consistency certification treats repeated sampling from a language model as sequential evidence accumulation and stops when an anytime-valid e-process crosses a threshold, guaranteeing finite-sample Type I error control by Ville's inequality. Prior constructions assume sampled rollouts are conditionally independent. We show this assumption fails in practice: reasoning streams are positively correlated through shared reasoning prefixes or across-prompt heterogeneity, changing not merely cert",
-      "published": "2026-11-19T18:47:51Z",
+      "title": "The Dual-Tier Sentiment Framework: Scalable Multimodal UX Attribution in Web Search",
+      "summary": "Sustaining user experience (UX) quality in large-scale web search requires scalable evaluation. Traditional surveys are slow and bottleneck rapid A/B testing, while automated metrics often lack the granularity to diagnose visual-spatial UX anomalies. To address this, we introduce the Dual-Tier Sentiment Framework, a novel industrial architecture for automated UX attribution. Tier 1 (Macro System) acts as a scalable user sentiment regression detector, utilizing a fine-tuned encoder-decoder LLM (b",
+      "published": "2026-11-20T17:38:26Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "stat.ME",
         "cs.AI",
         "cs.LG"
       ],
-      "url": "https://arxiv.org/abs/2611.26592v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "2fd846186f1bf489",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Which black hole modes ring freely? Horizon regularity, the forced ringdown transient, and GW250114",
-      "summary": "The quasinormal modes (QNMs) of a black hole are defined by keeping only ingoing waves at the horizon. We ask what horizon regularity requires of the outgoing waves this condition discards. For a scalar-like perturbation, bounded first derivatives in a frame regular at the future horizon rule out outgoing waves that decay more slowly than the surface gravity $κ$, and smoothness singles out a ladder of frequencies, $ω=mΩ_{\\rm H}-ijκ$ with $j=1,2,\\dots$ and $Ω_{\\rm H}$ the horizon angular velocity",
-      "published": "2026-11-19T18:47:24Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "gr-qc",
-        "astro-ph.HE",
-        "hep-th"
-      ],
-      "url": "https://arxiv.org/abs/2611.26591v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "6220890db128fa48",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Verify the Verifier: Specification-Grounded LLM Cross-Checking for Bugs That Escape UVM Scoreboards",
-      "summary": "A passing UVM regression shows the design agrees with the reference model on what the scoreboard checks, not that it meets the specification. Bugs that pass every test yet violate the specification, termed scoreboard escapes, survive mature testbenches. We present Verify the Verifier, to our knowledge the first framework whose LLM-based Anomaly Cross-Checker examines a passing regression's traces against the specification. Of 564 bugs inserted into four OpenTitan IPs, 68 are candidate scoreboard",
-      "published": "2026-11-19T18:45:54Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.SE",
-        "cs.AI",
-        "cs.AR"
-      ],
-      "url": "https://arxiv.org/abs/2611.26588v1",
+      "url": "https://arxiv.org/abs/2611.27899v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
