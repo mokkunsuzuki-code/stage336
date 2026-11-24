@@ -1,9 +1,9 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-11-23T06:32:29.666014+00:00",
+  "generated_at": "2026-11-24T09:01:22.289211+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 46,
+  "item_count": 37,
   "items": [
     {
       "id": "d3ce68776d14e24f",
@@ -367,6 +367,63 @@
       }
     },
     {
+      "id": "04630ce09713ccab",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[isomorphic-git] isomorphic-git allows unbounded memory allocation from attacker-controlled delta target size (DoS)",
+      "summary": "",
+      "published": "2026-11-23T21:07:02.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-9x82-4j54-863h",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "ff36a8502a03eff5",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[i18next] i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS)",
+      "summary": "",
+      "published": "2026-11-23T20:53:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-6jcc-5g8w-32mx",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "ce7628b2a18ebca3",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[xo-server] Xen Orchestra: Empty-object login token",
+      "summary": "",
+      "published": "2026-11-23T17:29:29.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-2r3w-c2vx-fv5g",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
       "id": "292f4e579dabd8e9",
       "source": "github-advisory-npm",
       "category": "software-advisory",
@@ -644,238 +701,6 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-pc58-hwjq-p385",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "13cbae2cc9d57550",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[next] Next.js: Cross-user cache disclosure and poisoning in Next.js use cache with binary arguments",
-      "summary": "",
-      "published": "2026-11-19T22:20:11.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-rhh4-g77r-r9qj",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "7965bba4e4d8d27b",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[next] Next.js: Cache poisoning of shared fallback shells in Cache Components via request-supplied placeholder route params",
-      "summary": "",
-      "published": "2026-11-19T22:18:08.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-vvgp-ww4w-46vf",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c23d673bfa50adb5",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
-      "summary": "Deploying large language models (LLMs) in long-horizon and continual interactions requires maintaining reusable memory states for future inference, posing challenges for existing architectures. Standard Transformers accumulate layer-wise, token-level KV caches, incurring linear GPU memory growth and quadratic computational complexity as the context expands. In contrast, linear-time architectures compress history into fixed-size states, but struggle to retain fine-grained details. We introduce Me",
-      "published": "2026-11-20T18:51:29Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2611.27973v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "81d5713812e6898b",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Your Camera Can Hear You: Side-Channel Acoustic Eavesdropping via Android Camera2 Metadata",
-      "summary": "To prevent motion sensors from acting as covert microphones, Android 12+ caps SensorManager gyroscope and accelerometer rates at 200 Hz by default, requires HIGH_SAMPLING_RATE_SENSORS for higher rates, and throttles sensors back to 200 Hz when the microphone toggle is off. We show that Android's Camera2 subsystem bypasses these defenses. During an active Camera2 session, Camera HAL stabilization pipelines record high-rate gyroscope measurements and export them via vendor CaptureResult metadata. ",
-      "published": "2026-11-20T18:45:48Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR"
-      ],
-      "url": "https://arxiv.org/abs/2611.27964v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4eb80990a0c2368a",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Explicational statistics: research for an AI age",
-      "summary": "AI is dramatically changing the statistical research landscape. I argue that production of a distinct category of statistical knowledge, which I refer to as explicational statistics, is actually becoming more valuable as AI increasingly automates other parts of the research process. I define explicational statistics, contextualize it in terms of other forms of statistical knowledge, and explain why I think the rise of AI makes it more valuable. I demonstrate my framework by first developing a ne",
-      "published": "2026-11-20T18:41:17Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "stat.OT",
-        "stat.AP",
-        "stat.ME"
-      ],
-      "url": "https://arxiv.org/abs/2611.27961v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "806c6f69554785bf",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Perceived Differences in Activity and Experience Between Developing Software With and Without AI",
-      "summary": "The fundamental changes in software engineering driven by generative AI will have profound effects not only on the number of available software engineering jobs but also on what software engineering itself looks like. As the career evolves, questions arise about what the skillset and interests of the next generation of software engineers will be and whether long-time engineers will continue to be attracted to the career. In this paper, we contribute to answering these questions by studying how s",
-      "published": "2026-11-20T18:18:55Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.SE"
-      ],
-      "url": "https://arxiv.org/abs/2611.27947v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "46d0f4557d97c716",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "A Coats-Based Formulation for Multiphase Reactive Transport Accounting for Aqueous Phase Disappearance",
-      "summary": "As part of the energy transition, underground hydrogen (H2) storage in porous media has emerged as an alternative solution for large-scale energy storage to salt caverns. Assessing the feasibility of such systems and ensuring their operation requires accurate modeling of the geochemical processes that may alter the composition of the stored gas. This results in a highly nonlinear coupled system of partial differential equations, ordinary differential equations, and algebraic constraints, calling",
-      "published": "2026-11-20T18:06:32Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "math.NA"
-      ],
-      "url": "https://arxiv.org/abs/2611.27930v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "efc7f7e5ef4060ba",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language Models",
-      "summary": "Neural network weights are usually treated as opaque artifacts of gradient descent. Recent work on weight space programming, however, suggests that large language models can inspect and rewrite another network's parameters directly. In this paper, we ask whether a general language model can turn a natural language backdoor specification into persistent, selective weight edits on its own, without gradient training, layer hints, external corpora, or a prescribed editing formula. Using DeepSeek Fla",
-      "published": "2026-11-20T17:57:44Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR"
-      ],
-      "url": "https://arxiv.org/abs/2611.27920v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "d77a4f8c6c4fa549",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulation",
-      "summary": "Encrypted voice communication systems commonly protect call content but expose significant metadata, including the network identities of both parties, call timing, and traffic patterns. Simultaneously, advances in quantum computing threaten the asymmetric primitives underlying conventional key exchange, creating a harvest-now, decrypt-later risk for long-lived sensitive communications. Existing systems address at most one of these concerns: secure VoIP applications such as Signal and Wire rely o",
-      "published": "2026-11-20T17:47:48Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR"
-      ],
-      "url": "https://arxiv.org/abs/2611.27909v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "6ae0a7479bb54fc8",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "AnimalFarm: Auditing the Generation and Detection of Hateful Images Featuring Anthropomorphic Characters",
-      "summary": "Anthropomorphic non-human characters have long been used to convey hateful messages targeting human groups, from Nazi-era propaganda to recent AI-generated imagery on social media. However, the safety risks posed by such imagery remain largely unexplored. We thus conduct the first systematic study of hateful image generation and detection involving anthropomorphic non-human characters. We construct a benchmark from conservatively screened source scenes, covering five character types and three im",
-      "published": "2026-11-20T17:44:55Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV",
-        "cs.CR"
-      ],
-      "url": "https://arxiv.org/abs/2611.27905v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a7c35ce5b7e85cdd",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers",
-      "summary": "Streaming visual geometry transformers retain historical key-value (KV) states as cross-view geometric memory, but growing caches constrain long-sequence inference. We systematically characterize KV quantization in streaming geometry and uncover two linked challenges: Nonuniform Geometric Sensitivity and Cache-Geometry Mismatch. Quantization sensitivity varies across precision choices and cache locations, while perturbed retrieval changes geometry-head inputs and propagates through subsequent pr",
-      "published": "2026-11-20T17:38:48Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV"
-      ],
-      "url": "https://arxiv.org/abs/2611.27901v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "78deb50810958126",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "The Dual-Tier Sentiment Framework: Scalable Multimodal UX Attribution in Web Search",
-      "summary": "Sustaining user experience (UX) quality in large-scale web search requires scalable evaluation. Traditional surveys are slow and bottleneck rapid A/B testing, while automated metrics often lack the granularity to diagnose visual-spatial UX anomalies. To address this, we introduce the Dual-Tier Sentiment Framework, a novel industrial architecture for automated UX attribution. Tier 1 (Macro System) acts as a scalable user sentiment regression detector, utilizing a fine-tuned encoder-decoder LLM (b",
-      "published": "2026-11-20T17:38:26Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2611.27899v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
