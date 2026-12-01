@@ -1,10 +1,181 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-11-30T07:01:47.149060+00:00",
+  "generated_at": "2026-12-01T15:00:12.888488+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 48,
+  "item_count": 45,
   "items": [
+    {
+      "id": "b9ca92bb85346733",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+      "summary": "",
+      "published": "2026-12-01T00:49:36.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "da8a249c2180d252",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
+      "summary": "",
+      "published": "2026-12-01T00:47:36.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "af3a244577ae169c",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
+      "summary": "",
+      "published": "2026-12-01T00:41:55.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "50fe8858606f9e4f",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
+      "summary": "",
+      "published": "2026-12-01T00:39:56.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-8xwq-xv2x-853r",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "e293e20c97e75c4d",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items",
+      "summary": "",
+      "published": "2026-12-01T00:37:12.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "fb621a3be9f5ea71",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[tables] PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+      "summary": "",
+      "published": "2026-11-30T21:47:58.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d8077c050a663c13",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[jupyter-mcp-server] Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
+      "summary": "",
+      "published": "2026-11-30T20:39:44.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "2017f4fd510b47e2",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[brotlipy] Integer overflow in the bundled Brotli C library",
+      "summary": "",
+      "published": "2022-05-24T17:28:21.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5v8v-66v8-mwm7",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "9b1faae484e9eb49",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[brotlicffi] Integer overflow in the bundled Brotli C library",
+      "summary": "",
+      "published": "2022-05-24T17:28:21.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5v8v-66v8-mwm7",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "54cb2ad1aa71a5e8",
       "source": "github-advisory-pip",
@@ -196,188 +367,17 @@
       }
     },
     {
-      "id": "fa0cc5c894fc8423",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[jupyter-mcp-server] Jupyter MCP Server: Browser DNS rebinding can hijack the Jupyter backend through management routes",
-      "summary": "",
-      "published": "2026-11-20T00:12:51.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-9x8x-crjq-g64h",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "b0ade91a4323fa65",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[jupyter-mcp-server] Jupyter MCP Server: Unauthenticated management routes can hijack the Jupyter backend in standalone HTTP mode",
-      "summary": "",
-      "published": "2026-11-20T00:12:14.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-24pw-rf5p-mgp7",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "787b798db0536110",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[flyto-core] Flyto2 Core: SSRF guard bypass via DNS rebinding (validate_url_ssrf resolves-then-connects without pinning)",
-      "summary": "",
-      "published": "2026-11-20T00:11:24.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6pm8-6f34-9v3g",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "fec2a4aaa1cee4ee",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[flyto-core] Flyto2 Core: http.paginate follows server-supplied next-page URLs (Link header / cursor) without SSRF revalidation",
-      "summary": "",
-      "published": "2026-11-20T00:10:14.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-2mr3-rxrq-238c",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a4376c2314b8b3dc",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[flyto-core] Flyto2 Core: SSRF guard validates the resolved IP but connects by hostname, allowing DNS-rebinding TOCTOU",
-      "summary": "",
-      "published": "2026-11-20T00:09:23.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-pfg2-w999-497v",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4c57356dc0348bad",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[flyto-core] Flyto2 Core: Arbitrary file write via unguarded data.*/file.* modules (incomplete fix of CVE-2026-67429)",
-      "summary": "",
-      "published": "2026-11-20T00:09:02.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-p34x-fmph-9fjx",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "e4e4e4d5f4049685",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[django-docutils] django-docutils unsafe Docutils defaults allow local file disclosure, SSRF, and stored XSS",
-      "summary": "",
-      "published": "2026-11-20T00:08:12.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-86mf-q4h5-69gp",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "2c06c548eb0ccdae",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[nltk] NLTK: ZIP package extraction follows in-root hardlinks and overwrites files outside the NLTK data root",
-      "summary": "",
-      "published": "2026-11-19T23:59:15.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-wr3g-j6qj-xpgh",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "526f0c8c3b796750",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[nltk] NLTK: AllowlistUnpickler does not deny numpy submodule-local file-I/O sinks",
-      "summary": "",
-      "published": "2026-11-19T23:58:53.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-c59x-vh6j-3w8v",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "6e1c7e07184f57d9",
+      "id": "4d0c604fe8bb47ee",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@waline/client] @waline/client vulnerable to stored XSS through unsanitized comment edit previews",
+      "title": "[cross-spawn] cross-spawn: Command injection on Windows when spawning batch files",
       "summary": "",
-      "published": "2026-11-25T15:26:23.000Z",
+      "published": "2026-12-01T02:58:48.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-crj3-q72p-ggqm",
+      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -386,17 +386,17 @@
       }
     },
     {
-      "id": "47952027da6e9d79",
+      "id": "a87e5021f3885ac3",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[ruflo] ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose deployments",
+      "title": "[engine.io] Socket.IO: Engine.IO DoS via unhandled upgrade error",
       "summary": "",
-      "published": "2026-11-24T21:01:10.000Z",
+      "published": "2026-12-01T02:56:43.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-c4hm-4h84-2cf3",
+      "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -405,17 +405,17 @@
       }
     },
     {
-      "id": "04630ce09713ccab",
+      "id": "a75e0dba7504edaa",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[isomorphic-git] isomorphic-git allows unbounded memory allocation from attacker-controlled delta target size (DoS)",
+      "title": "[react-router] React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
       "summary": "",
-      "published": "2026-11-23T21:07:02.000Z",
+      "published": "2026-12-01T02:39:03.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-9x82-4j54-863h",
+      "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -424,17 +424,17 @@
       }
     },
     {
-      "id": "ff36a8502a03eff5",
+      "id": "c9e9efb2ca3177db",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[i18next] i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS)",
+      "title": "[react-router] React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
       "summary": "",
-      "published": "2026-11-23T20:53:00.000Z",
+      "published": "2026-12-01T02:36:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-6jcc-5g8w-32mx",
+      "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -443,17 +443,17 @@
       }
     },
     {
-      "id": "ce7628b2a18ebca3",
+      "id": "aec2c1486ff938c9",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[xo-server] Xen Orchestra: Empty-object login token",
+      "title": "[react-router] React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
       "summary": "",
-      "published": "2026-11-23T17:29:29.000Z",
+      "published": "2026-12-01T02:31:25.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-2r3w-c2vx-fv5g",
+      "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -462,17 +462,17 @@
       }
     },
     {
-      "id": "292f4e579dabd8e9",
+      "id": "77ecb26bf9f2e813",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@tmlmobilidade/utils] @tmlmobilidade/utils has prototype pollution in its setValueAtPath",
+      "title": "[glob] Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
       "summary": "",
-      "published": "2026-05-18T17:07:04.000Z",
+      "published": "2026-12-01T01:39:39.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-cmxg-94mg-jq94",
+      "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -481,17 +481,17 @@
       }
     },
     {
-      "id": "d0e556245110ae55",
+      "id": "4584ec4c7c02d3f7",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@budibase/server] Budibase: Unauthenticated global-admin & database creation via tenant-confusion bypass of the one-time init guard (`POST /api/global/users/init`)",
+      "title": "[vite-plus] Vite+: Shell Command Injection via an Unvalidated Registry Version String",
       "summary": "",
-      "published": "2026-11-20T23:50:01.000Z",
+      "published": "2026-12-01T01:35:46.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-25qc-m4pw-2w8r",
+      "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -500,17 +500,17 @@
       }
     },
     {
-      "id": "c12e569801a3c0f4",
+      "id": "d4efca09a80f393b",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@budibase/server] Budibase: Cross-privilege Stored XSS in the Budibase Builder via broken HTML-escaping in `jsonFormatter.format()` rendered through `{@html}` in the CSP-less Buil",
+      "title": "[vite-plus] Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
       "summary": "",
-      "published": "2026-11-20T23:49:47.000Z",
+      "published": "2026-12-01T01:31:44.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-r2q3-7m4h-63qg",
+      "url": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -519,17 +519,17 @@
       }
     },
     {
-      "id": "386a3f0047dca66f",
+      "id": "c56ce4d09567ffd7",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[aedes] Aedes has Uncaught Exception and Uncontrolled Resource Consumption",
+      "title": "[@pinepaper.studio/mcp-server] PinePaper MCP: Server-side request forgery in URL fetching",
       "summary": "",
-      "published": "2026-11-20T23:32:35.000Z",
+      "published": "2026-12-01T01:14:38.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-xxqp-5qx8-gj5q",
+      "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -538,17 +538,17 @@
       }
     },
     {
-      "id": "57a150cadec2b224",
+      "id": "8a82756c7733b9d7",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[storyblok-backup] storyblok-backup: Stored path traversal via unsanitized Storyblok component names in backup output",
+      "title": "[@zereight/mcp-gitlab] @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
       "summary": "",
-      "published": "2026-11-20T14:55:18.000Z",
+      "published": "2026-12-01T00:53:25.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-vcx7-pfrh-mcfg",
+      "url": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -557,17 +557,17 @@
       }
     },
     {
-      "id": "d7bf3b250c7cbd91",
+      "id": "9aa4c7d0c2f5882d",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[js-toml] js-toml allows uncontrolled recursion in `load()` leading `RangeError` (stack exhaustion) on deeply nested input",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
       "summary": "",
-      "published": "2026-11-20T14:40:45.000Z",
+      "published": "2026-12-01T00:49:36.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-3g82-77xr-68x5",
+      "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -576,17 +576,17 @@
       }
     },
     {
-      "id": "24aa175a2813c872",
+      "id": "e7d7454ee1286b52",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@appium/storage-plugin] appium allows unauthenticated arbitrary file/directory deletion in @appium/storage-plugin",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
       "summary": "",
-      "published": "2026-11-20T14:34:30.000Z",
+      "published": "2026-12-01T00:47:36.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-jwgx-mp9m-jwcr",
+      "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -595,17 +595,17 @@
       }
     },
     {
-      "id": "8fc1bb03785ea86e",
+      "id": "bdc617cfa5b467ec",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[ep_etherpad-lite] Etherpad: Pre-auth arbitrary file read",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
       "summary": "",
-      "published": "2026-11-20T00:23:45.000Z",
+      "published": "2026-12-01T00:41:55.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-mc8w-wjhw-45x5",
+      "url": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -614,17 +614,17 @@
       }
     },
     {
-      "id": "68a28998d00ba581",
+      "id": "f236b3e204e08bf0",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[codewhale] CodeWhale: exec_shell parallel-readonly classifier auto-approves fd/rg/git grep exec flags enabling silent RCE",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
       "summary": "",
-      "published": "2026-11-19T22:48:14.000Z",
+      "published": "2026-12-01T00:39:56.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-3mgh-93r5-r7jf",
+      "url": "https://github.com/advisories/GHSA-8xwq-xv2x-853r",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -633,17 +633,17 @@
       }
     },
     {
-      "id": "ee77e7847e00a835",
+      "id": "09c1afae3cac3b61",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[codewhale] CodeWhale: Automation auto_approve defaults to true, bypassing the task-path hardening fix for silent recurring agent execution",
+      "title": "[codebase-memory-mcp] codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items",
       "summary": "",
-      "published": "2026-11-19T22:47:33.000Z",
+      "published": "2026-12-01T00:37:12.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-8hp3-xxrg-v9c8",
+      "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -652,17 +652,17 @@
       }
     },
     {
-      "id": "16655c92c7adc45a",
+      "id": "c72c44742116b22a",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@bitcoin-js/tiny-secp256k1-asmjs] tiny-secp256k1: Stale buffer after ignored wasm failure accepts invalid infinity tweak",
+      "title": "[powershell-mcp] PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
       "summary": "",
-      "published": "2026-11-19T22:43:45.000Z",
+      "published": "2026-11-30T20:47:44.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-hj9c-qx2w-g7mh",
+      "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -671,157 +671,21 @@
       }
     },
     {
-      "id": "e20a3ac130ee7e8f",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[tiny-secp256k1] tiny-secp256k1: Stale buffer after ignored wasm failure accepts invalid infinity tweak",
-      "summary": "",
-      "published": "2026-11-19T22:43:45.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-hj9c-qx2w-g7mh",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4cb9c6d32202fb7f",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[next] Next.js: SVG rejection bypass in the image optimization",
-      "summary": "",
-      "published": "2026-11-19T22:23:06.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-7qx7-33qx-rqx2",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "98644be3c1c057bd",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[next] Next.js: HttpOnly cookie exposure through internal response header on Next.js Edge runtime routes",
-      "summary": "",
-      "published": "2026-11-19T22:23:21.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-f3mh-rxg3-f5g2",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "ebf99576ed91f862",
+      "id": "b639d5ae07f677e6",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observatio",
-      "published": "2026-11-27T18:59:52Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI",
-        "cs.RO"
-      ],
-      "url": "https://arxiv.org/abs/2611.37955v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "949c676802c667e7",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Agnostic Online Learning with Reliable Abstention",
-      "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows which rounds are adversarial, but may abstain without penalty on adversarial injections. The learner's goal is to make few total misclassifications and few abstentions on i.i.d. instances. This model lies between classical statistical learning, governed by the",
-      "published": "2026-11-27T18:59:02Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "stat.ML",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2611.37947v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "0911c4404ff5ba12",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are ha",
-      "published": "2026-11-27T18:57:10Z",
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show that a strict complexity separation emerges once the optimization framework aligns with the matrix s",
+      "published": "2026-11-30T18:59:37Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.LG",
         "cs.AI",
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2611.37936v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "35f582b627313637",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes",
-      "summary": "Energy transfer from an electron spin to vibrations of the surrounding crystal (phonons) limits how long a molecular qubit can retain quantum information. Over five weeks, a team of supervised agents tested ways to slow this loss at room temperature. A discovery agent proposed chemical changes and predicted how each would affect spin relaxation. Specialist agents calculated crystal and electronic structures and modeled spin relaxation times. The discovery agent used their results to choose the n",
-      "published": "2026-11-27T18:54:23Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "quant-ph",
-        "physics.chem-ph"
-      ],
-      "url": "https://arxiv.org/abs/2611.37922v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f383e4aee6635814",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
-      "summary": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness. In this work, we investigate whether model failure modes can be reshaped so that, when defenses fail, they preferentially produce reduced-acti",
-      "published": "2026-11-27T18:52:43Z",
-      "impact_scope": "metadata-only",
-      "tags": [
         "cs.CL",
-        "cs.AI",
-        "cs.LG"
+        "math.OC",
+        "stat.ML"
       ],
-      "url": "https://arxiv.org/abs/2611.37917v1",
+      "url": "https://arxiv.org/abs/2611.41906v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -830,94 +694,173 @@
       }
     },
     {
-      "id": "1f4fe8148a31f645",
+      "id": "8529eb080ddc3ee3",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
-      "summary": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on",
-      "published": "2026-11-27T18:48:28Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2611.37906v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "1f94a651485ac1a7",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "A counterexample to the conjecture on single-chain Newton polytopes of Postnikov-Stanley polynomials",
-      "summary": "The Postnikov-Stanley polynomial $D_u^w$ of two permutations $u \\le w$ in the Bruhat order on $S_n$ is a weighted sum over the saturated chains from $u$ to $w$; it has a single-chain Newton polytope (SCNP) if one chain already yields all of its monomials. An, Tung, and Zhang conjectured that for a given $w \\in S_n$, there is a polynomial $D_u^w$ without SCNP if and only if $w$ contains the pattern 4231, and likewise for $u$ and the pattern 1324. We show that the conjecture fails at $n=6$: for $u",
-      "published": "2026-11-27T18:46:49Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "math.CO"
-      ],
-      "url": "https://arxiv.org/abs/2611.37903v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "68df54cc5616c2f1",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
-      "summary": "Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay. Pun translation is a hard testbed for creative generation, requiring reconstruction of ambiguity and wordplay, where literal but unfunny outputs can still score highly under current evaluation paradigms. We introduce an annotated English-French pun test collection and a location-based measure to evaluate the p",
-      "published": "2026-11-27T18:35:21Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2611.37881v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "324d1f798b5b6fa9",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Multimessenger probes of the galactic to extragalactic cosmic-ray transition",
-      "summary": "The transition energy between Galactic and extragalactic cosmic rays remains an open question.Thanks to the new generation of experiments, observational windows are opening in PeV energies in neutrinos (IceCube, GVD and KM3NeT) and gamma rays (HAWC, LHAASO), complementing CR measurements in this energy range. This expanded dataset provides a more comprehensive framework for investigating the origins of CRs. This study seeks to estimate the contribution of extragalactic cosmic rays interacting in",
-      "published": "2026-11-27T18:31:34Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "astro-ph.HE"
-      ],
-      "url": "https://arxiv.org/abs/2611.37878v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "6d2fdbf8cf7a3f52",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
-      "summary": "Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable. Tool-augmented agents delegate measurement to specialist cardiac encoders, yet frozen encoders drift and conflict unnoticed, clinical experience is rarely reusable across planners, and stochastic LLM cr",
-      "published": "2026-11-27T18:31:14Z",
+      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+      "summary": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry, we introduce Scaffold3D, an SfM-conditioned reconstruction framework that injects image patch-align",
+      "published": "2026-11-30T18:59:36Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CV"
       ],
-      "url": "https://arxiv.org/abs/2611.37877v1",
+      "url": "https://arxiv.org/abs/2611.41905v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "07bc948d8484ea67",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
+      "summary": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from different views. However, the objectives of architectural visualization (ArchVis) are more specific than those used to train video models. As a result, current video models fall short on multiple fronts for",
+      "published": "2026-11-30T18:59:31Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.41904v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "dc79c4cbc7c45206",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection",
+      "summary": "Gravitational-wave astronomy has achieved remarkable success in detecting compact binary coalescences. However, detecting core-collapse supernovae (CCSNe) remains challenging because their gravitational-wave strains are expected to be weak at ground-based detectors, and the waveform information can be contaminated by transient noise artifacts (glitches) present in the detector. In this work, we present CCSNet, a machine learning-based binary classification framework designed to identify CCSN sig",
+      "published": "2026-11-30T18:56:03Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "astro-ph.IM"
+      ],
+      "url": "https://arxiv.org/abs/2611.41895v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f4f6da22fa1f6991",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+      "summary": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. Grounded in the Grand dictionnaire terminologique, it comprises 1,205 sentence pairs covering 241 linguistic markers across 12 thematic categories. We evaluate two widely used classi",
+      "published": "2026-11-30T18:52:48Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2611.41884v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "3d4a8557f54bcdaf",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+      "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it needs to change. The testbed has 60 audited worlds in three families and an exact solver. DeepSeek Flash rarely reads the trap record; Claude Haiku 5.5, GPT-6 Luna, Claude Sonnet 5.5",
+      "published": "2026-11-30T18:52:13Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2611.41883v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "1983f6783f85fd0e",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
+      "summary": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 eligible Official MCP Registry entries on 2026-10-24 and 2026-11-24 with one modern server/discover request and one legacy initialize request, without credentials or tool invocation. We classify the evidence exposed by each selected endpoint as legacy-observed-only, dual-era, moder",
+      "published": "2026-11-30T18:51:09Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR",
+        "cs.NI",
+        "cs.SE"
+      ],
+      "url": "https://arxiv.org/abs/2611.41880v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "839dccba230aba05",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as sys",
+      "published": "2026-11-30T18:51:01Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.41879v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "1af1c54823eedb5a",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+      "summary": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models (VLMs) can generate physically correct multibody simulation code directly from sketches of mechanical models. In an automated closed-loop benchmark, 23 parameterized mechanical models are rendered as",
+      "published": "2026-11-30T18:48:37Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2611.41871v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "1cc205e2c2350a8d",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+      "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a 600-sentence SQuAD Orthogonal Procrustes rotation retain 95%-99% of matched native above-chance AUROC on input-property ta",
+      "published": "2026-11-30T18:48:34Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.LG",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2611.41870v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
