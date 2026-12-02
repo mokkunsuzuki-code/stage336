@@ -1,10 +1,143 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-01T15:00:12.888488+00:00",
+  "generated_at": "2026-12-02T20:44:13.452085+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 45,
+  "item_count": 46,
   "items": [
+    {
+      "id": "61891e6569f6122f",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[executor-engine] Malicious code in executor-engine (PyPI)",
+      "summary": "",
+      "published": "2026-12-01T23:14:47.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-jwjq-c2gw-w78m",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "66cc47cc4ceb5836",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[funcdesc] Malicious code in funcdesc (PyPI)",
+      "summary": "",
+      "published": "2026-12-01T23:10:06.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-2cv2-jjxv-85fg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "194cfdcba5f99f8c",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[semver] python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
+      "summary": "",
+      "published": "2026-12-01T19:08:01.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "8c63867b760fe7d6",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[flexviz] FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec",
+      "summary": "",
+      "published": "2026-12-01T17:41:14.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-f858-585q-v7xp",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "a4985fd445b78d69",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[openexr] OpenEXR: Heap information disclosure in PXR24 decompression via unchecked decompressed size (undo_pxr24_impl)",
+      "summary": "",
+      "published": "2026-04-03T21:50:14.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-vc68-257w-m432",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "4bd3ba0d19ee69e1",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[openexr] OpenEXR: integer overflow to OOB write in uncompress_b44_impl()",
+      "summary": "",
+      "published": "2026-04-03T21:47:07.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-h762-rhv3-h25v",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "afe599734399e751",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[mlflow] MLflow FileStore trace IDs allow path traversal and arbitrary file writes",
+      "summary": "",
+      "published": "2026-10-20T00:31:59.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-wqmh-qccw-pqwf",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "b9ca92bb85346733",
       "source": "github-advisory-pip",
@@ -177,207 +310,17 @@
       }
     },
     {
-      "id": "54cb2ad1aa71a5e8",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[soapbar] soapbar: verify_envelope_bsp accepts an unauthenticated embedded certificate (signature forgery / authentication bypass)",
-      "summary": "",
-      "published": "2026-11-24T22:41:44.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-859w-52fx-hcm6",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "d3ce68776d14e24f",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[wcmatch] wcmatch: Polynomial-time ReDoS when matching untrusted names against multi-star patterns (default flags)",
-      "summary": "",
-      "published": "2026-11-20T23:49:18.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-53pm-wgxf-c6qf",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "e9684139a90d77e6",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[inscriptis] Inscriptis: Quadratic memory growth from sibling <table> elements in get_text()",
-      "summary": "",
-      "published": "2026-11-20T23:48:51.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-q87h-c5m7-659j",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "7587ff2671d5bb77",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[svglib] svglib: Exponential resource consumption via nested <use> references in svg2rlg",
-      "summary": "",
-      "published": "2026-11-20T23:47:58.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-555j-qj3j-c8jv",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c07c1118297bac81",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[memtomem-stm] memtomem-stm: Concurrent LTM recovery can duplicate reconnects or reuse a cancelled transport session",
-      "summary": "",
-      "published": "2026-11-20T23:38:15.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-72jh-722p-rqr3",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "7c11e0fd224123e4",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[memtomem-stm] memtomem-stm: Surfaced memory data can escape the Markdown compatibility boundary",
-      "summary": "",
-      "published": "2026-11-20T23:37:39.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-43hx-xm7w-3mhj",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "55a2254590bf0970",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[ait-gui] AIT-GUI route chain allows unauthenticated Python execution in server process",
-      "summary": "",
-      "published": "2026-11-20T23:36:41.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-jrjx-9jjw-747m",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "6718a5e70dbdab9c",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[ckan] CKAN: Session Fixation in Registration View",
-      "summary": "",
-      "published": "2026-11-20T16:25:26.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6499-jgj4-2wpf",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c902ab70bddfd8ff",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[amqtt] aMQTT: Denial of Service (DoS) via Memory Leak in Unmanaged QoS 2 Session Handshakes",
-      "summary": "",
-      "published": "2026-11-20T14:54:50.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-wcqj-wx85-c75p",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "d4507fc11a39c8fd",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[amqtt] aMQTT: Inefficient Regular Expression Complexity and Uncontrolled Resource Consumption and Improper Input Validation",
-      "summary": "",
-      "published": "2026-11-20T14:43:41.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-2hjf-7455-w946",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4d0c604fe8bb47ee",
+      "id": "614d47e546ade471",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[cross-spawn] cross-spawn: Command injection on Windows when spawning batch files",
+      "title": "[tar] node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
       "summary": "",
-      "published": "2026-12-01T02:58:48.000Z",
+      "published": "2026-12-02T01:45:20.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -386,17 +329,17 @@
       }
     },
     {
-      "id": "a87e5021f3885ac3",
+      "id": "e02a5730acde6d7b",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[engine.io] Socket.IO: Engine.IO DoS via unhandled upgrade error",
+      "title": "[tar] node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
       "summary": "",
-      "published": "2026-12-01T02:56:43.000Z",
+      "published": "2026-12-02T01:38:49.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
+      "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -405,17 +348,17 @@
       }
     },
     {
-      "id": "a75e0dba7504edaa",
+      "id": "dc71f53f1e5dc739",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[react-router] React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
+      "title": "[tar] node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
       "summary": "",
-      "published": "2026-12-01T02:39:03.000Z",
+      "published": "2026-12-02T01:38:09.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+      "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -424,17 +367,17 @@
       }
     },
     {
-      "id": "c9e9efb2ca3177db",
+      "id": "d3943c72071ee2bd",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[react-router] React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+      "title": "[tar] node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling",
       "summary": "",
-      "published": "2026-12-01T02:36:18.000Z",
+      "published": "2026-12-02T01:33:14.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
+      "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -443,17 +386,17 @@
       }
     },
     {
-      "id": "aec2c1486ff938c9",
+      "id": "9df1cfbbe2dc54b3",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[react-router] React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
+      "title": "[tar] node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
       "summary": "",
-      "published": "2026-12-01T02:31:25.000Z",
+      "published": "2026-12-02T01:26:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
+      "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -462,17 +405,17 @@
       }
     },
     {
-      "id": "77ecb26bf9f2e813",
+      "id": "06dcd66f2936626e",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[glob] Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+      "title": "[tar] node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
       "summary": "",
-      "published": "2026-12-01T01:39:39.000Z",
+      "published": "2026-12-02T01:25:07.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
+      "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -481,17 +424,17 @@
       }
     },
     {
-      "id": "4584ec4c7c02d3f7",
+      "id": "f0f4404d0d95840c",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[vite-plus] Vite+: Shell Command Injection via an Unvalidated Registry Version String",
+      "title": "[tar] node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
       "summary": "",
-      "published": "2026-12-01T01:35:46.000Z",
+      "published": "2026-12-02T01:23:10.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h",
+      "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -500,17 +443,17 @@
       }
     },
     {
-      "id": "d4efca09a80f393b",
+      "id": "9aad1729ef608ef9",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[vite-plus] Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
+      "title": "[tar] node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
       "summary": "",
-      "published": "2026-12-01T01:31:44.000Z",
+      "published": "2026-12-02T01:15:55.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx",
+      "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -519,17 +462,17 @@
       }
     },
     {
-      "id": "c56ce4d09567ffd7",
+      "id": "03293a9710733fee",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@pinepaper.studio/mcp-server] PinePaper MCP: Server-side request forgery in URL fetching",
+      "title": "[tar] node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
       "summary": "",
-      "published": "2026-12-01T01:14:38.000Z",
+      "published": "2026-12-02T01:14:32.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
+      "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -538,17 +481,17 @@
       }
     },
     {
-      "id": "8a82756c7733b9d7",
+      "id": "482fbe72d06c8750",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@zereight/mcp-gitlab] @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
+      "title": "[tar] node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
       "summary": "",
-      "published": "2026-12-01T00:53:25.000Z",
+      "published": "2026-12-02T01:10:55.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc",
+      "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -557,17 +500,17 @@
       }
     },
     {
-      "id": "9aa4c7d0c2f5882d",
+      "id": "565ade8f9eace08a",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+      "title": "[tar] node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
       "summary": "",
-      "published": "2026-12-01T00:49:36.000Z",
+      "published": "2026-12-02T01:09:38.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
+      "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -576,17 +519,17 @@
       }
     },
     {
-      "id": "e7d7454ee1286b52",
+      "id": "d79188ba91b1dd19",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
+      "title": "[tar] node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
       "summary": "",
-      "published": "2026-12-01T00:47:36.000Z",
+      "published": "2026-12-02T01:09:07.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
+      "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -595,17 +538,17 @@
       }
     },
     {
-      "id": "bdc617cfa5b467ec",
+      "id": "92f76b742a7966c3",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
+      "title": "[tar] node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
       "summary": "",
-      "published": "2026-12-01T00:41:55.000Z",
+      "published": "2026-12-02T01:01:59.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23",
+      "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -614,17 +557,17 @@
       }
     },
     {
-      "id": "f236b3e204e08bf0",
+      "id": "7b43b1ae9f851b8d",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
+      "title": "[tar] node-tar: Nested symlink target can escape node-tar extraction root",
       "summary": "",
-      "published": "2026-12-01T00:39:56.000Z",
+      "published": "2026-12-02T00:58:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-8xwq-xv2x-853r",
+      "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -633,17 +576,17 @@
       }
     },
     {
-      "id": "09c1afae3cac3b61",
+      "id": "bfa23b998496b99c",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items",
+      "title": "[tar] node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
       "summary": "",
-      "published": "2026-12-01T00:37:12.000Z",
+      "published": "2026-12-02T00:57:44.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9",
+      "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -652,17 +595,17 @@
       }
     },
     {
-      "id": "c72c44742116b22a",
+      "id": "23894cabd04afb37",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[powershell-mcp] PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
+      "title": "[tar] node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
       "summary": "",
-      "published": "2026-11-30T20:47:44.000Z",
+      "published": "2026-12-02T00:54:08.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx",
+      "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -671,40 +614,93 @@
       }
     },
     {
-      "id": "b639d5ae07f677e6",
+      "id": "7b46b2e8ffd9b374",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[tar] node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+      "summary": "",
+      "published": "2026-12-02T00:50:20.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "6d0a59c5575f1801",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[bootstrap] Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
+      "summary": "",
+      "published": "2026-12-02T00:48:17.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-pj28-6c95-2682",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d38e5b5076ed6044",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[bootstrap] Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
+      "summary": "",
+      "published": "2026-12-02T00:30:38.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-hhp5-vh47-5858",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "0ba876694fc5787e",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[fast-xml-parser] fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
+      "summary": "",
+      "published": "2026-12-01T23:35:22.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-7cfw-w2rf-f3jc",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "925a2a47e17b670b",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show that a strict complexity separation emerges once the optimization framework aligns with the matrix s",
-      "published": "2026-11-30T18:59:37Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL",
-        "math.OC",
-        "stat.ML"
-      ],
-      "url": "https://arxiv.org/abs/2611.41906v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "8529eb080ddc3ee3",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
-      "summary": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry, we introduce Scaffold3D, an SfM-conditioned reconstruction framework that injects image patch-align",
-      "published": "2026-11-30T18:59:36Z",
+      "title": "MARS: Segment Anything via Correspondence Matching",
+      "summary": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the image feature sampled there, and a ViT matches these prompts against the whole image before a DPT head decodes the mask. Trained on MARSET, a new dataset of high-resolution renders with pixel-accurat",
+      "published": "2026-12-01T18:59:58Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CV"
       ],
-      "url": "https://arxiv.org/abs/2611.41905v1",
+      "url": "https://arxiv.org/abs/2612.02457v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -713,133 +709,17 @@
       }
     },
     {
-      "id": "07bc948d8484ea67",
+      "id": "a4c52be2f237fa25",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
-      "summary": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from different views. However, the objectives of architectural visualization (ArchVis) are more specific than those used to train video models. As a result, current video models fall short on multiple fronts for",
-      "published": "2026-11-30T18:59:31Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV"
-      ],
-      "url": "https://arxiv.org/abs/2611.41904v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "dc79c4cbc7c45206",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection",
-      "summary": "Gravitational-wave astronomy has achieved remarkable success in detecting compact binary coalescences. However, detecting core-collapse supernovae (CCSNe) remains challenging because their gravitational-wave strains are expected to be weak at ground-based detectors, and the waveform information can be contaminated by transient noise artifacts (glitches) present in the detector. In this work, we present CCSNet, a machine learning-based binary classification framework designed to identify CCSN sig",
-      "published": "2026-11-30T18:56:03Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "astro-ph.IM"
-      ],
-      "url": "https://arxiv.org/abs/2611.41895v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f4f6da22fa1f6991",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
-      "summary": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. Grounded in the Grand dictionnaire terminologique, it comprises 1,205 sentence pairs covering 241 linguistic markers across 12 thematic categories. We evaluate two widely used classi",
-      "published": "2026-11-30T18:52:48Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2611.41884v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "3d4a8557f54bcdaf",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
-      "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it needs to change. The testbed has 60 audited worlds in three families and an exact solver. DeepSeek Flash rarely reads the trap record; Claude Haiku 5.5, GPT-6 Luna, Claude Sonnet 5.5",
-      "published": "2026-11-30T18:52:13Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2611.41883v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "1983f6783f85fd0e",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
-      "summary": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 eligible Official MCP Registry entries on 2026-10-24 and 2026-11-24 with one modern server/discover request and one legacy initialize request, without credentials or tool invocation. We classify the evidence exposed by each selected endpoint as legacy-observed-only, dual-era, moder",
-      "published": "2026-11-30T18:51:09Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR",
-        "cs.NI",
-        "cs.SE"
-      ],
-      "url": "https://arxiv.org/abs/2611.41880v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "839dccba230aba05",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-      "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as sys",
-      "published": "2026-11-30T18:51:01Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV"
-      ],
-      "url": "https://arxiv.org/abs/2611.41879v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "1af1c54823eedb5a",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
-      "summary": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models (VLMs) can generate physically correct multibody simulation code directly from sketches of mechanical models. In an automated closed-loop benchmark, 23 parameterized mechanical models are rendered as",
-      "published": "2026-11-30T18:48:37Z",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language mod",
+      "published": "2026-12-01T18:59:57Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2611.41871v1",
+      "url": "https://arxiv.org/abs/2612.02456v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -848,19 +728,156 @@
       }
     },
     {
-      "id": "1cc205e2c2350a8d",
+      "id": "bf04d946cba15dab",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
-      "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a 600-sentence SQuAD Orthogonal Procrustes rotation retain 95%-99% of matched native above-chance AUROC on input-property ta",
-      "published": "2026-11-30T18:48:34Z",
+      "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+      "summary": "Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avoid this by running a shared group of blocks several times per sampling step. However, their sampling remains slow, since every step runs the full network, including several passes of the shared blocks. Training-free caching methods typically reuse cached results after a warm-up of full steps fixed for all prompts, but on Looped-DiT, we find that different images need different ",
+      "published": "2026-12-01T18:59:37Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.LG",
-        "cs.CL",
-        "cs.CR"
+        "cs.CV"
       ],
-      "url": "https://arxiv.org/abs/2611.41870v1",
+      "url": "https://arxiv.org/abs/2612.02451v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "47f60d8bb508975c",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+      "summary": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and physical plausibility. While recent work has made great progress in human motion generation, generation of interactions remains agnostic to scene context and person-specific instructions. To address this problem, we introduce RoCoCo, a model that jointly generates video and 3D motion for two interac",
+      "published": "2026-12-01T18:59:35Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.02450v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "84a9e1a03aa411d2",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded importance ratio, enabling mixture-of-experts (MoE) training without routing replay, yet token-level SC leaves substantial drift because each toke",
+      "published": "2026-12-01T18:59:31Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.02448v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "1ef3bb2d02627b3e",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch;",
+      "published": "2026-12-01T18:59:11Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "7dd16842098b1d21",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simula",
+      "published": "2026-12-01T18:58:55Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.02437v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "1e74d9dbfdca905e",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Absorbing Empirical Strata for Interacting Particle Systems",
+      "summary": "We prove a pathwise transport principle for spatial empirical profiles of finite-spin interacting particle systems: almost surely, empirical limit sets evolve under the measure semigroup. This yields absorbing stationary strata, moving empirical tunnels, and historic classes. When local observables evolve analytically under the measure semigroup, the associated pathwise macroscopic cores are dynamically isolated: they can neither be entered nor left at finite time. Under finite-time injectivity,",
+      "published": "2026-12-01T18:58:37Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.PR",
+        "math-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.02435v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "797c9a17edf4b249",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards",
+      "summary": "Recent improvements in the coding ability of language models have made code an emerging paradigm for image generation: the model writes a program, and a renderer turns it into an image. We benchmark frontier and open-weight LLMs on code-based image generation (CIG) and ask two further questions: 1) can open-source LLMs learn this capability from stronger models through post-training, and 2) does having a program enable a better reward for training? To answer them, we post-train open-source LLMs ",
+      "published": "2026-12-01T18:58:35Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.02434v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "ac3e47dd513794ee",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We ca",
+      "published": "2026-12-01T18:57:01Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.02428v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
