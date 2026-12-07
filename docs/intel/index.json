@@ -1,7 +1,7 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-06T06:32:11.324641+00:00",
+  "generated_at": "2026-12-07T07:01:04.108022+00:00",
   "mode": "safe-metadata-only",
   "item_count": 36,
   "items": [
@@ -500,174 +500,18 @@
       }
     },
     {
-      "id": "a72b1bc108b1e26b",
+      "id": "831bf5d612f4ddc3",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Agentic Geometric Perception",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combinatio",
-      "published": "2026-12-03T18:59:57Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.06322v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "b65085e1f7133752",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Linear? Representation? Hypothesis?",
-      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly s",
-      "published": "2026-12-03T18:59:56Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2612.06321v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "ff8ba95f973c4ede",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
-      "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at $4096\\times4096$ poses substantial spatial-conditioning and attention-memory bottlenecks. We introduce ControlEarth, a framework for direct 4K EO image generation guid",
-      "published": "2026-12-03T18:59:46Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV"
-      ],
-      "url": "https://arxiv.org/abs/2612.06315v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "30d9eb571cd47648",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Agentic Policies: A Tutorial",
-      "summary": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than language and vision data. Agentic policies take a different route: they pair an off-the-shelf language or vision-language model with a harness that the designer builds to connect the model to the robot. The model is never trained on the robot or task. I",
-      "published": "2026-12-03T18:58:38Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.RO"
-      ],
-      "url": "https://arxiv.org/abs/2612.06301v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "209b3de9d0800669",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
-      "summary": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces ",
-      "published": "2026-12-03T18:46:26Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.06259v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "b2187cc2bded951b",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
-      "summary": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78 constraint types from the instructions for comparison on a common scale. Reasoning directives and in-context examples are rare, while unsolvable instructions are nearly a",
-      "published": "2026-12-03T18:46:05Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2612.06258v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "6514fc8a779715ba",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation",
-      "summary": "Text-prompted medical segmentation offers a simple interface: name a target and obtain its mask. However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (CT) scans are preprocessed differently. We introduce Dr. SAM3, which adapts SAM3 to medical volumes by changing only its training and inference, not its architecture: training is rebalanced toward under-represented modal",
-      "published": "2026-12-03T18:42:09Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV"
-      ],
-      "url": "https://arxiv.org/abs/2612.06248v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "b45535a4169c4b11",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-      "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores ar",
-      "published": "2026-12-03T18:39:41Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2612.06243v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "866adaefe65b7a0b",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
-      "summary": "Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tracing (PT) is increasingly adopted in such pipelines for higher-fidelity rendering, but at considerable sampling cost, especially for difficult light transports. We observe that a visually satisfying full rendering is not always necessary for a VLM to answer the question, and not all pixels and sampl",
-      "published": "2026-12-03T18:36:23Z",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monoc",
+      "published": "2026-12-04T18:59:52Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CV",
         "cs.GR"
       ],
-      "url": "https://arxiv.org/abs/2612.06237v1",
+      "url": "https://arxiv.org/abs/2612.07983v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -676,18 +520,173 @@
       }
     },
     {
-      "id": "d4e841f31c72c52b",
+      "id": "bbb88a9b078640fd",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking",
-      "summary": "Grover's algorithm is widely regarded as a significant threat to password security because it reduces the complexity of unstructured searches from O(N) to O(sqrt(N)), but does this reduction translate directly into faster password-cracking times? Using Grover's algorithm for password guessing requires the implementation and repeated execution of the password-verification function as a reversible, fault-tolerant quantum circuit. This paper analyses the computational and hardware costs that are of",
-      "published": "2026-12-03T18:34:58Z",
+      "title": "What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications",
+      "summary": "Dating applications process highly sensitive personal data, including location, relationship intent, sexual orientation, and intimate communications, whose exposure can lead to documented real-world harms such as stalking, coercion, outing, and reputational damage. We present a measurement study of 127 Android dating applications, each with at least one million downloads, using an automated MobSF-based static analysis pipeline. We examine four dimensions of risk: permission declarations, manifes",
+      "published": "2026-12-04T18:58:17Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2612.07974v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "303a2158827edde5",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Invariant subspaces for operators with compact imaginary part",
+      "summary": "In this work we study the existence of non-trivial closed invariant subspaces for bounded linear operators with positive compact imaginary part in complex, infinite-dimensional separable Hilbert spaces encompassing, as particular instances, previous results of Foiaş, Hamid, Onica, and Pearcy \\cite{hamidonica}. Our approach builds on the Aronszajn and Smith invariant subspace procedure for quasitriangular operators while exploiting properties of hyponormal operators that naturally arise in the pr",
+      "published": "2026-12-04T18:42:24Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.FA"
+      ],
+      "url": "https://arxiv.org/abs/2612.07946v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f04690dd8138f267",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardize",
+      "published": "2026-12-04T18:41:24Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CR",
-        "cs.ET"
+        "cs.AI",
+        "cs.LG"
       ],
-      "url": "https://arxiv.org/abs/2612.06234v1",
+      "url": "https://arxiv.org/abs/2612.07943v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "230ad180da0b193c",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "\"This AI Can Make Mistakes\": How Disclaimer Wording Affects Reliance on a Biased AI",
+      "summary": "AI systems warn users that they can make mistakes, yet little evidence establishes how the information conveyed by these disclaimers affects reliance on AI advice. In this paper, we ask whether a disclaimer's wording and its first- vs. third-person presentation affect users' agreement with incorrect AI recommendations, and whether disclaimers reduce the shift in users' independent judgment that follows biased AI assistance. We conducted an online experiment (N = 266) in which participants judged",
+      "published": "2026-12-04T18:38:51Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.HC"
+      ],
+      "url": "https://arxiv.org/abs/2612.07938v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "a55bd0c989fa074b",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+      "summary": "Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking stage. We argue this is a missed opportunity: material-dependent reflectance differences that are invisible in RGB imagery persist even when targets subtend only 10--20 pixels, making them the most reliable identity cue available in these regimes. We present SAT, a training-free tracker that injects a",
+      "published": "2026-12-04T18:32:26Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2612.07930v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "48a41cf3faa0d853",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Debiasing Functions of Multiple Private Statistics in Postprocessing",
+      "summary": "Under differential privacy, it is natural to estimate a function $F$ of statistics $X_1,...,X_p$ by plugging noisy versions of these statistics into $F$. This plug-in estimator, however, can be severely biased. We show that an unbiased estimator can often be obtained by plugging the noisy statistics into a function $\\widehat{F}$ constructed by applying a sequence of univariate debiasing operators to $F$. This allows unbiased estimators for complex functions to be derived from simple univariate d",
+      "published": "2026-12-04T18:31:55Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2612.07928v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f35431762094cefe",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only ne",
+      "published": "2026-12-04T18:31:24Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.07926v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "909248e5cd9221e6",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Operators with compact imaginary part: A step further",
+      "summary": "By studying the properties of the self-adjoint operators obtained through the \\emph{Aronszajn and Smith invariant subspace procedure} for quasitriangular operators, non-trivial closed invariant subspaces for linear bounded operators $T$ on infinite dimensional, separable, complex Hilbert spaces $\\mathcal{H}$ with compact imaginary part $\\text{Im} T$ are studied in the spirit of \\cite{foias} answering, in particular, a question posed by Foiaş, Hamid, Onica and Pearcy regarding the assumption of $",
+      "published": "2026-12-04T18:27:38Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.FA"
+      ],
+      "url": "https://arxiv.org/abs/2612.07922v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "08faa4629f687580",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to re",
+      "published": "2026-12-04T18:24:57Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.07921v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
