@@ -1,10 +1,86 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-07T07:01:04.108022+00:00",
+  "generated_at": "2026-12-08T10:18:45.267367+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 36,
+  "item_count": 39,
   "items": [
+    {
+      "id": "b527118efa7232ef",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[morgan] Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+      "summary": "",
+      "published": "2026-12-07T22:55:38.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "bf9d519a539c89f5",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[nextcloud-mcp-server] Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+      "summary": "",
+      "published": "2026-12-07T22:54:18.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "547b8ed9b0023abb",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[llm-council-core] LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
+      "summary": "",
+      "published": "2026-12-07T22:40:50.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "4e7f3f80d0a6bb74",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[everos] EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+      "summary": "",
+      "published": "2026-12-07T20:17:25.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "18bc6359c0988dbf",
       "source": "github-advisory-pip",
@@ -291,17 +367,17 @@
       }
     },
     {
-      "id": "a82f4ff949931651",
-      "source": "github-advisory-pip",
+      "id": "09202b2f84fd4510",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+      "title": "[whatsapp-api-js] whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
       "summary": "",
-      "published": "2026-12-04T22:22:32.000Z",
+      "published": "2026-12-07T22:59:37.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
+      "url": "https://github.com/advisories/GHSA-647v-fx48-f595",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -310,17 +386,17 @@
       }
     },
     {
-      "id": "821412784cce0590",
-      "source": "github-advisory-pip",
+      "id": "59758df3c928bfb1",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+      "title": "[express-restify-mongoose] express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
       "summary": "",
-      "published": "2026-12-04T22:22:02.000Z",
+      "published": "2026-12-07T22:58:45.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
+      "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -329,17 +405,17 @@
       }
     },
     {
-      "id": "a2dd138ab52fcc5e",
-      "source": "github-advisory-pip",
+      "id": "090c2c54d20ce632",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Writable strict sentinel can admit a soft lock beside its holder",
+      "title": "[unzipper] unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
       "summary": "",
-      "published": "2026-12-04T22:21:35.000Z",
+      "published": "2026-12-07T22:12:24.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
+      "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -348,17 +424,17 @@
       }
     },
     {
-      "id": "2e9b21f19509e893",
-      "source": "github-advisory-pip",
+      "id": "681615769c3b52ea",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Failed async release can unlock under a later holder",
+      "title": "[tar] node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
       "summary": "",
-      "published": "2026-12-04T22:21:11.000Z",
+      "published": "2026-12-07T15:34:40.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+      "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -367,17 +443,17 @@
       }
     },
     {
-      "id": "fc850c173afcf8f4",
-      "source": "github-advisory-pip",
+      "id": "c958481b62947a01",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[filelock] filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+      "title": "[tar] node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
       "summary": "",
-      "published": "2026-12-04T22:20:30.000Z",
+      "published": "2026-12-07T15:34:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
+      "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -481,96 +557,20 @@
       }
     },
     {
-      "id": "252a31b2741efdda",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[petite-vue-i18n] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
-      "summary": "",
-      "published": "2026-12-04T22:15:28.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "831bf5d612f4ddc3",
+      "id": "6146ea3449eedc4e",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monoc",
-      "published": "2026-12-04T18:59:52Z",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation.",
+      "published": "2026-12-07T18:59:22Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CV",
-        "cs.GR"
-      ],
-      "url": "https://arxiv.org/abs/2612.07983v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "bbb88a9b078640fd",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications",
-      "summary": "Dating applications process highly sensitive personal data, including location, relationship intent, sexual orientation, and intimate communications, whose exposure can lead to documented real-world harms such as stalking, coercion, outing, and reputational damage. We present a measurement study of 127 Android dating applications, each with at least one million downloads, using an automated MobSF-based static analysis pipeline. We examine four dimensions of risk: permission declarations, manifes",
-      "published": "2026-12-04T18:58:17Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR"
-      ],
-      "url": "https://arxiv.org/abs/2612.07974v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "303a2158827edde5",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Invariant subspaces for operators with compact imaginary part",
-      "summary": "In this work we study the existence of non-trivial closed invariant subspaces for bounded linear operators with positive compact imaginary part in complex, infinite-dimensional separable Hilbert spaces encompassing, as particular instances, previous results of Foiaş, Hamid, Onica, and Pearcy \\cite{hamidonica}. Our approach builds on the Aronszajn and Smith invariant subspace procedure for quasitriangular operators while exploiting properties of hyponormal operators that naturally arise in the pr",
-      "published": "2026-12-04T18:42:24Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "math.FA"
-      ],
-      "url": "https://arxiv.org/abs/2612.07946v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f04690dd8138f267",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardize",
-      "published": "2026-12-04T18:41:24Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR",
         "cs.AI",
-        "cs.LG"
+        "cs.LG",
+        "cs.RO"
       ],
-      "url": "https://arxiv.org/abs/2612.07943v1",
+      "url": "https://arxiv.org/abs/2612.11710v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -579,37 +579,18 @@
       }
     },
     {
-      "id": "230ad180da0b193c",
+      "id": "555ea637b15bc658",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "\"This AI Can Make Mistakes\": How Disclaimer Wording Affects Reliance on a Biased AI",
-      "summary": "AI systems warn users that they can make mistakes, yet little evidence establishes how the information conveyed by these disclaimers affects reliance on AI advice. In this paper, we ask whether a disclaimer's wording and its first- vs. third-person presentation affect users' agreement with incorrect AI recommendations, and whether disclaimers reduce the shift in users' independent judgment that follows biased AI assistance. We conducted an online experiment (N = 266) in which participants judged",
-      "published": "2026-12-04T18:38:51Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.HC"
-      ],
-      "url": "https://arxiv.org/abs/2612.07938v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a55bd0c989fa074b",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
-      "summary": "Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking stage. We argue this is a missed opportunity: material-dependent reflectance differences that are invisible in RGB imagery persist even when targets subtend only 10--20 pixels, making them the most reliable identity cue available in these regimes. We present SAT, a training-free tracker that injects a",
-      "published": "2026-12-04T18:32:26Z",
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present W",
+      "published": "2026-12-07T18:59:18Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CV",
         "cs.RO"
       ],
-      "url": "https://arxiv.org/abs/2612.07930v1",
+      "url": "https://arxiv.org/abs/2612.11709v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -618,36 +599,17 @@
       }
     },
     {
-      "id": "48a41cf3faa0d853",
+      "id": "471ef41664e5e036",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Debiasing Functions of Multiple Private Statistics in Postprocessing",
-      "summary": "Under differential privacy, it is natural to estimate a function $F$ of statistics $X_1,...,X_p$ by plugging noisy versions of these statistics into $F$. This plug-in estimator, however, can be severely biased. We show that an unbiased estimator can often be obtained by plugging the noisy statistics into a function $\\widehat{F}$ constructed by applying a sequence of univariate debiasing operators to $F$. This allows unbiased estimators for complex functions to be derived from simple univariate d",
-      "published": "2026-12-04T18:31:55Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR"
-      ],
-      "url": "https://arxiv.org/abs/2612.07928v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f35431762094cefe",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only ne",
-      "published": "2026-12-04T18:31:24Z",
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data n",
+      "published": "2026-12-07T18:58:19Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.07926v1",
+      "url": "https://arxiv.org/abs/2612.11704v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -656,17 +618,17 @@
       }
     },
     {
-      "id": "909248e5cd9221e6",
+      "id": "3e320b1d58469231",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Operators with compact imaginary part: A step further",
-      "summary": "By studying the properties of the self-adjoint operators obtained through the \\emph{Aronszajn and Smith invariant subspace procedure} for quasitriangular operators, non-trivial closed invariant subspaces for linear bounded operators $T$ on infinite dimensional, separable, complex Hilbert spaces $\\mathcal{H}$ with compact imaginary part $\\text{Im} T$ are studied in the spirit of \\cite{foias} answering, in particular, a question posed by Foiaş, Hamid, Onica and Pearcy regarding the assumption of $",
-      "published": "2026-12-04T18:27:38Z",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with",
+      "published": "2026-12-07T18:57:21Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "math.FA"
+        "cs.CV"
       ],
-      "url": "https://arxiv.org/abs/2612.07922v1",
+      "url": "https://arxiv.org/abs/2612.11702v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -675,18 +637,116 @@
       }
     },
     {
-      "id": "08faa4629f687580",
+      "id": "706b9042e732853e",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to re",
-      "published": "2026-12-04T18:24:57Z",
+      "title": "FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access",
+      "summary": "Concurrent programming is central to modern language ecosystems, including Java, C++, Rust, and Go. Multi-producer multi-consumer (MPMC) queues are fundamental building blocks for message passing, concurrent collections, and coordination libraries, underpinning channel-based communication mechanisms such as Go channels. Their performance, progress guarantees, and memory bounds affect the scalability and predictability of systems built on top of them, while portability determines where they can b",
+      "published": "2026-12-07T18:56:51Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.11697v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "bff2080d988334bf",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Waveform inaccuracy and missing physics in LISA inference of heavy, aligned-spin black hole binaries",
+      "summary": "The Laser Interferometer Space Antenna (LISA) will observe gravitational waves from massive black hole binaries (MBHBs) with signal-to-noise ratios (SNRs) up to $\\sim 10^4$. At such SNRs, modeling errors can bias the inferred parameters and compromise LISA's science goals. We study systematic biases in Bayesian parameter estimation of high-mass ($M \\sim 10^7 M_\\odot$), aligned-spin MBHBs, using noiseless injections and a time-domain LISA response. We consider two sources of error: waveform-model",
+      "published": "2026-12-07T18:55:30Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.11696v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "aa6d5ea5d2e44a85",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy'",
+      "published": "2026-12-07T18:54:03Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.IR",
+        "cs.AI",
+        "cs.DB"
+      ],
+      "url": "https://arxiv.org/abs/2612.11688v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "705a0e943608ba55",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a det",
+      "published": "2026-12-07T18:53:35Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CL",
         "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.07921v1",
+      "url": "https://arxiv.org/abs/2612.11687v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "a90bd1a87788f89c",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+      "summary": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs m",
+      "published": "2026-12-07T18:53:34Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.11686v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d63b6ffe4add2da5",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack perf",
+      "published": "2026-12-07T18:52:31Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2612.11681v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
