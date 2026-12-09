@@ -1,22 +1,22 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-08T10:18:45.267367+00:00",
+  "generated_at": "2026-12-09T10:21:55.594507+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 39,
+  "item_count": 40,
   "items": [
     {
-      "id": "b527118efa7232ef",
+      "id": "40eadce6d9bb9980",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[morgan] Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+      "title": "[django-cms] Delegated django CMS administrators can take over superuser accounts",
       "summary": "",
-      "published": "2026-12-07T22:55:38.000Z",
+      "published": "2026-12-09T00:46:30.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
+      "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -25,17 +25,17 @@
       }
     },
     {
-      "id": "bf9d519a539c89f5",
+      "id": "65d11d36c7d21fcc",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[nextcloud-mcp-server] Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+      "title": "[django-cms] django-cms missing authorization exposes non-PageContent plugin content",
       "summary": "",
-      "published": "2026-12-07T22:54:18.000Z",
+      "published": "2026-12-09T00:43:27.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+      "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -44,17 +44,17 @@
       }
     },
     {
-      "id": "547b8ed9b0023abb",
+      "id": "35c15b7452507606",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[llm-council-core] LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
+      "title": "[django-cms] django-cms privilege escalation via global page permissions",
       "summary": "",
-      "published": "2026-12-07T22:40:50.000Z",
+      "published": "2026-12-09T00:41:22.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp",
+      "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -63,17 +63,17 @@
       }
     },
     {
-      "id": "4e7f3f80d0a6bb74",
+      "id": "72e39e1139da2b78",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[everos] EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+      "title": "[django-cms] Django-cms page-add authorization bypass",
       "summary": "",
-      "published": "2026-12-07T20:17:25.000Z",
+      "published": "2026-12-09T00:36:50.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
+      "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -82,17 +82,17 @@
       }
     },
     {
-      "id": "18bc6359c0988dbf",
+      "id": "00af2fda9bc25e12",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Read-only local account can stall strict lock acquisition on Windows",
+      "title": "[django-cms] django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
       "summary": "",
-      "published": "2026-12-04T22:52:20.000Z",
+      "published": "2026-12-09T00:34:22.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+      "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -101,17 +101,17 @@
       }
     },
     {
-      "id": "9768bd076be9bdff",
+      "id": "13e2f2c0f4897f0f",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Shared-directory entries delay read-write locks beyond timeout",
+      "title": "[django-cms] Django CMS wizard permits cross-site page creation through an unvalidated parent",
       "summary": "",
-      "published": "2026-12-04T22:51:58.000Z",
+      "published": "2026-12-08T23:48:56.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+      "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -120,17 +120,17 @@
       }
     },
     {
-      "id": "6441cdc09e0588af",
+      "id": "503655ac1ec85c5a",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Planted Windows path prevents private soft-lock recovery",
+      "title": "[django-cms] Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
       "summary": "",
-      "published": "2026-12-04T22:51:31.000Z",
+      "published": "2026-12-08T23:45:22.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+      "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -139,17 +139,17 @@
       }
     },
     {
-      "id": "5657850103310204",
+      "id": "7e947f03364192a5",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Readable database oplock delays async cancellation on Windows",
+      "title": "[django-cms] django CMS page creation can disclose cross-site or restricted page-type content",
       "summary": "",
-      "published": "2026-12-04T22:51:01.000Z",
+      "published": "2026-12-08T23:39:59.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
+      "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -158,17 +158,17 @@
       }
     },
     {
-      "id": "ab3f73a0a73125ff",
+      "id": "865c5d2459417806",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Linux overflow UID can admit attacker-owned lock trees",
+      "title": "[django-cms] django-cms permission cache exposes other sites' page-tree metadata",
       "summary": "",
-      "published": "2026-12-04T22:50:36.000Z",
+      "published": "2026-12-08T23:33:23.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
+      "url": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -177,17 +177,17 @@
       }
     },
     {
-      "id": "8faaf03b81dc349d",
+      "id": "8c2584e6a162997e",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[filelock] filelock: Strict soft lock can chmod unrelated directory",
+      "title": "[esphome] ESPHome: XSS via malformed SSID in the captive portal",
       "summary": "",
-      "published": "2026-12-04T22:50:04.000Z",
+      "published": "2026-12-08T20:34:22.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+      "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -196,17 +196,17 @@
       }
     },
     {
-      "id": "05e70ddf7c33e641",
+      "id": "d1894d327c7ca6db",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[filelock] filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+      "title": "[django-cms] django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
       "summary": "",
-      "published": "2026-12-04T22:44:03.000Z",
+      "published": "2026-12-08T20:24:29.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+      "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -215,169 +215,17 @@
       }
     },
     {
-      "id": "b97665c556ddaa05",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[filelock] filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
-      "summary": "",
-      "published": "2026-12-04T22:43:14.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "bb35767f567e0358",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[filelock] filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
-      "summary": "",
-      "published": "2026-12-04T22:42:51.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "e98f14ca4a085f7d",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[filelock] filelock: SoftFileLock recovery can admit two holders through a live break name",
-      "summary": "",
-      "published": "2026-12-04T22:42:12.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "ef36f31b2d06dbb5",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[filelock] filelock: ReadWriteLock write holds overlap after WAL header race",
-      "summary": "",
-      "published": "2026-12-04T22:41:08.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "bd9c760e32105944",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[filelock] filelock: SoftReadWriteLock timeout overrun on growing generation log",
-      "summary": "",
-      "published": "2026-12-04T22:40:47.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "0eeea6b7eadfb00a",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[filelock] filelock: ReadWriteLock write holds overlap on read-only SQLite header",
-      "summary": "",
-      "published": "2026-12-04T22:40:23.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c2750c17ed5ab155",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[filelock] filelock: Soft locks admit overlapping holders with a foreign procfs mount",
-      "summary": "",
-      "published": "2026-12-04T22:39:17.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4656305eed9964f0",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[filelock] filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
-      "summary": "",
-      "published": "2026-12-04T22:38:32.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "09202b2f84fd4510",
+      "id": "a7d39828970e8401",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[whatsapp-api-js] whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+      "title": "[math-codegen] Remote Code Execution (RCE) via String Literal Injection into math-codegen",
       "summary": "",
-      "published": "2026-12-07T22:59:37.000Z",
+      "published": "2026-04-17T22:31:45.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-647v-fx48-f595",
+      "url": "https://github.com/advisories/GHSA-p6x5-p4xf-cc4r",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -386,17 +234,17 @@
       }
     },
     {
-      "id": "59758df3c928bfb1",
+      "id": "9acd8530e2732b0f",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[express-restify-mongoose] express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+      "title": "[mongodb] MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
       "summary": "",
-      "published": "2026-12-07T22:58:45.000Z",
+      "published": "2026-12-08T23:20:41.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw",
+      "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -405,17 +253,17 @@
       }
     },
     {
-      "id": "090c2c54d20ce632",
+      "id": "321fb1b6296616f9",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[unzipper] unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+      "title": "[mongodb] MongoDB Node.js driver timeout can expose other users’ database replies",
       "summary": "",
-      "published": "2026-12-07T22:12:24.000Z",
+      "published": "2026-12-08T23:19:11.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
+      "url": "https://github.com/advisories/GHSA-77w5-j825-v4qm",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -424,17 +272,17 @@
       }
     },
     {
-      "id": "681615769c3b52ea",
+      "id": "011e4ed753de870c",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[tar] node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+      "title": "[@wbce-d9/api] d9 webhook flow error responses can expose sensitive data",
       "summary": "",
-      "published": "2026-12-07T15:34:40.000Z",
+      "published": "2026-12-08T23:16:34.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
+      "url": "https://github.com/advisories/GHSA-783c-g97w-mq7q",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -443,17 +291,17 @@
       }
     },
     {
-      "id": "c958481b62947a01",
+      "id": "5a7a44ad945fdbf1",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[tar] node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+      "title": "[@wbce-d9/directus9] d9 exposes query-string access tokens in raw logs",
       "summary": "",
-      "published": "2026-12-07T15:34:18.000Z",
+      "published": "2026-12-08T23:13:55.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
+      "url": "https://github.com/advisories/GHSA-f35j-rhxv-rf2j",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -462,17 +310,17 @@
       }
     },
     {
-      "id": "66b5068788fa8691",
+      "id": "b01744aeb3dd15ce",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[tar] node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "title": "[@wbce-d9/api] d9 exposes query-string access tokens in raw logs",
       "summary": "",
-      "published": "2026-12-05T00:16:01.000Z",
+      "published": "2026-12-08T23:13:55.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
+      "url": "https://github.com/advisories/GHSA-f35j-rhxv-rf2j",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -481,17 +329,17 @@
       }
     },
     {
-      "id": "0ae2610dd76afb2a",
+      "id": "a3b4e1e5edc65325",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@intlify/shared] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+      "title": "[@wbce-d9/directus9] d9 exposes GraphQL schema metadata when introspection is disabled",
       "summary": "",
-      "published": "2026-12-04T22:15:28.000Z",
+      "published": "2026-12-08T23:03:43.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+      "url": "https://github.com/advisories/GHSA-qgpj-xrc4-vf62",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -500,17 +348,17 @@
       }
     },
     {
-      "id": "d9a37daa859550bb",
+      "id": "73b73008bea23f74",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@intlify/vue-i18n-core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+      "title": "[@wbce-d9/api] d9 exposes GraphQL schema metadata when introspection is disabled",
       "summary": "",
-      "published": "2026-12-04T22:15:28.000Z",
+      "published": "2026-12-08T23:03:43.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+      "url": "https://github.com/advisories/GHSA-qgpj-xrc4-vf62",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -519,17 +367,17 @@
       }
     },
     {
-      "id": "d161021f9462de01",
+      "id": "7c91d0ccd78cf264",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@intlify/core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+      "title": "[@wbce-d9/directus9] d9 exposes sensitive hash fields in item revision history",
       "summary": "",
-      "published": "2026-12-04T22:15:28.000Z",
+      "published": "2026-12-08T23:00:10.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+      "url": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -538,17 +386,17 @@
       }
     },
     {
-      "id": "5b8854785f0b5d0c",
+      "id": "84ec457223e57bf1",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@intlify/core-base] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+      "title": "[@wbce-d9/api] d9 exposes sensitive hash fields in item revision history",
       "summary": "",
-      "published": "2026-12-04T22:15:28.000Z",
+      "published": "2026-12-08T23:00:10.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+      "url": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -557,20 +405,189 @@
       }
     },
     {
-      "id": "6146ea3449eedc4e",
+      "id": "62eb07f8511ed675",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@phala/dcap-qvl] dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
+      "summary": "",
+      "published": "2026-12-08T21:19:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "782d08b59ef8523d",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[frontmcp] frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+      "summary": "",
+      "published": "2026-12-08T21:16:40.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d1d91e11da959e45",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[html-minifier-next] HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
+      "summary": "",
+      "published": "2026-12-08T21:16:09.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-34rq-ghfm-r98r",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d77c7941ac45dd26",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/directus9] d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
+      "summary": "",
+      "published": "2026-12-08T18:11:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-776f-wxg7-434f",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "59bec5a24164d448",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/api] d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
+      "summary": "",
+      "published": "2026-12-08T18:11:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-776f-wxg7-434f",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "bf539df739fc910f",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/directus9] d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
+      "summary": "",
+      "published": "2026-12-08T18:10:03.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-636h-q6wh-5978",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "3d110b021b0cf98f",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/api] d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
+      "summary": "",
+      "published": "2026-12-08T18:10:03.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-636h-q6wh-5978",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "9225e13ed7aab7db",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/directus9] d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
+      "summary": "",
+      "published": "2026-12-08T18:09:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "c4ecc898d0f7db36",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/api] d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
+      "summary": "",
+      "published": "2026-12-08T18:09:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d2209fe596695f36",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation.",
-      "published": "2026-12-07T18:59:22Z",
+      "title": "Static systems with many black holes and positive cosmological constant",
+      "summary": "We construct static vacuum spacetimes with positive cosmological constant that contain any number of non-degenerate black holes inside a cosmological horizon. In particular, we show that static black hole uniqueness fails in the case of a positive cosmological constant. In de Sitter space, any number of small black holes with arbitrary mass ratios can be placed on a line through the centre of the static patch, with their mutual attraction balanced by the cosmological expansion. The black holes a",
+      "published": "2026-12-08T18:58:46Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG",
-        "cs.RO"
+        "gr-qc",
+        "math.DG"
       ],
-      "url": "https://arxiv.org/abs/2612.11710v1",
+      "url": "https://arxiv.org/abs/2612.13691v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -579,18 +596,18 @@
       }
     },
     {
-      "id": "555ea637b15bc658",
+      "id": "7a554f7075bc7d36",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
-      "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present W",
-      "published": "2026-12-07T18:59:18Z",
+      "title": "Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA",
+      "summary": "LISA is expected to detect signals from the coalescences of Massive Black Hole Binaries (MBHBs) with large signal-to-noise ratios, up to several thousands. This will open an unprecedented science case, but poses stringent requirements on the accuracy of our approximate waveform models used in data analysis, in order to ensure that systematic errors do not bias these high-precision measurements. In this work, we explore the effect of waveform systematics on MBHBs in LISA, considering only the sim",
+      "published": "2026-12-08T18:58:03Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.CV",
-        "cs.RO"
+        "gr-qc",
+        "astro-ph.IM"
       ],
-      "url": "https://arxiv.org/abs/2612.11709v1",
+      "url": "https://arxiv.org/abs/2612.13688v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -599,17 +616,18 @@
       }
     },
     {
-      "id": "471ef41664e5e036",
+      "id": "6bf91931bd5a6933",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Data-Aware Inductive Miner (Extended Version)",
-      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data n",
-      "published": "2026-12-07T18:58:19Z",
+      "title": "Classifier two-sample tests for searches for CP violation in multibody decays",
+      "summary": "Charge-Parity (CP) violation is a necessary ingredient to explain the observed matter--antimatter asymmetry of the Universe, yet the known sources within the Standard Model are insufficient to account for its magnitude. This motivates the search for CP-violating effects in a wide range of decay processes. Of particular interest are those where interference effects and other final-state interactions can potentially generate localised asymmetries across the decay phase space, which may be signific",
+      "published": "2026-12-08T18:57:44Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.AI"
+        "hep-ex",
+        "physics.data-an"
       ],
-      "url": "https://arxiv.org/abs/2612.11704v1",
+      "url": "https://arxiv.org/abs/2612.13686v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -618,96 +636,19 @@
       }
     },
     {
-      "id": "3e320b1d58469231",
+      "id": "a6a5ab4f5906d958",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
-      "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with",
-      "published": "2026-12-07T18:57:21Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV"
-      ],
-      "url": "https://arxiv.org/abs/2612.11702v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "706b9042e732853e",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access",
-      "summary": "Concurrent programming is central to modern language ecosystems, including Java, C++, Rust, and Go. Multi-producer multi-consumer (MPMC) queues are fundamental building blocks for message passing, concurrent collections, and coordination libraries, underpinning channel-based communication mechanisms such as Go channels. Their performance, progress guarantees, and memory bounds affect the scalability and predictability of systems built on top of them, while portability determines where they can b",
-      "published": "2026-12-07T18:56:51Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.DC"
-      ],
-      "url": "https://arxiv.org/abs/2612.11697v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "bff2080d988334bf",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Waveform inaccuracy and missing physics in LISA inference of heavy, aligned-spin black hole binaries",
-      "summary": "The Laser Interferometer Space Antenna (LISA) will observe gravitational waves from massive black hole binaries (MBHBs) with signal-to-noise ratios (SNRs) up to $\\sim 10^4$. At such SNRs, modeling errors can bias the inferred parameters and compromise LISA's science goals. We study systematic biases in Bayesian parameter estimation of high-mass ($M \\sim 10^7 M_\\odot$), aligned-spin MBHBs, using noiseless injections and a time-domain LISA response. We consider two sources of error: waveform-model",
-      "published": "2026-12-07T18:55:30Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "gr-qc"
-      ],
-      "url": "https://arxiv.org/abs/2612.11696v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "aa6d5ea5d2e44a85",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
-      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy'",
-      "published": "2026-12-07T18:54:03Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.IR",
-        "cs.AI",
-        "cs.DB"
-      ],
-      "url": "https://arxiv.org/abs/2612.11688v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "705a0e943608ba55",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a det",
-      "published": "2026-12-07T18:53:35Z",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call ",
+      "published": "2026-12-08T18:56:50Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CL",
-        "cs.AI"
+        "cs.AI",
+        "cs.SD"
       ],
-      "url": "https://arxiv.org/abs/2612.11687v1",
+      "url": "https://arxiv.org/abs/2612.13684v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -716,17 +657,19 @@
       }
     },
     {
-      "id": "a90bd1a87788f89c",
+      "id": "5e35352786b2c06f",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
-      "summary": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs m",
-      "published": "2026-12-07T18:53:34Z",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to s",
+      "published": "2026-12-08T18:55:21Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.CV"
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
       ],
-      "url": "https://arxiv.org/abs/2612.11686v1",
+      "url": "https://arxiv.org/abs/2612.13678v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -735,18 +678,100 @@
       }
     },
     {
-      "id": "d63b6ffe4add2da5",
+      "id": "fb5a22244c78d5b5",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
-      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack perf",
-      "published": "2026-12-07T18:52:31Z",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask wh",
+      "published": "2026-12-08T18:53:15Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "299adbd45415afbb",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premis",
+      "published": "2026-12-08T18:46:57Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.13667v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f9a1f80df92aa187",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extracti",
+      "published": "2026-12-08T18:40:24Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "q-bio.NC",
+        "cs.CL",
+        "q-bio.QM"
+      ],
+      "url": "https://arxiv.org/abs/2612.13658v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "1b68b7eec70d72ce",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Operator Spaces as a Localisation",
+      "summary": "We show that matricially normed spaces are equivalent to a certain category of Banach space enriched endoprofunctors. We recover the projective and Haagerup tensor products as Day convolution and the coend, respectively, and their duoidal interchange as an instance of the canonical duoidal structure on the endomorphism category of an right-adjoint pseudomonoid. We show that operator spaces are a localisation of the category of strong matricially normed spaces and use this to give another proof o",
+      "published": "2026-12-08T18:37:30Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.CT",
+        "math.OA",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.13655v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "a3d8b34a1f6f1076",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+      "summary": "Large language model (LLM) agents are reshaping automated vulnerability discovery, as they can understand code semantics to audit like human experts. However, existing LLM-based approaches are less capable of flexibly applying their security knowledge and reasoning to target repositories, leaving many sophisticated vulnerabilities undetected. In this paper, we propose ARGOT, a new paradigm for agentic vulnerability discovery. Specifically, ARGOT introduces a natural-language intermediate represe",
+      "published": "2026-12-08T18:35:11Z",
+      "impact_scope": "metadata-only",
+      "tags": [
         "cs.CR"
       ],
-      "url": "https://arxiv.org/abs/2612.11681v1",
+      "url": "https://arxiv.org/abs/2612.13651v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
