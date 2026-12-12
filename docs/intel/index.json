@@ -1,22 +1,22 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-11T14:12:20.047697+00:00",
+  "generated_at": "2026-12-12T14:06:03.390614+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 42,
+  "item_count": 27,
   "items": [
     {
-      "id": "e5f2d4422bbf956c",
+      "id": "9c8f64eb012453f3",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[braintrust] Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "title": "[Django] Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
       "summary": "",
-      "published": "2026-12-11T00:36:09.000Z",
+      "published": "2026-12-02T15:32:19.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
+      "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -25,17 +25,17 @@
       }
     },
     {
-      "id": "d75bd9967bd40823",
+      "id": "8d3b05b947520960",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[bracex] Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+      "title": "[Django] Django cache poisoning via incorrect normalization of dot-segment request paths",
       "summary": "",
-      "published": "2026-12-11T00:33:22.000Z",
+      "published": "2026-12-02T15:32:19.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-f5rx-pv38-28f9",
+      "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -44,17 +44,17 @@
       }
     },
     {
-      "id": "75f95da6d88ecc5f",
+      "id": "bea0e0beccba4439",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[holocron-sync] Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
+      "title": "[Django] Django vulnerable to SQL injection in range and in lookups involving percent signs",
       "summary": "",
-      "published": "2026-12-11T00:31:35.000Z",
+      "published": "2026-12-02T15:32:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-82ww-mx23-fmq6",
+      "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -63,17 +63,17 @@
       }
     },
     {
-      "id": "a0234757df4fe947",
+      "id": "21122b83b19a922c",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[holocron-sync] Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
+      "title": "[Django] Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
       "summary": "",
-      "published": "2026-12-11T00:31:16.000Z",
+      "published": "2026-12-02T15:32:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-fcw5-h6vw-hqqh",
+      "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -82,17 +82,17 @@
       }
     },
     {
-      "id": "4cbd9c687584d772",
+      "id": "478a1009c776aa65",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[holocron-sync] Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)",
+      "title": "[Django] Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
       "summary": "",
-      "published": "2026-12-11T00:30:57.000Z",
+      "published": "2026-12-02T15:32:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-wwxm-35r5-c6vw",
+      "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -101,17 +101,17 @@
       }
     },
     {
-      "id": "90689409922c02ca",
+      "id": "38a382822832c547",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[bracex] Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "title": "[Django] Django admin changelist allows related model data enumeration through pk alias lookups",
       "summary": "",
-      "published": "2026-12-11T00:29:07.000Z",
+      "published": "2026-12-02T15:32:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm",
+      "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -120,17 +120,17 @@
       }
     },
     {
-      "id": "429eb1b76a09c51c",
+      "id": "5b23e6af33c325f3",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[bracex] Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+      "title": "[Django] Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes",
       "summary": "",
-      "published": "2026-12-11T00:28:31.000Z",
+      "published": "2026-12-02T15:32:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r",
+      "url": "https://github.com/advisories/GHSA-2q44-jvmf-fqjp",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -139,207 +139,17 @@
       }
     },
     {
-      "id": "c74df9d7f0d54aca",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[hermes-agent] Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add",
-      "summary": "",
-      "published": "2026-12-10T00:06:48.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-8hwc-9vw4-p6q9",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "8033de31cd80a759",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[open-webui] Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
-      "summary": "",
-      "published": "2026-12-10T00:00:48.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "8ab6e30b3c1229f7",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[ray] Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
-      "summary": "",
-      "published": "2026-12-09T22:53:03.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "e9ad726e2e1e1835",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[django-cms] django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
-      "summary": "",
-      "published": "2026-12-09T22:00:02.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-mgv8-5r6j-2gjq",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "3290a036f08fdc20",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[thrift] Apache Thrift: Improper Handling of Highly Compressed Data",
-      "summary": "",
-      "published": "2026-07-27T12:31:16.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6h9h-5c4r-fqgf",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "1f172a32126cfe9e",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[fittrackee] FitTrackee: Map/route privacy bypass: precise GPS coordinates of a private route exposed via the chart_data API",
-      "summary": "",
-      "published": "2026-12-09T19:25:49.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-ccv3-xq4j-5gw7",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "02f56a370ed452ef",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[django-email-learning] django-email-learning: IDOR in CourseView allows any authenticated org member to view another organization's course",
-      "summary": "",
-      "published": "2026-12-09T19:25:19.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6w35-hmhh-pv63",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "40eadce6d9bb9980",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[django-cms] Delegated django CMS administrators can take over superuser accounts",
-      "summary": "",
-      "published": "2026-12-09T00:46:30.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "65d11d36c7d21fcc",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[django-cms] django-cms missing authorization exposes non-PageContent plugin content",
-      "summary": "",
-      "published": "2026-12-09T00:43:27.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "35c15b7452507606",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[django-cms] django-cms privilege escalation via global page permissions",
-      "summary": "",
-      "published": "2026-12-09T00:41:22.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "08fab03cb5bc5e8b",
+      "id": "2b3553beafc4b5a1",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@tinyhttp/res] tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+      "title": "[convex] convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
       "summary": "",
-      "published": "2026-12-11T00:38:47.000Z",
+      "published": "2026-12-12T00:40:34.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83",
+      "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -348,17 +158,17 @@
       }
     },
     {
-      "id": "545b8a94c734044e",
+      "id": "3c00db19c41d2df5",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@tinyhttp/send] tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
+      "title": "[convex] convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
       "summary": "",
-      "published": "2026-12-11T00:37:22.000Z",
+      "published": "2026-12-12T00:38:49.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g",
+      "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -367,17 +177,17 @@
       }
     },
     {
-      "id": "4409ba04e7ec61f7",
+      "id": "75e902e93b3ca468",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[braintrust] Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+      "title": "[convex-helpers] convex-helpers: Default-deny RLS bypass via ID-only database calls",
       "summary": "",
-      "published": "2026-12-11T00:35:49.000Z",
+      "published": "2026-12-12T00:21:24.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
+      "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -386,17 +196,17 @@
       }
     },
     {
-      "id": "b330aa250f429d87",
+      "id": "d6250484cfd73c70",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@opena2a/aim-sdk] OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+      "title": "[@convex-dev/auth] Convex-dev/auth: Account takeover via verification-code brute force",
       "summary": "",
-      "published": "2026-12-11T00:32:17.000Z",
+      "published": "2026-12-12T00:16:36.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-m735-6r63-9h7q",
+      "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -405,17 +215,17 @@
       }
     },
     {
-      "id": "f5796f6928424b34",
+      "id": "84e67031a34add22",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[kanban] Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "title": "[@wbce-d9/directus9] d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
       "summary": "",
-      "published": "2026-12-11T00:24:15.000Z",
+      "published": "2026-12-12T00:00:13.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv",
+      "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -424,17 +234,17 @@
       }
     },
     {
-      "id": "cc4326b310d1d63b",
+      "id": "24a517a3edddc6ce",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[mongodb] MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+      "title": "[@wbce-d9/api] d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
       "summary": "",
-      "published": "2026-12-10T23:11:32.000Z",
+      "published": "2026-12-12T00:00:13.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
+      "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -443,17 +253,17 @@
       }
     },
     {
-      "id": "913a82a14a1b01c1",
+      "id": "1c0263445948e0ba",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[css-what] css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+      "title": "[@wbce-d9/directus9] d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
       "summary": "",
-      "published": "2026-12-10T00:04:39.000Z",
+      "published": "2026-12-11T23:57:45.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
+      "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -462,17 +272,17 @@
       }
     },
     {
-      "id": "c4dfc8332b0f1eda",
+      "id": "f84daf1c9ed16421",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[css-what] css-what: Deeply nested selectors overflow the parser call stack",
+      "title": "[@wbce-d9/api] d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
       "summary": "",
-      "published": "2026-12-10T00:04:17.000Z",
+      "published": "2026-12-11T23:57:45.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
+      "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -481,17 +291,17 @@
       }
     },
     {
-      "id": "d6a5202fdecfee8b",
+      "id": "9333b18e93cb076c",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[css-what] css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+      "title": "[@wbce-d9/directus9] d9: Directus GraphQL Field Duplication Denial of Service",
       "summary": "",
-      "published": "2026-12-10T00:04:02.000Z",
+      "published": "2026-12-11T23:55:22.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
+      "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -500,17 +310,17 @@
       }
     },
     {
-      "id": "de7a3d3e341a3bed",
+      "id": "776c57440a845d98",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[protobufjs] protobufjs: Unbounded recursion in Any.fromObject conversion",
+      "title": "[@wbce-d9/api] d9: Directus GraphQL Field Duplication Denial of Service",
       "summary": "",
-      "published": "2026-12-09T23:59:50.000Z",
+      "published": "2026-12-11T23:55:22.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-vr58-973w-rrxh",
+      "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -519,17 +329,17 @@
       }
     },
     {
-      "id": "80bd7f2276a38988",
+      "id": "571b6bc710cf8a85",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[protobufjs] protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
+      "title": "[@wbce-d9/directus9] d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
       "summary": "",
-      "published": "2026-12-09T23:59:17.000Z",
+      "published": "2026-12-11T23:39:20.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q",
+      "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -538,17 +348,17 @@
       }
     },
     {
-      "id": "820a9b22263efca8",
+      "id": "5f294ee8ece12558",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[protobufjs] protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
+      "title": "[@wbce-d9/api] d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
       "summary": "",
-      "published": "2026-12-09T23:58:53.000Z",
+      "published": "2026-12-11T23:39:20.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-v773-3wx6-qc35",
+      "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -557,17 +367,17 @@
       }
     },
     {
-      "id": "878f4f4f4aee8fca",
+      "id": "9d4812d86fcfc69f",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[mongoose] Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
+      "title": "[@wbce-d9/directus9] d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
       "summary": "",
-      "published": "2026-12-09T23:02:46.000Z",
+      "published": "2026-12-11T23:35:14.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5554-xpxf-j3jr",
+      "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -576,17 +386,17 @@
       }
     },
     {
-      "id": "92613a00551afb92",
+      "id": "6e91354cdf93728a",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@enclave-vm/core] Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
+      "title": "[@wbce-d9/api] d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
       "summary": "",
-      "published": "2026-12-09T22:54:18.000Z",
+      "published": "2026-12-11T23:35:14.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5",
+      "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -595,17 +405,17 @@
       }
     },
     {
-      "id": "dee3e8d9c51ceb26",
+      "id": "3647e8e8cfe27ba3",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@enclave-vm/core] Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
+      "title": "[@wbce-d9/directus9] d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
       "summary": "",
-      "published": "2026-12-09T22:53:34.000Z",
+      "published": "2026-12-11T23:34:40.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-j3v4-xfqw-7r96",
+      "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -614,17 +424,17 @@
       }
     },
     {
-      "id": "c9a87c21e8931900",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We a",
-      "published": "2026-12-10T18:59:58Z",
+      "id": "d568d9db6e0cd1d0",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/api] d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+      "summary": "",
+      "published": "2026-12-11T23:34:40.000Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.CV"
+        "severity"
       ],
-      "url": "https://arxiv.org/abs/2612.17346v1",
+      "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -633,20 +443,17 @@
       }
     },
     {
-      "id": "585bdb438f323bc3",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
-      "summary": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This phenomenon is important for both technological applications and fundamental understanding of QD defect states and photophysics. Plasmonic nanocavities elicit unconventional optical behaviours from QDs, due to their extreme optical field confinemen",
-      "published": "2026-12-10T18:59:51Z",
+      "id": "090c2c54d20ce632",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[unzipper] unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+      "summary": "",
+      "published": "2026-12-07T22:12:24.000Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cond-mat.mes-hall",
-        "cond-mat.mtrl-sci",
-        "physics.optics",
-        "quant-ph"
+        "severity"
       ],
-      "url": "https://arxiv.org/abs/2612.17341v1",
+      "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -655,18 +462,17 @@
       }
     },
     {
-      "id": "250b28b0eee5648c",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks wi",
-      "published": "2026-12-10T18:59:33Z",
+      "id": "43ddc092e21f7a4c",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/directus9] d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+      "summary": "",
+      "published": "2026-12-11T23:00:55.000Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.CV",
-        "cs.AI"
+        "severity"
       ],
-      "url": "https://arxiv.org/abs/2612.17336v1",
+      "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -675,17 +481,17 @@
       }
     },
     {
-      "id": "1257bc429a0cf261",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM t",
-      "published": "2026-12-10T18:59:30Z",
+      "id": "b3aa2f1aadba7ce8",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/api] d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+      "summary": "",
+      "published": "2026-12-11T23:00:55.000Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.AI"
+        "severity"
       ],
-      "url": "https://arxiv.org/abs/2612.17333v1",
+      "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -694,118 +500,17 @@
       }
     },
     {
-      "id": "93f6e917af947301",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or ",
-      "published": "2026-12-10T18:58:48Z",
+      "id": "28e4092b5511dc27",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@wbce-d9/directus9] d9: Public registration sends the verification email to the submitted address instead of the matched account",
+      "summary": "",
+      "published": "2026-12-11T23:00:24.000Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.HC",
-        "cs.AI"
+        "severity"
       ],
-      "url": "https://arxiv.org/abs/2612.17326v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "953457c0d908dc16",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "A reliable AI-powered Kaplan-Meier estimator",
-      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population, who are not in the trial and whose outcomes are unknown. We describe a nonparametric estimator for t",
-      "published": "2026-12-10T18:58:07Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "stat.ML",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2612.17321v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a039ff2ccf0710a7",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
-      "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them.   This perspective examines alignment through seven representational shifts drawing on sociology, industrial history, urban planning, oncology, and philosophy of technology. The tobacco precedent dis",
-      "published": "2026-12-10T18:54:48Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI",
-        "cs.CY"
-      ],
-      "url": "https://arxiv.org/abs/2612.17306v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "aa8fa4d6681ed083",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "How AI Agents Refactor, and How We Perceive It",
-      "summary": "Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of how devel- opers articulate their refactoring needs when interacting with these agents in GitHub pull requests (PRs), as well as how AI agents process and respond to such refactoring-related PRs. Aims. To address this gap,",
-      "published": "2026-12-10T18:45:53Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.SE"
-      ],
-      "url": "https://arxiv.org/abs/2612.17282v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "5dd91a9eeb683590",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
-      "summary": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits. We present DocTwin, a paired and factorized dataset and evaluation framework built on this principle with 32k/3.7k/7.6k train/val/test samples. DocTwin spans six public corpora of ",
-      "published": "2026-12-10T18:44:12Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.17277v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "87d8365416bb40e5",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Intervened partial replay for multi-turn agent trajectory repair",
-      "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we consider measuring agent reliability in multi-turn interactions as life testing and construct local i",
-      "published": "2026-12-10T18:41:41Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.MA"
-      ],
-      "url": "https://arxiv.org/abs/2612.17271v1",
+      "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
