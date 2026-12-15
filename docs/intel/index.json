@@ -1,10 +1,48 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-14T13:07:38.753119+00:00",
+  "generated_at": "2026-12-15T18:57:27.708050+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 37,
+  "item_count": 28,
   "items": [
+    {
+      "id": "aea2f76e5b081c4b",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[open-webui] Open WebUI denial of service through endpoint for converting markdown",
+      "summary": "",
+      "published": "2025-03-20T12:32:47.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5v9m-57mq-qc75",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "7463ecb4ef1a0dcf",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[open-webui] Open WebUI Vulnerable to Cross-Site Scripting (XSS) via Chat File Upload",
+      "summary": "",
+      "published": "2025-03-20T12:32:45.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-j274-m559-cj4j",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "9c8f64eb012453f3",
       "source": "github-advisory-pip",
@@ -120,17 +158,169 @@
       }
     },
     {
-      "id": "5b23e6af33c325f3",
-      "source": "github-advisory-pip",
+      "id": "0b7ad22768b509ea",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[Django] Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes",
+      "title": "[tedious] tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
       "summary": "",
-      "published": "2026-12-02T15:32:18.000Z",
+      "published": "2026-12-14T22:07:23.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-2q44-jvmf-fqjp",
+      "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "c8ba7d6a8c6fd534",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[tedious] Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "summary": "",
+      "published": "2026-12-11T21:32:53.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-667v-p4hv-c6vx",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "5a6c8954fe68fddb",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[parse-nested-form-data] parse-nested-form-data vulnerable to denial of service via large array indices",
+      "summary": "",
+      "published": "2026-12-14T18:05:20.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "8e21a568e89f778d",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[parse-nested-form-data] Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+      "summary": "",
+      "published": "2026-12-11T21:32:55.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-rxmq-gmrf-5fpx",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "fb657b2ad791aedc",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@convex-dev/auth] Convex Auth v1: Account takeover with phone sign-in",
+      "summary": "",
+      "published": "2026-12-14T16:22:22.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "6f17cdbb7a73070f",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@convex-dev/auth] Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "summary": "",
+      "published": "2026-12-14T16:20:54.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f71414b75930223e",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[convex] Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+      "summary": "",
+      "published": "2026-12-14T16:17:11.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "3f9367bb8d1bd7fd",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[convex] Convex CLI improperly validates local deployment backend versions",
+      "summary": "",
+      "published": "2026-12-14T16:13:57.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "9a1de2626d978f19",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@convex-dev/auth] convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+      "summary": "",
+      "published": "2026-12-14T16:11:20.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -340,374 +530,6 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "5f294ee8ece12558",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/api] d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
-      "summary": "",
-      "published": "2026-12-11T23:39:20.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "9d4812d86fcfc69f",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
-      "summary": "",
-      "published": "2026-12-11T23:35:14.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "6e91354cdf93728a",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/api] d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
-      "summary": "",
-      "published": "2026-12-11T23:35:14.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "3647e8e8cfe27ba3",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
-      "summary": "",
-      "published": "2026-12-11T23:34:40.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "d568d9db6e0cd1d0",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/api] d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
-      "summary": "",
-      "published": "2026-12-11T23:34:40.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "090c2c54d20ce632",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[unzipper] unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
-      "summary": "",
-      "published": "2026-12-07T22:12:24.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "43ddc092e21f7a4c",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
-      "summary": "",
-      "published": "2026-12-11T23:00:55.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "b3aa2f1aadba7ce8",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/api] d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
-      "summary": "",
-      "published": "2026-12-11T23:00:55.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "28e4092b5511dc27",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Public registration sends the verification email to the submitted address instead of the matched account",
-      "summary": "",
-      "published": "2026-12-11T23:00:24.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "733af6c5c89a748f",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-      "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language unde",
-      "published": "2026-12-11T18:59:59Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV"
-      ],
-      "url": "https://arxiv.org/abs/2612.19038v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "799b40c0adac6d27",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "The Three Fates of the Proton in Minimal Unified Theories",
-      "summary": "We complete the classification of gauge-mediated proton decay in minimal unified theories by calculating the rate in electroweak-flavor unification. With solely the Standard Model fermions and three right-handed neutrinos, there are five such theories. The classic three unify one generation at a time. In $SU(5)$ and $\\mathrm{Spin}(10)$, gauge boson exchange mediates proton decay, while in Pati-Salam the three generations protect the proton by the same discrete global symmetry as in the Standard ",
-      "published": "2026-12-11T18:59:51Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "hep-ph"
-      ],
-      "url": "https://arxiv.org/abs/2612.19036v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4f3fe255c94180f8",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "EigenMark : Robust and Undetectable Image Watermarking",
-      "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error ",
-      "published": "2026-12-11T18:59:06Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2612.19030v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f7f8561f397774e9",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
-      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale ",
-      "published": "2026-12-11T18:59:04Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2612.19029v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "22dc23b42ac90d63",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
-      "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent ha",
-      "published": "2026-12-11T18:57:36Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.19022v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "52ec484e1be59357",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at ",
-      "published": "2026-12-11T18:56:09Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2612.19018v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "3bec99e88c1bb5e8",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
-      "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---se",
-      "published": "2026-12-11T18:56:07Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.19017v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4df64bd472f1de0d",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
-      "summary": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks incomplete and potentially misleading, since differences in input-dependent behavior which influence the learnability of backdoor attacks remain unaccounted for. In this paper, we argue that a principled metric for measuring",
-      "published": "2026-12-11T18:55:43Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2612.19015v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "81ce6e25f800a33d",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Characterization of the NAPA-p2 Timing Pixel Prototype",
-      "summary": "Future $e^+e^-$ colliders require low-mass tracking detectors and highly granular electromagnetic calorimeters, motivating pixel sensors with fine spatial resolution, low power consumption, and timing capabilities. Monolithic active pixel sensors (MAPS) integrate the sensing volume and front-end electronics in the same CMOS process, enabling thin, finely segmented detectors with a low material budget. Timing information on the $\\mathcal{O}(20~\\mathrm{ns})$ scale can support bunch-crossing associ",
-      "published": "2026-12-11T18:48:44Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "physics.ins-det"
-      ],
-      "url": "https://arxiv.org/abs/2612.18997v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c705e6747e76be61",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "The OpenPhysics Research Environment",
-      "summary": "Large language models have recently become useful tools for theoretical physics, and their rapidly evolving capabilities make it unclear how they will impact the future of our field. By focusing on the needs of human physicists, we propose a set of principles for building AI tools that empower the researcher. Guided by these ideas, we introduce OpenPhysics, an open source research environment built by and for working theoretical physicists. In OpenPhysics, the user and LLM agents work on a share",
-      "published": "2026-12-11T18:46:46Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "hep-th",
-        "gr-qc",
-        "hep-ph"
-      ],
-      "url": "https://arxiv.org/abs/2612.18991v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
