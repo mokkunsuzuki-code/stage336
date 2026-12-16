@@ -1,10 +1,29 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-15T18:57:27.708050+00:00",
+  "generated_at": "2026-12-16T11:23:00.975247+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 28,
+  "item_count": 27,
   "items": [
+    {
+      "id": "7c0f9d26c0df2874",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[hermes-agent] hermes-agent path traversal in `skill_view` can disclose files outside the skills directory",
+      "summary": "",
+      "published": "2026-07-06T00:30:23.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-xq87-v97r-jw5g",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "aea2f76e5b081c4b",
       "source": "github-advisory-pip",
@@ -150,6 +169,120 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "b9bade8a22f1840a",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "summary": "",
+      "published": "2026-12-15T21:16:58.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "510c5c21cd508f3d",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[coder.coder-remote] Coder VS Code extension allowed workspace settings to trigger command execution",
+      "summary": "",
+      "published": "2026-12-15T21:12:36.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "85616dbb7730a64f",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[bootbox] Bootbox.js Cross Site Scripting vulnerability",
+      "summary": "",
+      "published": "2023-11-14T18:30:24.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-m4ch-4m5f-2gp6",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "9ed7629d0ee134ab",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[vue-i18n] Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
+      "summary": "",
+      "published": "2026-12-04T21:24:58.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "546153992e47250e",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[network-ai] network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+      "summary": "",
+      "published": "2026-12-15T16:30:33.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "69d7261a511e4c18",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[network-ai] Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+      "summary": "",
+      "published": "2026-12-15T16:28:57.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -378,158 +511,6 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "d6250484cfd73c70",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@convex-dev/auth] Convex-dev/auth: Account takeover via verification-code brute force",
-      "summary": "",
-      "published": "2026-12-12T00:16:36.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "84e67031a34add22",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
-      "summary": "",
-      "published": "2026-12-12T00:00:13.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "24a517a3edddc6ce",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/api] d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
-      "summary": "",
-      "published": "2026-12-12T00:00:13.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "1c0263445948e0ba",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-      "summary": "",
-      "published": "2026-12-11T23:57:45.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f84daf1c9ed16421",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/api] d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-      "summary": "",
-      "published": "2026-12-11T23:57:45.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "9333b18e93cb076c",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Directus GraphQL Field Duplication Denial of Service",
-      "summary": "",
-      "published": "2026-12-11T23:55:22.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "776c57440a845d98",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/api] d9: Directus GraphQL Field Duplication Denial of Service",
-      "summary": "",
-      "published": "2026-12-11T23:55:22.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "571b6bc710cf8a85",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
-      "summary": "",
-      "published": "2026-12-11T23:39:20.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
