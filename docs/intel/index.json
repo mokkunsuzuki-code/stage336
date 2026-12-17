@@ -1,10 +1,67 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-16T11:23:00.975247+00:00",
+  "generated_at": "2026-12-17T05:06:49.458389+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 27,
+  "item_count": 45,
   "items": [
+    {
+      "id": "46c0981eb3f28b33",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[monailabel] MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+      "summary": "",
+      "published": "2026-12-16T21:47:55.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "045dc458e13a965c",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[vllm] vllm: Oversized images can exhaust server memory and disrupt service",
+      "summary": "",
+      "published": "2026-12-16T18:30:48.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "36317a726fce10a7",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[vllm] vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+      "summary": "",
+      "published": "2026-12-16T18:29:17.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "7c0f9d26c0df2874",
       "source": "github-advisory-pip",
@@ -158,17 +215,55 @@
       }
     },
     {
-      "id": "38a382822832c547",
-      "source": "github-advisory-pip",
+      "id": "a551c583d47b9b44",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[Django] Django admin changelist allows related model data enumeration through pk alias lookups",
+      "title": "[hfs] Rejetto HFS: Predictable session signing enables remote code execution",
       "summary": "",
-      "published": "2026-12-02T15:32:18.000Z",
+      "published": "2026-07-13T18:30:54.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
+      "url": "https://github.com/advisories/GHSA-xxrm-3f86-v97j",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "5e6d74791db3709a",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[vite-plus] Vite: Network-exposed development server permits remote code execution",
+      "summary": "",
+      "published": "2026-12-16T17:26:37.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "322b3a61dfc2faf2",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[vite] Vite: Network-exposed development server permits remote code execution",
+      "summary": "",
+      "published": "2026-12-16T17:26:37.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -386,17 +481,17 @@
       }
     },
     {
-      "id": "6f17cdbb7a73070f",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@convex-dev/auth] Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-      "summary": "",
-      "published": "2026-12-14T16:20:54.000Z",
+      "id": "dd48a82e9f04d82f",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP Cheat Sheet Series P-256 and the move off classical public-key crypto",
+      "summary": "A major shift in elliptic curve security is prompting OWASP to take a precautionary approach. Discover what’s changing across TLS, JWTs, and passkeys, and what developers need to know.",
+      "published": "Thu, 10 Dec 2026 14:39:00 GMT",
       "impact_scope": "metadata-only",
       "tags": [
-        "severity"
+        "Projects"
       ],
-      "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+      "url": "https://owasp.org/news/owasp-cheat-sheet-series-p-256",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -405,17 +500,17 @@
       }
     },
     {
-      "id": "f71414b75930223e",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[convex] Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-      "summary": "",
-      "published": "2026-12-14T16:17:11.000Z",
+      "id": "bde1467d56f68fab",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP Foundation Welcomes Grant Williams, as Community Support Associate",
+      "summary": "We’re excited to welcome Grant Williams as the newest member of the OWASP Foundation team, joining us as our Community Support Associate!",
+      "published": "Thu, 03 Dec 2026 16:19:00 GMT",
       "impact_scope": "metadata-only",
       "tags": [
-        "severity"
+        "News"
       ],
-      "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+      "url": "https://owasp.org/news/owasp-foundation-welcomes-grant-williams",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -424,17 +519,17 @@
       }
     },
     {
-      "id": "3f9367bb8d1bd7fd",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[convex] Convex CLI improperly validates local deployment backend versions",
-      "summary": "",
-      "published": "2026-12-14T16:13:57.000Z",
+      "id": "492b66e056b1855a",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "The OWASP Foundation appoints Diego Cotelo as IT Operations Specialist",
+      "summary": "The OWASP Foundation is pleased to announce the appointment of Diego Cotelo as IT Operations Specialist",
+      "published": "Wed, 25 Nov 2026 12:00:00 GMT",
       "impact_scope": "metadata-only",
       "tags": [
-        "severity"
+        "News"
       ],
-      "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
+      "url": "https://owasp.org/news/appointment-diego-cotelo-as-it-operations-specialist",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -443,17 +538,17 @@
       }
     },
     {
-      "id": "9a1de2626d978f19",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@convex-dev/auth] convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
-      "summary": "",
-      "published": "2026-12-14T16:11:20.000Z",
+      "id": "f1143138d6d011e9",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP Top 10 Neocloud & AI Data Center Security Risks: Securing the Layer AI Runs On",
+      "summary": "A new OWASP Incubator Project gives neocloud providers, neocloud users, and AI data center operators a shared framework for understanding and addressing AI infrastructure security risks.",
+      "published": "Wed, 11 Nov 2026 09:34:00 GMT",
       "impact_scope": "metadata-only",
       "tags": [
-        "severity"
+        "Projects"
       ],
-      "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
+      "url": "https://owasp.org/news/owasp-top-10-neocloud",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -462,17 +557,17 @@
       }
     },
     {
-      "id": "2b3553beafc4b5a1",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[convex] convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
-      "summary": "",
-      "published": "2026-12-12T00:40:34.000Z",
+      "id": "cb808f4c6816af1e",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP Foundation Welcomes Lori Meagher as Associate Executive Director",
+      "summary": "The OWASP Foundation is pleased to announce the appointment of Lori Meagher, MSA, SHRM-CP, as Associate Executive Director.",
+      "published": "Thu, 15 Oct 2026 20:00:00 GMT",
       "impact_scope": "metadata-only",
       "tags": [
-        "severity"
+        "News"
       ],
-      "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
+      "url": "https://owasp.org/news/owasp-foundation-welcomes-lori-meagher",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -481,17 +576,17 @@
       }
     },
     {
-      "id": "3c00db19c41d2df5",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[convex] convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-      "summary": "",
-      "published": "2026-12-12T00:38:49.000Z",
+      "id": "5266fb8f3c4e116d",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "CHAMELEON-REN: An Adaptive Web Honeypot for Research & Education Networks",
+      "summary": "A fork of the OWASP Web Honeypot Project, and its first production-ready version, funded by the GÉANT Community Innovation Grant.",
+      "published": "Thu, 08 Oct 2026 10:48:00 GMT",
       "impact_scope": "metadata-only",
       "tags": [
-        "severity"
+        "Projects"
       ],
-      "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
+      "url": "https://owasp.org/news/chameleon-ren-an-adaptive-web-honeypot",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -500,17 +595,268 @@
       }
     },
     {
-      "id": "75e902e93b3ca468",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[convex-helpers] convex-helpers: Default-deny RLS bypass via ID-only database calls",
-      "summary": "",
-      "published": "2026-12-12T00:21:24.000Z",
+      "id": "e0dc9c06330b9383",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "Secure Authentication Implemented on the OWASP Website",
+      "summary": "Today, we rolled out secure single sign-on for all Google users and passkey support for community members who don't have an owasp.org email address.",
+      "published": "Thu, 24 Sep 2026 13:05:00 GMT",
       "impact_scope": "metadata-only",
       "tags": [
-        "severity"
+        "News"
       ],
-      "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
+      "url": "https://owasp.org/news/secure-authentication-implemented-on-the-owasp-website",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "55395890c2f1a29d",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP Website Fixes",
+      "summary": "The new website has had over 70 feature enhancements and bugs closed since launch. Let's find them all!",
+      "published": "Wed, 23 Sep 2026 04:55:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "News",
+        "OWASP-Web-Site"
+      ],
+      "url": "https://owasp.org/news/owasp-website-fixes",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d02384fee0d52212",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP VulnerableApp: Building a Benchmark for the Next Generation of Security Scanners",
+      "summary": "Security scanners are getting better, but how do we actually know how good they are?",
+      "published": "Tue, 22 Sep 2026 17:26:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "Projects"
+      ],
+      "url": "https://owasp.org/news/owasp-vulnerableapp-builds-a-benchmark",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "8dbcccb39c142f8c",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP MAS worked with the Dutch EUDI program to create the OWASP MAS EUDI Wallet Profile",
+      "summary": "As part of the work to develop certification for the European Digital Identity Wallet (EUDIW), the OWASP MAS team partnered with the EUDI team to create the OWASP MAS EUDI Wallet Profile.",
+      "published": "Fri, 18 Sep 2026 08:59:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "News"
+      ],
+      "url": "https://owasp.org/news/owasp-mas-worked-with-eudi-program",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "8210950639d2eab2",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "Eclipse Foundation and OWASP Join Forces to Strengthen Open Source Security and CRA Readiness",
+      "summary": "Strategic collaboration will unite two global open source communities to advance security practices, support maintainers and stewards, and help organisations prepare for the EU Cyber Resilience Act.",
+      "published": "Thu, 30 Jul 2026 18:36:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "News"
+      ],
+      "url": "https://owasp.org/news/eclipse-foundation-and-owasp",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "4f1b14d0b51f8649",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "Aikido and OWASP bring agentic Code Audit to the global AppSec community",
+      "summary": "Aikido Security and OWASP launch a new individual member benefit: pentester-grade code audits, powered by AI reasoning.",
+      "published": "Thu, 18 Jun 2026 07:43:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "News",
+        "Aikido"
+      ],
+      "url": "https://owasp.org/news/aikido-and-owasp-bring-agentic-code-audit-to-the-global-appsec-community",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "1e218446e44ea077",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "Community update regarding Richard Greenberg",
+      "summary": "For community clarity following several recent announcements by ISSA and Richard Greenberg, OWASP confirms that Richard Greenberg’s membership and participation in all OWASP activities was terminated in August 2023.",
+      "published": "Thu, 18 Jun 2026 07:42:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "Community"
+      ],
+      "url": "https://owasp.org/news/community-update-regarding-richard-greenberg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "e78465c46b4b2c8f",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP Dependency-Track 5.0 Is Now Generally Available",
+      "summary": "The largest redesign in the project’s history brings horizontal scaling, fault tolerance, and software supply chain integrity verification to the widely used open source platform.",
+      "published": "Tue, 09 Jun 2026 07:47:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "Projects"
+      ],
+      "url": "https://owasp.org/news/owasp-dependency-track-5-0-is-now-generally-available",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "e016cc6f3133addf",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP CVE Lite CLI Graduates to Lab Project Status",
+      "summary": "CVE Lite CLI, a fast open source dependency vulnerability scanner for JavaScript and TypeScript projects, has graduated to OWASP Lab Project status three months after its initial release.",
+      "published": "Sat, 06 Jun 2026 07:40:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "Projects"
+      ],
+      "url": "https://owasp.org/news/owasp-cve-lite-cli-graduates-to-lab-project-status",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "bfbf130ff6dcc3b4",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "Juice Shop v20.0.0 — a fresh squeeze of features, now with AI",
+      "summary": "After months of work on the develop branch, OWASP Juice Shop v20.0.0 is ready to serve. This is a major version bump packed with new challenges, a redesigned storefront, and a long list of under-the-hood improvements. Read on to learn what’s new in this release.",
+      "published": "Wed, 13 May 2026 07:49:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "Projects",
+        "juice-shop"
+      ],
+      "url": "https://owasp.org/news/juice-shop-v20-0-0-a-fresh-squeeze-of-features-now-with-ai",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d93694d1d74c048d",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "Google Summer of Code 2026!",
+      "summary": "On behalf of the entire OWASP Foundation, it is our absolute pleasure to welcome 26 new contributors to Google Summer of Code 2026. This summer, you're not just writing code, you're helping build a more secure world, one commit at a time.",
+      "published": "Mon, 11 May 2026 16:04:58 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "News",
+        "GSoC"
+      ],
+      "url": "https://owasp.org/news/gsoc2026",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "13081444439c554b",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "Welcome to the Google Summer of Code 2026!",
+      "summary": "On behalf of the entire OWASP Foundation, it is our absolute pleasure to welcome 26 new contributors to Google Summer of Code 2026. This summer, you're not just writing code, you're helping build a more secure world, one commit at a time.",
+      "published": "Mon, 11 May 2026 07:00:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "News"
+      ],
+      "url": "https://owasp.org/news/gsoc-2026",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "ee617c1c221833bd",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "OWASP Foundation Unveils Its Strategic Plan for a World Without Insecure Software",
+      "summary": "The OWASP Foundation is entering a defining moment. This strategic plan outlines how OWASP will move from being a recognized voice in security to a truly transformative force in the industry. Inside this document, you’ll find a clear roadmap for tackling one of the most urgent challenges of our time: eliminating insecure software at scale.",
+      "published": "Tue, 05 May 2026 07:00:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "News"
+      ],
+      "url": "https://owasp.org/news/owasp-unveils-strategic-plan-world-without-insecure-software",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "15993d5dc4ea23a4",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "The OWASP Foundation appoints Missie Lindsey as Director of Corporate Relations",
+      "summary": "New Orleans, LA — The OWASP Foundation is pleased to announce the appointment of Missie Lindsey as Director of Corporate Relations. Missie brings more than 18 years of experience in B2B marketing, corporate partnerships, and account-based engagement across technology, trade, and mission driven organizations.",
+      "published": "Sun, 26 Apr 2026 17:02:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "News"
+      ],
+      "url": "https://owasp.org/news/the-owasp-foundation-appoints-missie-lindsey-as-director-of-corporate-relations",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
