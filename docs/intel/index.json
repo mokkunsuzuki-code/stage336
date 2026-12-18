@@ -1,10 +1,124 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-17T05:06:49.458389+00:00",
+  "generated_at": "2026-12-18T04:33:53.761613+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 45,
+  "item_count": 42,
   "items": [
+    {
+      "id": "7c73a6d03a83b65d",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
+      "summary": "",
+      "published": "2026-11-03T18:31:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "31503f1abc937b12",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
+      "summary": "",
+      "published": "2026-11-03T18:31:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "b9a7067a122c38fd",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
+      "summary": "",
+      "published": "2026-10-06T15:32:01.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f98b9a469031977b",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
+      "summary": "",
+      "published": "2026-10-06T15:32:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "bb0d94b8d954f00a",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
+      "summary": "",
+      "published": "2026-10-06T15:32:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "c9802095a4a79992",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
+      "summary": "",
+      "published": "2026-10-06T15:32:00.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "46c0981eb3f28b33",
       "source": "github-advisory-pip",
@@ -36,177 +150,6 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "36317a726fce10a7",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[vllm] vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
-      "summary": "",
-      "published": "2026-12-16T18:29:17.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "7c0f9d26c0df2874",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[hermes-agent] hermes-agent path traversal in `skill_view` can disclose files outside the skills directory",
-      "summary": "",
-      "published": "2026-07-06T00:30:23.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-xq87-v97r-jw5g",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "aea2f76e5b081c4b",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[open-webui] Open WebUI denial of service through endpoint for converting markdown",
-      "summary": "",
-      "published": "2025-03-20T12:32:47.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-5v9m-57mq-qc75",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "7463ecb4ef1a0dcf",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[open-webui] Open WebUI Vulnerable to Cross-Site Scripting (XSS) via Chat File Upload",
-      "summary": "",
-      "published": "2025-03-20T12:32:45.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-j274-m559-cj4j",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "9c8f64eb012453f3",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
-      "summary": "",
-      "published": "2026-12-02T15:32:19.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "8d3b05b947520960",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django cache poisoning via incorrect normalization of dot-segment request paths",
-      "summary": "",
-      "published": "2026-12-02T15:32:19.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "bea0e0beccba4439",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django vulnerable to SQL injection in range and in lookups involving percent signs",
-      "summary": "",
-      "published": "2026-12-02T15:32:18.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "21122b83b19a922c",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
-      "summary": "",
-      "published": "2026-12-02T15:32:18.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "478a1009c776aa65",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
-      "summary": "",
-      "published": "2026-12-02T15:32:18.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -473,6 +416,25 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "803b0e5800002121",
+      "source": "owasp-news",
+      "category": "owasp-update",
+      "title": "A new milestone for the OWASP AI Exchange: AI Security Professional (AISP), OWASP's first certification, premieres at Global AppSec San Francisco",
+      "summary": "First cohort of 28 professionals trained by AI Exchange founder Rob van der Veer; OWASP and EXIN agree to deepen their collaboration and announce \"Securing AI\" sessions with chapters worldwide from 2027",
+      "published": "Thu, 17 Dec 2026 10:54:00 GMT",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "News"
+      ],
+      "url": "https://owasp.org/news/a-new-milestone-for-the-owasp-ai-exchange",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -838,25 +800,6 @@
         "News"
       ],
       "url": "https://owasp.org/news/owasp-unveils-strategic-plan-world-without-insecure-software",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "15993d5dc4ea23a4",
-      "source": "owasp-news",
-      "category": "owasp-update",
-      "title": "The OWASP Foundation appoints Missie Lindsey as Director of Corporate Relations",
-      "summary": "New Orleans, LA — The OWASP Foundation is pleased to announce the appointment of Missie Lindsey as Director of Corporate Relations. Missie brings more than 18 years of experience in B2B marketing, corporate partnerships, and account-based engagement across technology, trade, and mission driven organizations.",
-      "published": "Sun, 26 Apr 2026 17:02:00 GMT",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "News"
-      ],
-      "url": "https://owasp.org/news/the-owasp-foundation-appoints-missie-lindsey-as-director-of-corporate-relations",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
