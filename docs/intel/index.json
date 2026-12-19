@@ -1,10 +1,314 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-18T04:33:53.761613+00:00",
+  "generated_at": "2026-12-19T04:27:44.168020+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 42,
+  "item_count": 41,
   "items": [
+    {
+      "id": "79724628b6bec58a",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI DiscordApproval accepts unrelated channel messages as dangerous-tool approvals",
+      "summary": "",
+      "published": "2026-06-18T13:52:27.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-8579-rgg5-ph2m",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "42a34c631c8ea58c",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI Dynamic Context history and terminal tools read files outside configured storage via path traversal",
+      "summary": "",
+      "published": "2026-06-18T13:52:32.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-22cj-m4wf-fv2c",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "549152a2f5e4f9f3",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonaiagents] PraisonAI ToolsMCPServer legacy SSE transport accepts attacker Host/Origin and exposes registered tools",
+      "summary": "",
+      "published": "2026-06-18T13:52:40.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-vmf9-xx9w-86wx",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "521fbe309b52da01",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI ToolsMCPServer legacy SSE transport accepts attacker Host/Origin and exposes registered tools",
+      "summary": "",
+      "published": "2026-06-18T13:52:40.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-vmf9-xx9w-86wx",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "c0f8c45217d12a17",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI recipe serve Typer command bypasses the non-localhost authentication guard",
+      "summary": "",
+      "published": "2026-06-18T13:52:44.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5qw8-f2g9-ff29",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "46434e55157e31db",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI Slack app_mention bypasses configured user/channel authorization",
+      "summary": "",
+      "published": "2026-06-18T13:52:47.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-qvpf-j64c-jmhr",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "5bf6e1132966a8b3",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI dynamic-context artifact tools read arbitrary host files outside artifact storage",
+      "summary": "",
+      "published": "2026-06-18T13:52:51.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-j7qx-p75m-wp7g",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "a0397957670e11e6",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI: HTTPApproval dashboard renders tool arguments as raw HTML, allowing approval-page XSS to approve dangerous tools",
+      "summary": "",
+      "published": "2026-06-18T13:52:59.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-63v4-w882-g4x2",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "dd782946bf818a55",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI recipe.run_stream skips dangerous-tool policy enforcement",
+      "summary": "",
+      "published": "2026-06-18T13:53:05.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-v847-hxxw-3pxg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "a485b9129787107c",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI: Compute-bridged file tools allow shell command injection",
+      "summary": "",
+      "published": "2026-06-18T13:55:08.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-w6h2-fr4q-xvxv",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "65405abc9d4e97f6",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI: Jobs webhook SSRF protection bypass via DNS rebinding",
+      "summary": "",
+      "published": "2026-06-18T13:57:20.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-rjvw-7vvw-549v",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "df8e9d59928bcd0d",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI: AgentOS remains unauthenticated after incomplete fix version and allows remote agent invocation",
+      "summary": "",
+      "published": "2026-06-18T13:57:47.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-892r-p3jq-jp24",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "ee285a590a633787",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[praisonai] PraisonAI GitHub template cache path traversal allows outside-cache file write and directory deletion",
+      "summary": "",
+      "published": "2026-06-18T14:24:55.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-f44v-7qgw-9gh9",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "6a7cd93b11bf66b0",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[Django] Django admin allows stored cross-site scripting through URLField links",
+      "summary": "",
+      "published": "2026-08-04T18:31:27.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-8rmj-xgq5-w9qm",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "eae309dd7ad502ce",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[pretalx] pretalx: Stored Cross-Site Scripting in Organiser Backend",
+      "summary": "",
+      "published": "2026-12-18T17:39:45.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "c3c251f3db96223a",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[mlflow] MLflow: CreateModelVersion source validation does not check READ permission on referenced run_id",
+      "summary": "",
+      "published": "2026-08-17T21:59:09.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-gqch-g4w5-7qcw",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "7c73a6d03a83b65d",
       "source": "github-advisory-pip",
@@ -25,150 +329,17 @@
       }
     },
     {
-      "id": "31503f1abc937b12",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
-      "summary": "",
-      "published": "2026-11-03T18:31:00.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "b9a7067a122c38fd",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
-      "summary": "",
-      "published": "2026-10-06T15:32:01.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f98b9a469031977b",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
-      "summary": "",
-      "published": "2026-10-06T15:32:00.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "bb0d94b8d954f00a",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
-      "summary": "",
-      "published": "2026-10-06T15:32:00.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c9802095a4a79992",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
-      "summary": "",
-      "published": "2026-10-06T15:32:00.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "46c0981eb3f28b33",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[monailabel] MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-      "summary": "",
-      "published": "2026-12-16T21:47:55.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "045dc458e13a965c",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[vllm] vllm: Oversized images can exhaust server memory and disrupt service",
-      "summary": "",
-      "published": "2026-12-16T18:30:48.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a551c583d47b9b44",
+      "id": "333a5958c5b4d372",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[hfs] Rejetto HFS: Predictable session signing enables remote code execution",
+      "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
       "summary": "",
-      "published": "2026-07-13T18:30:54.000Z",
+      "published": "2026-12-18T23:21:04.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-xxrm-3f86-v97j",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -177,17 +348,17 @@
       }
     },
     {
-      "id": "5e6d74791db3709a",
+      "id": "d7b255f06cf75725",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[vite-plus] Vite: Network-exposed development server permits remote code execution",
+      "title": "[@vaadin/rich-text-editor] Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
       "summary": "",
-      "published": "2026-12-16T17:26:37.000Z",
+      "published": "2026-12-18T23:19:33.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+      "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -196,17 +367,17 @@
       }
     },
     {
-      "id": "322b3a61dfc2faf2",
+      "id": "4bcb3dc819caa85e",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[vite] Vite: Network-exposed development server permits remote code execution",
+      "title": "[terriajs-server] TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
       "summary": "",
-      "published": "2026-12-16T17:26:37.000Z",
+      "published": "2026-12-18T23:13:21.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+      "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -215,207 +386,17 @@
       }
     },
     {
-      "id": "b9bade8a22f1840a",
+      "id": "9403c149b80d89e6",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "title": "[@vaadin/component-base] Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
       "summary": "",
-      "published": "2026-12-15T21:16:58.000Z",
+      "published": "2026-12-18T21:45:35.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "510c5c21cd508f3d",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[coder.coder-remote] Coder VS Code extension allowed workspace settings to trigger command execution",
-      "summary": "",
-      "published": "2026-12-15T21:12:36.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "85616dbb7730a64f",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[bootbox] Bootbox.js Cross Site Scripting vulnerability",
-      "summary": "",
-      "published": "2023-11-14T18:30:24.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-m4ch-4m5f-2gp6",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "9ed7629d0ee134ab",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[vue-i18n] Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
-      "summary": "",
-      "published": "2026-12-04T21:24:58.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "546153992e47250e",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[network-ai] network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-      "summary": "",
-      "published": "2026-12-15T16:30:33.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "69d7261a511e4c18",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[network-ai] Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
-      "summary": "",
-      "published": "2026-12-15T16:28:57.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "0b7ad22768b509ea",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[tedious] tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-      "summary": "",
-      "published": "2026-12-14T22:07:23.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c8ba7d6a8c6fd534",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[tedious] Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-      "summary": "",
-      "published": "2026-12-11T21:32:53.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-667v-p4hv-c6vx",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "5a6c8954fe68fddb",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[parse-nested-form-data] parse-nested-form-data vulnerable to denial of service via large array indices",
-      "summary": "",
-      "published": "2026-12-14T18:05:20.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "8e21a568e89f778d",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[parse-nested-form-data] Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
-      "summary": "",
-      "published": "2026-12-11T21:32:55.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-rxmq-gmrf-5fpx",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "fb657b2ad791aedc",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@convex-dev/auth] Convex Auth v1: Account takeover with phone sign-in",
-      "summary": "",
-      "published": "2026-12-14T16:22:22.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+      "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
