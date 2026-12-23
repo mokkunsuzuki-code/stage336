@@ -1,22 +1,22 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-22T05:57:44.113881+00:00",
+  "generated_at": "2026-12-23T05:18:41.116207+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 60,
+  "item_count": 70,
   "items": [
     {
-      "id": "546e5cd2944bfa6b",
+      "id": "7fcd306ed3b2214b",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[reviewboard] ReviewBoard and Djblets library are vulnerable to code execution",
+      "title": "[apache-airflow] Apache Airflow connections API exposes Apprise configuration credentials",
       "summary": "",
-      "published": "2022-05-05T00:29:00.000Z",
+      "published": "2026-11-09T12:31:38.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-58h8-44mg-r43x",
+      "url": "https://github.com/advisories/GHSA-59x3-x3hh-x23q",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -25,17 +25,17 @@
       }
     },
     {
-      "id": "5c393500dea3e25b",
+      "id": "e136849a5057ac41",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[pillow] Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+      "title": "[apache-airflow-core] Apache Airflow connections API exposes Apprise configuration credentials",
       "summary": "",
-      "published": "2026-12-22T00:26:04.000Z",
+      "published": "2026-11-09T12:31:38.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+      "url": "https://github.com/advisories/GHSA-59x3-x3hh-x23q",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -44,17 +44,17 @@
       }
     },
     {
-      "id": "1a80aeb2eddfecc1",
+      "id": "a91a3a1a8c9926a0",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[pillow] Duplicate Advisory: SIGFPE in ImageMath division and modulo on a mode-I image",
+      "title": "[apache-airflow-providers-sftp] Apache Airflow SSH and SFTP providers disable host-key verification by default",
       "summary": "",
-      "published": "2026-11-27T15:31:38.000Z",
+      "published": "2026-10-16T00:31:59.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-fmhg-jj2c-g77v",
+      "url": "https://github.com/advisories/GHSA-p86c-663x-5pxq",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -63,17 +63,17 @@
       }
     },
     {
-      "id": "d7656459a35c5938",
+      "id": "f5cde67fc98da270",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[mlflow] MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+      "title": "[apache-airflow-providers-ssh] Apache Airflow SSH and SFTP providers disable host-key verification by default",
       "summary": "",
-      "published": "2026-12-11T21:32:53.000Z",
+      "published": "2026-10-16T00:31:59.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-28fh-3wp4-rx6v",
+      "url": "https://github.com/advisories/GHSA-p86c-663x-5pxq",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -82,17 +82,17 @@
       }
     },
     {
-      "id": "2c5dee12494323ca",
+      "id": "9bc44458214f1677",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[mlflow-skinny] MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+      "title": "[snowflake-core] Snowflake Python API vulnerable to confused-deputy privilege escalation through path traversal and HTTP parameter pollution",
       "summary": "",
-      "published": "2026-12-11T21:32:53.000Z",
+      "published": "2026-08-12T06:30:51.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-28fh-3wp4-rx6v",
+      "url": "https://github.com/advisories/GHSA-qfpg-v669-8p3h",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -101,17 +101,17 @@
       }
     },
     {
-      "id": "733c356a76d741c0",
+      "id": "bc56b4eb2dcfebc7",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[orjson] orjson: compact serializer can write past the output buffer when closing nested arrays",
+      "title": "[zeep] zeep: XML Signature Wrapping in WS-Security signature verification",
       "summary": "",
-      "published": "2026-12-08T18:33:23.000Z",
+      "published": "2026-12-22T19:48:55.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-x24x-6cph-g679",
+      "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -120,17 +120,17 @@
       }
     },
     {
-      "id": "76272ce5fcc67b19",
+      "id": "7f3fbfc246bb1a71",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[orjson] orjson can reuse the wrong JSON object key after a hash collision",
+      "title": "[zeep] Duplicate Advisory: XML Signature Wrapping in WS-Security signature verification",
       "summary": "",
-      "published": "2026-12-10T15:32:41.000Z",
+      "published": "2026-12-11T21:32:52.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-8w9h-qcf8-jg86",
+      "url": "https://github.com/advisories/GHSA-6552-jmpc-7cjf",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -139,17 +139,17 @@
       }
     },
     {
-      "id": "cad53336f83914bf",
+      "id": "a6df486c07ef3bc3",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[orjson] orjson: Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers",
+      "title": "[snowflake-connector-python] Snowflake drivers: Workload identity attestation generated before login host validation",
       "summary": "",
-      "published": "2026-12-10T15:32:42.000Z",
+      "published": "2026-12-22T19:45:53.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-gxwc-9pfr-x84p",
+      "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -158,17 +158,17 @@
       }
     },
     {
-      "id": "6cf5d3df22e48966",
+      "id": "4f43ed90126e3e74",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[orjson] orjson: Use-after-free in orjson.loads() when decoding a released memoryview",
+      "title": "[snowflake-connector-python] Duplicate Advisory: Workload identity attestation generated before login host validation in Snowflake drivers",
       "summary": "",
-      "published": "2026-12-10T15:32:42.000Z",
+      "published": "2026-09-08T18:31:52.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-xx49-6mph-j9xm",
+      "url": "https://github.com/advisories/GHSA-fhj9-24fm-m53p",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -177,17 +177,17 @@
       }
     },
     {
-      "id": "a34bc42664364542",
+      "id": "90de98b12a537270",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[transformers] Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+      "title": "[AbstractIntegratedModule] AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
       "summary": "",
-      "published": "2026-12-06T21:30:27.000Z",
+      "published": "2026-12-22T19:44:18.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-p9cj-vqc4-6qf6",
+      "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -196,17 +196,17 @@
       }
     },
     {
-      "id": "8fd2a722b8f3ec00",
+      "id": "ed30d9e8776b75ac",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[docutils] Docutils: HTML writers allow XSS through unescaped image alt text",
+      "title": "[AbstractIntegratedModule] AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
       "summary": "",
-      "published": "2026-12-04T15:31:44.000Z",
+      "published": "2026-12-22T19:43:09.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-v94f-35v7-v735",
+      "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -215,17 +215,17 @@
       }
     },
     {
-      "id": "1f3114ccd677d47d",
+      "id": "678ef6a61c13a5ec",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[docutils] Docutils has TeX injection in the LaTeX writer through image URIs",
+      "title": "[AbstractIntegratedModule] AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
       "summary": "",
-      "published": "2026-12-04T15:31:44.000Z",
+      "published": "2026-12-22T19:41:39.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-c3cf-rq9c-2hg9",
+      "url": "https://github.com/advisories/GHSA-qmjv-pqjf-57mh",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -234,17 +234,17 @@
       }
     },
     {
-      "id": "d0b469a6a3bf5564",
+      "id": "bf2f2ffd74023552",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[gradio] Gradio run-history endpoints can use the operator's Hugging Face token through a forged Host header",
+      "title": "[mcp-shell-server] mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
       "summary": "",
-      "published": "2026-11-23T00:30:27.000Z",
+      "published": "2026-12-22T19:41:25.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-4cx6-qfwr-9vfq",
+      "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -253,17 +253,17 @@
       }
     },
     {
-      "id": "5e531cabd4da89ed",
+      "id": "2d4d48ace5ddcb87",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[numcodecs] numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+      "title": "[suricata-update] suricata-update: rule archive path traversal allows arbitrary file write",
       "summary": "",
-      "published": "2026-12-21T22:57:01.000Z",
+      "published": "2026-12-22T19:37:16.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r",
+      "url": "https://github.com/advisories/GHSA-6v4p-4w5x-9fp2",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -272,17 +272,17 @@
       }
     },
     {
-      "id": "02daa4773f60899b",
+      "id": "89199a9c97930228",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[numcodecs] Duplicate Advisory: numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+      "title": "[pypdf]  pypdf allows excessive memory use through crafted CMap entries",
       "summary": "",
-      "published": "2026-12-10T03:31:14.000Z",
+      "published": "2026-12-22T18:45:44.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-jhx3-h4jg-xvj3",
+      "url": "https://github.com/advisories/GHSA-vxwm-8m4v-3m2w",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -291,17 +291,17 @@
       }
     },
     {
-      "id": "1c750a6f12ba09c4",
+      "id": "0e8c665643f5def0",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[ultrajson] ultrajson leaks objects returned by a recursive `default` handler",
+      "title": "[pypdf] Duplicate Advisory:  pypdf allows excessive memory use through crafted CMap entries",
       "summary": "",
-      "published": "2026-12-21T22:56:07.000Z",
+      "published": "2026-12-11T21:32:39.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3",
+      "url": "https://github.com/advisories/GHSA-3mrm-rpjc-6xv3",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -310,17 +310,17 @@
       }
     },
     {
-      "id": "c805072ba726cb3d",
+      "id": "d2f017426497af19",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[ujson] Duplicate Advisory: ultrajson leaks objects returned by a recursive `default` handler",
+      "title": "[wcmatch] Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
       "summary": "",
-      "published": "2026-12-05T15:31:27.000Z",
+      "published": "2026-12-22T18:42:19.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-2rgv-xv42-4wpf",
+      "url": "https://github.com/advisories/GHSA-5fhc-4v76-7q52",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -329,17 +329,17 @@
       }
     },
     {
-      "id": "ffec823a41d5d8db",
+      "id": "fe899aec4462df38",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[mcp-remote] mcp-remote vulnerable to SSRF through unvalidated resource_metadata URL",
+      "title": "[wcmatch] Duplicate Advisory:  Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
       "summary": "",
-      "published": "2026-09-24T15:31:34.000Z",
+      "published": "2026-12-02T03:31:30.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-8rrr-xx35-4q6h",
+      "url": "https://github.com/advisories/GHSA-vvgr-fj3f-x236",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -348,17 +348,55 @@
       }
     },
     {
-      "id": "50d661c72e725b6f",
+      "id": "43be8ce56e6bba1a",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[svglib] svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
+      "summary": "",
+      "published": "2026-12-22T18:37:47.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-cmj4-5g24-pp37",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "80a932995cae5dbc",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[svglib] Duplicate Advisory: svglib allows unbounded recursive fragment expansion through internal <image> references",
+      "summary": "",
+      "published": "2026-11-27T18:30:31.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-fvj4-9rvp-wvfc",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "df1b9de26f665e8b",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[decompress] decompress permits arbitrary symlink creation during archive extraction",
+      "title": "[@actions/glob] @actions/glob globEscape is vulnerable to inefficient regular expression complexity",
       "summary": "",
-      "published": "2026-07-10T00:31:25.000Z",
+      "published": "2025-06-09T21:30:51.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-m5fg-qjq5-56fv",
+      "url": "https://github.com/advisories/GHSA-2gwh-2hvc-7qgh",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -367,17 +405,17 @@
       }
     },
     {
-      "id": "16be4943ab691b41",
+      "id": "45f44d8c2c2c0619",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[decompress] decompress: path-prefix containment bypass allows arbitrary file write outside the extraction directory",
+      "title": "[npm-check-updates] npm-check-updates terminal escape sequence injection via unsanitized package and registry text",
       "summary": "",
-      "published": "2026-07-10T00:31:25.000Z",
+      "published": "2026-08-10T21:32:09.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-qcj4-cj8p-fhf4",
+      "url": "https://github.com/advisories/GHSA-xm8c-hvjf-c5q9",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -386,17 +424,17 @@
       }
     },
     {
-      "id": "87c840e29887d057",
+      "id": "1192e705470100d1",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[bun] Bun: default trusted-dependency list can be spoofed by non-npm packages",
+      "title": "[openclaw] OpenClaw : Workspace dotenv files could override provider credentials",
       "summary": "",
-      "published": "2026-01-28T00:31:42.000Z",
+      "published": "2026-12-22T22:46:54.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-xp39-vp6q-phvj",
+      "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -405,17 +443,17 @@
       }
     },
     {
-      "id": "8b70e2bdc53109d6",
+      "id": "dbd363d217fe15b3",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@vaadin/charts] Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
+      "title": "[openclaw] Duplicate Advisory: OpenClaw workspace .env loading permits provider credential injection",
       "summary": "",
-      "published": "2026-12-22T00:15:23.000Z",
+      "published": "2026-07-08T18:31:37.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g",
+      "url": "https://github.com/advisories/GHSA-rwrg-63c8-2784",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -424,17 +462,17 @@
       }
     },
     {
-      "id": "820a12a3d38c6b81",
+      "id": "4d8efeb6fd78866a",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[koa] Koa: Host header validation bypass can poison generated URLs",
+      "title": "[openclaw] OpenClaw : OpenShell filesystem mutations could race path validation",
       "summary": "",
-      "published": "2026-12-02T18:31:48.000Z",
+      "published": "2026-12-22T22:46:23.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-hmmp-q352-cg4j",
+      "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -443,17 +481,17 @@
       }
     },
     {
-      "id": "92e8e7fdcbe493f1",
+      "id": "c2d00e23674c2042",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[browser-use] browser-use: SecurityWatchdog allowed-domains bypass through raw URL prefix matching",
+      "title": "[openclaw] Duplicate Advisory: OpenClaw OpenShell file-system bridge contains TOCTOU races in local mirror operations",
       "summary": "",
-      "published": "2026-11-24T21:31:24.000Z",
+      "published": "2026-09-26T03:30:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-4vv7-w5fq-6r65",
+      "url": "https://github.com/advisories/GHSA-6c5g-hrqv-57wr",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -462,17 +500,17 @@
       }
     },
     {
-      "id": "d2aa5341551c23ad",
+      "id": "b68b5410426299f2",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[promzard] promzard context property names allow JavaScript code injection",
+      "title": "[openclaw] OpenClaw: Group activation changes could omit owner authorization",
       "summary": "",
-      "published": "2026-11-12T18:31:44.000Z",
+      "published": "2026-12-22T22:45:48.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-fc4x-77cm-c82f",
+      "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -481,17 +519,17 @@
       }
     },
     {
-      "id": "d2553994f59c8591",
+      "id": "a97cb8b02a9fac87",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[probe-image-size] probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+      "title": "[openclaw] Duplicate Advisory: OpenClaw group activation changes insufficiently restrict privileged policy updates",
       "summary": "",
-      "published": "2026-12-21T22:55:17.000Z",
+      "published": "2026-09-26T03:30:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
+      "url": "https://github.com/advisories/GHSA-hh5c-9248-jvc5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -500,17 +538,17 @@
       }
     },
     {
-      "id": "5a8e49728746ab67",
+      "id": "c3b8a2d40a9fc73b",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[probe-image-size] probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+      "title": "[openclaw] OpenClaw : Cron tool could accept mixed-case command payloads",
       "summary": "",
-      "published": "2026-12-21T22:55:04.000Z",
+      "published": "2026-12-22T22:45:16.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
+      "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -519,17 +557,17 @@
       }
     },
     {
-      "id": "2a589993c3867670",
+      "id": "cc79401f048745f7",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[probe-image-size] Duplicate Advisory: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+      "title": "[openclaw] Duplicate Advisory: OpenClaw cron tool shell-execution guard can be bypassed with mixed-case payload kinds",
       "summary": "",
-      "published": "2026-11-21T00:31:26.000Z",
+      "published": "2026-09-26T03:30:27.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-9333-r9c6-36p6",
+      "url": "https://github.com/advisories/GHSA-mq3g-mch3-5cqc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -538,17 +576,17 @@
       }
     },
     {
-      "id": "cf6c9f92c9e4d3b9",
+      "id": "558e97dd03dfe2cd",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[probe-image-size] Duplicate Advisory: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+      "title": "[openclaw] OpenClaw : message.action could trust spoofed requester provenance",
       "summary": "",
-      "published": "2026-11-21T00:31:26.000Z",
+      "published": "2026-12-22T22:44:44.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-xvh5-9754-xg8j",
+      "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -557,17 +595,169 @@
       }
     },
     {
-      "id": "92bd62eff4704600",
+      "id": "a657efb020a5bd4a",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[probe-image-size] probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+      "title": "[openclaw] Duplicate Advisory:OpenClaw Gateway message.action requesters could spoof privileged sender identities on some channels",
       "summary": "",
-      "published": "2026-12-21T22:54:31.000Z",
+      "published": "2026-09-26T03:30:27.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8",
+      "url": "https://github.com/advisories/GHSA-6462-h5cx-j55p",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "0b0217f76639899f",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[openclaw] OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+      "summary": "",
+      "published": "2026-12-22T22:44:16.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "4541c137d8eb9a34",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[openclaw] Duplicate Advisory: OpenClaw trusted-host SSRF protection accepts unspecified DNS results",
+      "summary": "",
+      "published": "2026-09-26T03:30:26.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-97x7-r22f-j42v",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "2aa7b9aada057833",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[openclaw] OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+      "summary": "",
+      "published": "2026-12-22T22:43:47.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d5018cb67b81348d",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[openclaw] Duplicate Advisory: OpenClaw Gmail setup inherits workspace-controlled gcloud Python arguments",
+      "summary": "",
+      "published": "2026-09-26T03:30:26.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-g53g-fv6q-g8f9",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "c03269cb2f6c6dbf",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[domutils] domutils: Nested feed items multiply media objects in getFeed()",
+      "summary": "",
+      "published": "2026-12-22T19:48:52.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "e06ace25961adb74",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@enclave-vm/core] @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+      "summary": "",
+      "published": "2026-12-22T19:48:45.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "39c381b09ad0f5a7",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[domutils] Duplicate Advisory: Nested feed items multiply media objects in getFeed()",
+      "summary": "",
+      "published": "2026-12-04T18:32:46.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-fxr6-p9fv-8hh3",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "29651ea1ab4eb1ed",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[sanitize-html] sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+      "summary": "",
+      "published": "2026-12-22T19:47:59.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -960,17 +1150,77 @@
       }
     },
     {
-      "id": "16af91ce484e5b4e",
+      "id": "c365923667c03c9b",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Insuring Agentic AI: Delegated Authority, Commercial Liability and Residual Financial Risk",
-      "summary": "A manufacturer whose purchasing agent exceeds its authority may have to pay the supplier in full. Even if the parties agree that the software malfunctioned, what loss has the manufacturer suffered, and which part has it insured. This article argues that the appropriate unit of analysis is each head of loss arising from a delegated act. Drawing on English commercial law, selected European and North American comparisons and public insurance documents, it traces the consequences of an automated dec",
-      "published": "2026-12-20T22:18:36Z",
+      "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
+      "summary": "KT develops Mi:dm K 3.0 Pro as a foundation model for solving complex problems and carrying out practical tasks in Korean. Building on Mi:dm K 2.5 Pro, released in March 2026, we revise the model architecture, training data, training methods, and inference stack. We focus on domain-specific knowledge in Korean, reasoning on difficult problems, long-context understanding, and agentic capabilities. With a context window of up to 256K tokens and access to a range of tools, the model substantially i",
+      "published": "2026-12-22T14:43:18Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.37199v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "2b44ce871f543426",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+      "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignment with the teacher restricts exploration and copies redundant habits; and (ii) forward teacher dis",
+      "published": "2026-12-22T14:41:12Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.37194v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "083f4123993656a4",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
+      "summary": "Automated grading of handwritten mathematical solutions remains a challenging task due to the complexity of recognizing and evaluating unstructured responses. This paper presents the development and validation of a hybrid AI platform that integrates image preprocessing, LLM-based criteria generation, and an AI grader capable of assigning partial scores without using reference solutions. Experimental evaluation on 192 solution-expert score pairs from 60 applicants demonstrates substantial agreeme",
+      "published": "2026-12-22T14:40:04Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI",
+        "cs.CY"
+      ],
+      "url": "https://arxiv.org/abs/2612.37190v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "cef0bdb7a65be776",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+      "summary": "Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs, their IoT agents can exhibit suboptimal behaviors. Under time-of-use pricing, simultaneous consumption scheduled by the IoT agents can create a new demand peak. Under real-time pricing, the peak can fluctuate between hours on consecutive days. To mitig",
+      "published": "2026-12-22T14:38:35Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.33699v1",
+      "url": "https://arxiv.org/abs/2612.37185v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -979,17 +1229,17 @@
       }
     },
     {
-      "id": "245752012686252d",
+      "id": "427ce5f49f54333d",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Satellite-Direct-to-Smartphone Connectivity: Evolution, Enablers, and Agentic-AI Orchestration",
-      "summary": "Non-terrestrial networks (NTN), particularly low Earth orbit (LEO) satellite systems, are advancing ubiquitous connectivity through satellite-direct-to-smartphone (SD2S) communications. Historically, satellite connectivity has relied on intermediate ground-based terminals or dedicated satellite handsets, limiting its accessibility and widespread adoption. Recent advances in satellite technologies and standardization have enabled a transition toward direct connectivity with conventional smartphon",
-      "published": "2026-12-20T22:18:09Z",
+      "title": "Mode-Avoiding Unlearning via Negative-Order Rényi Divergence",
+      "summary": "Recent work on continual learning in Large Language Models (LLMs) shows that on-policy finetuning is implicitly biased toward the solution of minimal KL divergence from the base model, allowing reverse-KL-driven objectives to learn new knowledge while largely preserving prior capabilities. We argue that unlearning can be viewed as the inverse analogue of continual learning: rather than adding a mode while preserving the rest of the distribution, it must remove a specific forget mode while leavin",
+      "published": "2026-12-22T14:35:47Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "eess.SY"
+        "cs.LG"
       ],
-      "url": "https://arxiv.org/abs/2612.33698v1",
+      "url": "https://arxiv.org/abs/2612.37178v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -998,19 +1248,17 @@
       }
     },
     {
-      "id": "600fd74c00d1ba3c",
+      "id": "0d984d9e3a728d81",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs",
-      "summary": "Encoder-free omnimodal models use a shared model for audio-visual representation learning and language processing. This end-to-end design adapts perceptual features to downstream tasks without coordinating separate modality networks. However, long sequences of raw audio and visual tokens make inference costly. Pruning could reduce this cost, but existing methods expect pre-encoded features and a clear encoder boundary; encoder-free models provide neither. We find that effective pruning must join",
-      "published": "2026-12-20T22:11:28Z",
+      "title": "Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction",
+      "summary": "Feed-forward 3D reconstruction models can efficiently recover camera motion and dense scene geometry, but their predictions deteriorate substantially when videos undergo unknown compound degradations. Fine-tuning on degraded data can impair performance on clean inputs, whereas restoration-based pre-processing often introduces artifacts into multi-view geometric reasoning. We present Robust3R, a framework that integrates pretrained geometric foundation models with video restoration priors to achi",
+      "published": "2026-12-22T14:34:44Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.LG",
-        "eess.AS",
-        "eess.IV"
+        "cs.CV"
       ],
-      "url": "https://arxiv.org/abs/2612.33695v1",
+      "url": "https://arxiv.org/abs/2612.37177v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -1019,17 +1267,17 @@
       }
     },
     {
-      "id": "3058e57655ebafbc",
+      "id": "70fe96a6b4dfbdd7",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "RFSoC-UE: An Open-Source Self-Contained 5G UE",
-      "summary": "In this paper, we present RFSoC-UE, a self-contained 5G New Radio user equipment (UE) that integrates the radio transceiver, baseband modem, protocol stack, and IP applications on a single radio-frequency system-on-chip (RFSoC) board. We partition the processing functions across protocol layers among the programmable logic, real-time Arm Cortex-R5F cores, and application-class Arm Cortex-A53 cores according to their computational complexity, timing requirements, and programmability needs. We pro",
-      "published": "2026-12-20T21:52:39Z",
+      "title": "Absolute Continuity of Furstenberg Measures and Barycentric Subdivision",
+      "summary": "We announce AI proofs of two results. First, let $μ$ be a finitely supported probability measure on $\\mathrm{PSL}_2(\\mathbb{R})$ whose support generates a Zariski dense subgroup and whose distinct products of equal length are exponentially separated. If the random walk entropy and the Lyapunov exponent satisfy $h_{\\mathrm{RW}}>2χ$, then the Furstenberg measure of $μ$ is absolutely continuous. The constant $2$ is optimal, since the measure is singular when $h_{\\mathrm{RW}}<2χ$. Second, the hittin",
+      "published": "2026-12-22T14:28:48Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.NI"
+        "math.DS"
       ],
-      "url": "https://arxiv.org/abs/2612.33688v1",
+      "url": "https://arxiv.org/abs/2612.37168v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -1038,120 +1286,57 @@
       }
     },
     {
-      "id": "78b1a81e1c76385c",
+      "id": "17c782d85135805b",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Diluted, Not Removed: How System Limits Slow Down AI Coding Agents",
-      "summary": "Cloud platforms run AI coding agents in containers with fixed CPU and memory limits, from two vCPUs down to a quarter of a core. An agent waits for a remote language model for much of each run, so the size of its container matters less than for other workloads. It is not known where such limits start to cost, how much of the cost reaches the user, or what the limits do to the agent. We ran Claude Code 2,199 times on four cloud VMs with 2, 4 and 8 vCPUs, and recorded kernel traces for almost ever",
-      "published": "2026-12-20T21:45:40Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.PF",
-        "cs.DC",
-        "cs.OS",
-        "cs.SE"
-      ],
-      "url": "https://arxiv.org/abs/2612.33685v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "5b574a2eb0464b70",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "When a Network Intrusion Detector Calibrates Its Threshold on Its Own Non-Alerts",
-      "summary": "A network monitor can retain a full reference buffer while its scores grow stale. We study a quantile threshold that admits only non-alerts to a finite first-in, first-out buffer. We prove that the implemented threshold cannot rise on any score path. With independent, identically distributed continuous negative scores in exact arithmetic, we bound its population quantile after each full replacement. Starting from a 2% population false-positive rate (FPR), we derive a sharp lower bound of 3.9029%",
-      "published": "2026-12-20T21:31:25Z",
+      "title": "Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets",
+      "summary": "Moving a fleet from ML-KEM to its code-based backup, HQC, can push its TLS gateways into metastable failure: devices abandon attempts the gateway keeps computing, and retries sustain the backlog. We measure this on nginx, Apache and bare-metal ARM gateways, model it and test remedies against predictions recorded and hashed before each test; later sessions were also third-party time-stamped. Work conservation gives a sufficient no-timeout deadline for an idealized single-core fluid gateway, and a",
+      "published": "2026-12-22T14:18:09Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.NI",
-        "cs.CR",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2612.33675v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f416ad79552a5005",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Source Presentation Effects in AI-Assisted Fact-Checking of Political News: Impacts on Transparency, Fairness, and Effectiveness",
-      "summary": "Across two between-subjects studies (n=727), we examine how citations and their political congruence with users influence perceptions of LLM chatbots and the effectiveness of LLM-generated fact-checking information. We find that the presence of citations improves participants perceptions of the chatbot's transparency and fairness. However, the mere presence of citations does not improve the effectiveness of fact-checking information. That is, participants' trust in true headlines and distrust in",
-      "published": "2026-12-20T21:01:42Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.HC",
-        "cs.CY"
-      ],
-      "url": "https://arxiv.org/abs/2612.33661v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a23922399edec8f1",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inco",
-      "published": "2026-12-20T20:59:06Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "url": "https://arxiv.org/abs/2612.33656v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "2f5c413aaa05c972",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "UConStance: From Utterance-Level to Evidence-Grounded User-Level Conversational Stance Detection",
-      "summary": "Conversational stance detection aims to interpret attitudes toward specific targets in discussions, yet understanding a user's overall stance requires identifying evidence across turns rather than in an isolated utterance. However, existing studies largely focus on utterance-level stance toward predefined topics or entities, leaving users' overall stances in the conversation and their evidence underexplored. To address this gap, we introduce UConStance, a user-level conversational stance detecti",
-      "published": "2026-12-20T20:55:28Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2612.33653v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "2350da99c68c13d1",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "VIPER: Scalable Volume Tracking for Economic Safety and Accountability",
-      "summary": "Proof-of-Stake blockchains secure hundreds of billions of dollars. To protect these funds, they deter forks by slashing validators that sign conflicting blocks, yet each colluding validator risks only its own stake. Since a fork can double-spend far more, recent protocols cap the value that can be safely finalized within an attack window, measured as the gross sum of all transfers. However, the gross sum overestimates the value at risk: a swap of equal value exposes nothing, and a chain of payme",
-      "published": "2026-12-20T20:55:19Z",
-      "impact_scope": "metadata-only",
-      "tags": [
         "cs.CR"
       ],
-      "url": "https://arxiv.org/abs/2612.33652v1",
+      "url": "https://arxiv.org/abs/2612.37141v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "0089f146a0604395",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Tools for Thought: AI Tools for Evolving Thinking in Evolving Environments",
+      "summary": "AI-based tools for thought (TfT) are often designed and evaluated with a focus on immediate interactions and near-term cognitive impacts. Yet many pressing concerns about AI and human cognition unfold over longer time horizons---for example, deskilling, never-skilling, and longer-term effects on human work, collaboration, and communication. Building on the CHI 2025 and 2026 TfT workshops, which mapped the field of TfT and moved toward operationalisation, this third edition asks how we can design",
+      "published": "2026-12-22T14:09:36Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.HC"
+      ],
+      "url": "https://arxiv.org/abs/2612.37122v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "397ffcf24a897a8d",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "SPOTCAP: Unified End-to-End Event Spotting and Captioning for Tennis Videos",
+      "summary": "Automatically analyzing broadcast tennis requires both the precise localization of fast events and the generation of rich natural-language commentary. Precise Event Spotting (PES) models capture high-frame-rate dynamics but are restricted to a fixed set of classes, whereas Video-LLMs produce fluent descriptions but operate at low frame rates. Recent tennis-specific methods combine the two through decoupled pipelines, in which an external spotter serializes detected events into text for a Video-L",
+      "published": "2026-12-22T14:09:14Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.37121v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
