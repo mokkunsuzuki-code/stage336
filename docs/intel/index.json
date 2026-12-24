@@ -1,10 +1,124 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-23T05:18:41.116207+00:00",
+  "generated_at": "2026-12-24T05:24:23.402030+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 70,
+  "item_count": 69,
   "items": [
+    {
+      "id": "30db7d4d1434dcbf",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[wsgidav] WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+      "summary": "",
+      "published": "2026-12-23T22:00:01.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "afe4d3d1920dabc2",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[apache-airflow-core] Apache Airflow incomplete redaction allowlist exposes provider-declared Connection extras through the connections API",
+      "summary": "",
+      "published": "2026-12-14T15:30:55.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-wh26-m7f7-f77g",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "7dc86bb9c70784e4",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[marimo] marimo configuration injection can exfiltrate operator API keys",
+      "summary": "",
+      "published": "2026-08-04T15:32:24.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-v9v8-jp27-55gf",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "7b7d94453a505766",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[pymatgen] pymatgen is vulnerable to Regular Expression Denial of Service (ReDoS)",
+      "summary": "",
+      "published": "2022-11-10T12:01:17.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5jqp-885w-xj32",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "aa77566c434c531a",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[black] Black: Arbitrary file writes from unsanitized user input in cache file name",
+      "summary": "",
+      "published": "2026-03-12T18:33:10.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-3936-cmfr-pm3m",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "19e50bea2c4de2f7",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[ujson] ujson leaks objects returned by a recursive `default` handler",
+      "summary": "",
+      "published": "2026-12-21T22:56:07.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "7fcd306ed3b2214b",
       "source": "github-advisory-pip",
@@ -272,17 +386,17 @@
       }
     },
     {
-      "id": "89199a9c97930228",
-      "source": "github-advisory-pip",
+      "id": "67ec9b264cbc09a9",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[pypdf]  pypdf allows excessive memory use through crafted CMap entries",
+      "title": "[openapi-typescript-codegen] openapi-typescript-codegen generates executable JavaScript from unescaped OpenAPI strings",
       "summary": "",
-      "published": "2026-12-22T18:45:44.000Z",
+      "published": "2026-10-10T15:30:23.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-vxwm-8m4v-3m2w",
+      "url": "https://github.com/advisories/GHSA-3pr5-x7xf-mg4g",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -291,17 +405,17 @@
       }
     },
     {
-      "id": "0e8c665643f5def0",
-      "source": "github-advisory-pip",
+      "id": "73255453dd436b9a",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[pypdf] Duplicate Advisory:  pypdf allows excessive memory use through crafted CMap entries",
+      "title": "[axios] Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL",
       "summary": "",
-      "published": "2026-12-11T21:32:39.000Z",
+      "published": "2026-12-04T03:30:59.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-3mrm-rpjc-6xv3",
+      "url": "https://github.com/advisories/GHSA-26pv-57r2-4g6r",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -310,17 +424,17 @@
       }
     },
     {
-      "id": "d2f017426497af19",
-      "source": "github-advisory-pip",
+      "id": "78ad6378a66bd980",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[wcmatch] Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
+      "title": "[@novu/application-generic] Novu: Environment-scoped API keys can read sibling-environment workflows",
       "summary": "",
-      "published": "2026-12-22T18:42:19.000Z",
+      "published": "2026-12-23T19:16:05.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5fhc-4v76-7q52",
+      "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -329,17 +443,17 @@
       }
     },
     {
-      "id": "fe899aec4462df38",
-      "source": "github-advisory-pip",
+      "id": "a199590bd437c2cc",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[wcmatch] Duplicate Advisory:  Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
+      "title": "[flowise-components] Duplicate Advisory: Flowise has path traversal in vector store `basePath'",
       "summary": "",
-      "published": "2026-12-02T03:31:30.000Z",
+      "published": "2026-07-08T15:32:00.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-vvgr-fj3f-x236",
+      "url": "https://github.com/advisories/GHSA-g8g5-48h4-5r8h",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -348,17 +462,17 @@
       }
     },
     {
-      "id": "43be8ce56e6bba1a",
-      "source": "github-advisory-pip",
+      "id": "f437831b22503e19",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[svglib] svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
+      "title": "[flowise] Duplicate Advisory: Flowise has path traversal in vector store `basePath'",
       "summary": "",
-      "published": "2026-12-22T18:37:47.000Z",
+      "published": "2026-07-08T15:32:00.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-cmj4-5g24-pp37",
+      "url": "https://github.com/advisories/GHSA-g8g5-48h4-5r8h",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -367,17 +481,74 @@
       }
     },
     {
-      "id": "80a932995cae5dbc",
-      "source": "github-advisory-pip",
+      "id": "bf9f6b7ad53ce999",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[svglib] Duplicate Advisory: svglib allows unbounded recursive fragment expansion through internal <image> references",
+      "title": "[@line/liff] line/liff: DOM-based cross-site scripting",
       "summary": "",
-      "published": "2026-11-27T18:30:31.000Z",
+      "published": "2026-12-23T16:07:59.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-fvj4-9rvp-wvfc",
+      "url": "https://github.com/advisories/GHSA-wppr-qmp4-w627",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "8f5826f7574232de",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[joi] joi: Prototype pollution via a `__proto__` language key in custom messages",
+      "summary": "",
+      "published": "2026-09-08T20:55:58.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-6w3j-5fw6-r9vr",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "878f4f4f4aee8fca",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[mongoose] Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
+      "summary": "",
+      "published": "2026-12-09T23:02:46.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5554-xpxf-j3jr",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "faf9bbf8285080c8",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[plist] plist has uncontrolled recursion in its binary property-list parser",
+      "summary": "",
+      "published": "2026-11-06T21:31:32.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-rwwr-mcmf-whxp",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -568,196 +739,6 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-mq3g-mch3-5cqc",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "558e97dd03dfe2cd",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] OpenClaw : message.action could trust spoofed requester provenance",
-      "summary": "",
-      "published": "2026-12-22T22:44:44.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a657efb020a5bd4a",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] Duplicate Advisory:OpenClaw Gateway message.action requesters could spoof privileged sender identities on some channels",
-      "summary": "",
-      "published": "2026-09-26T03:30:27.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6462-h5cx-j55p",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "0b0217f76639899f",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
-      "summary": "",
-      "published": "2026-12-22T22:44:16.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4541c137d8eb9a34",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] Duplicate Advisory: OpenClaw trusted-host SSRF protection accepts unspecified DNS results",
-      "summary": "",
-      "published": "2026-09-26T03:30:26.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-97x7-r22f-j42v",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "2aa7b9aada057833",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
-      "summary": "",
-      "published": "2026-12-22T22:43:47.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "d5018cb67b81348d",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] Duplicate Advisory: OpenClaw Gmail setup inherits workspace-controlled gcloud Python arguments",
-      "summary": "",
-      "published": "2026-09-26T03:30:26.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-g53g-fv6q-g8f9",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c03269cb2f6c6dbf",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[domutils] domutils: Nested feed items multiply media objects in getFeed()",
-      "summary": "",
-      "published": "2026-12-22T19:48:52.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "e06ace25961adb74",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@enclave-vm/core] @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
-      "summary": "",
-      "published": "2026-12-22T19:48:45.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "39c381b09ad0f5a7",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[domutils] Duplicate Advisory: Nested feed items multiply media objects in getFeed()",
-      "summary": "",
-      "published": "2026-12-04T18:32:46.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-fxr6-p9fv-8hh3",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "29651ea1ab4eb1ed",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[sanitize-html] sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
-      "summary": "",
-      "published": "2026-12-22T19:47:59.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -1150,115 +1131,17 @@
       }
     },
     {
-      "id": "c365923667c03c9b",
+      "id": "b37ea675171de8be",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
-      "summary": "KT develops Mi:dm K 3.0 Pro as a foundation model for solving complex problems and carrying out practical tasks in Korean. Building on Mi:dm K 2.5 Pro, released in March 2026, we revise the model architecture, training data, training methods, and inference stack. We focus on domain-specific knowledge in Korean, reasoning on difficult problems, long-context understanding, and agentic capabilities. With a context window of up to 256K tokens and access to a range of tools, the model substantially i",
-      "published": "2026-12-22T14:43:18Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.37199v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "2b44ce871f543426",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
-      "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignment with the teacher restricts exploration and copies redundant habits; and (ii) forward teacher dis",
-      "published": "2026-12-22T14:41:12Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.37194v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "083f4123993656a4",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
-      "summary": "Automated grading of handwritten mathematical solutions remains a challenging task due to the complexity of recognizing and evaluating unstructured responses. This paper presents the development and validation of a hybrid AI platform that integrates image preprocessing, LLM-based criteria generation, and an AI grader capable of assigning partial scores without using reference solutions. Experimental evaluation on 192 solution-expert score pairs from 60 applicants demonstrates substantial agreeme",
-      "published": "2026-12-22T14:40:04Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI",
-        "cs.CY"
-      ],
-      "url": "https://arxiv.org/abs/2612.37190v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "cef0bdb7a65be776",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
-      "summary": "Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs, their IoT agents can exhibit suboptimal behaviors. Under time-of-use pricing, simultaneous consumption scheduled by the IoT agents can create a new demand peak. Under real-time pricing, the peak can fluctuate between hours on consecutive days. To mitig",
-      "published": "2026-12-22T14:38:35Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.37185v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "427ce5f49f54333d",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Mode-Avoiding Unlearning via Negative-Order Rényi Divergence",
-      "summary": "Recent work on continual learning in Large Language Models (LLMs) shows that on-policy finetuning is implicitly biased toward the solution of minimal KL divergence from the base model, allowing reverse-KL-driven objectives to learn new knowledge while largely preserving prior capabilities. We argue that unlearning can be viewed as the inverse analogue of continual learning: rather than adding a mode while preserving the rest of the distribution, it must remove a specific forget mode while leavin",
-      "published": "2026-12-22T14:35:47Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2612.37178v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "0d984d9e3a728d81",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction",
-      "summary": "Feed-forward 3D reconstruction models can efficiently recover camera motion and dense scene geometry, but their predictions deteriorate substantially when videos undergo unknown compound degradations. Fine-tuning on degraded data can impair performance on clean inputs, whereas restoration-based pre-processing often introduces artifacts into multi-view geometric reasoning. We present Robust3R, a framework that integrates pretrained geometric foundation models with video restoration priors to achi",
-      "published": "2026-12-22T14:34:44Z",
+      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+      "summary": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancing event-rich dynamics, aligned audio, and clean camera motion. This reduces FVD by 23% with one-fift",
+      "published": "2026-12-23T18:59:41Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CV"
       ],
-      "url": "https://arxiv.org/abs/2612.37177v1",
+      "url": "https://arxiv.org/abs/2612.39765v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -1267,17 +1150,18 @@
       }
     },
     {
-      "id": "70fe96a6b4dfbdd7",
+      "id": "3035291bb9b5392c",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Absolute Continuity of Furstenberg Measures and Barycentric Subdivision",
-      "summary": "We announce AI proofs of two results. First, let $μ$ be a finitely supported probability measure on $\\mathrm{PSL}_2(\\mathbb{R})$ whose support generates a Zariski dense subgroup and whose distinct products of equal length are exponentially separated. If the random walk entropy and the Lyapunov exponent satisfy $h_{\\mathrm{RW}}>2χ$, then the Furstenberg measure of $μ$ is absolutely continuous. The constant $2$ is optimal, since the measure is singular when $h_{\\mathrm{RW}}<2χ$. Second, the hittin",
-      "published": "2026-12-22T14:28:48Z",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+      "published": "2026-12-23T18:59:41Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "math.DS"
+        "cs.CL",
+        "cs.SE"
       ],
-      "url": "https://arxiv.org/abs/2612.37168v1",
+      "url": "https://arxiv.org/abs/2612.39766v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -1286,18 +1170,18 @@
       }
     },
     {
-      "id": "17c782d85135805b",
+      "id": "940a43583e2b306a",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets",
-      "summary": "Moving a fleet from ML-KEM to its code-based backup, HQC, can push its TLS gateways into metastable failure: devices abandon attempts the gateway keeps computing, and retries sustain the backlog. We measure this on nginx, Apache and bare-metal ARM gateways, model it and test remedies against predictions recorded and hashed before each test; later sessions were also third-party time-stamped. Work conservation gives a sufficient no-timeout deadline for an idealized single-core fluid gateway, and a",
-      "published": "2026-12-22T14:18:09Z",
+      "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+      "summary": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. How to make the best use of a limited query budget, namely which units to query and how to use the resulting synthetic labels, remains lar",
+      "published": "2026-12-23T18:58:51Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.NI",
-        "cs.CR"
+        "stat.ME",
+        "stat.ML"
       ],
-      "url": "https://arxiv.org/abs/2612.37141v1",
+      "url": "https://arxiv.org/abs/2612.39758v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -1306,37 +1190,138 @@
       }
     },
     {
-      "id": "0089f146a0604395",
+      "id": "85c8267c9a984e2f",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Tools for Thought: AI Tools for Evolving Thinking in Evolving Environments",
-      "summary": "AI-based tools for thought (TfT) are often designed and evaluated with a focus on immediate interactions and near-term cognitive impacts. Yet many pressing concerns about AI and human cognition unfold over longer time horizons---for example, deskilling, never-skilling, and longer-term effects on human work, collaboration, and communication. Building on the CHI 2025 and 2026 TfT workshops, which mapped the field of TfT and moved toward operationalisation, this third edition asks how we can design",
-      "published": "2026-12-22T14:09:36Z",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks",
+      "published": "2026-12-23T18:58:02Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.HC"
-      ],
-      "url": "https://arxiv.org/abs/2612.37122v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "397ffcf24a897a8d",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "SPOTCAP: Unified End-to-End Event Spotting and Captioning for Tennis Videos",
-      "summary": "Automatically analyzing broadcast tennis requires both the precise localization of fast events and the generation of rich natural-language commentary. Precise Event Spotting (PES) models capture high-frame-rate dynamics but are restricted to a fixed set of classes, whereas Video-LLMs produce fluent descriptions but operate at low frame rates. Recent tennis-specific methods combine the two through decoupled pipelines, in which an external spotter serializes detected events into text for a Video-L",
-      "published": "2026-12-22T14:09:14Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV",
         "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.37121v1",
+      "url": "https://arxiv.org/abs/2612.39754v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "c7a23370d6f46f0f",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Tight examples for the Szemerédi--Trotter theorem",
+      "summary": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a projective transformation.   We show that this construction is part of a 2-dimensional family of tight ",
+      "published": "2026-12-23T18:57:00Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.CO",
+        "math.MG"
+      ],
+      "url": "https://arxiv.org/abs/2612.39750v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "8e8750760a90dc26",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to ",
+      "published": "2026-12-23T18:56:11Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "physics.chem-ph",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.39749v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "dd8f506503cbd667",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its",
+      "published": "2026-12-23T18:54:28Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.39747v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "77bbbb3758b18498",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "ALBUM: Asset Localization By Unified Matching",
+      "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-level spatial understanding. The model aggregates multi-view visual and geometric features into a sha",
+      "published": "2026-12-23T18:52:55Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.39740v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d26f8b77d45d4ad4",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet inte",
+      "published": "2026-12-23T18:48:25Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.DC",
+        "cs.AR",
+        "cs.LG",
+        "cs.OS"
+      ],
+      "url": "https://arxiv.org/abs/2612.39729v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "650c4a1e11ae81fc",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden stat",
+      "published": "2026-12-23T18:46:32Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.39723v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
