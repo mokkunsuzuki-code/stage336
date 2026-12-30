@@ -1,10 +1,162 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-29T06:26:24.588080+00:00",
+  "generated_at": "2026-12-30T05:32:03.389629+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 69,
+  "item_count": 70,
   "items": [
+    {
+      "id": "f037168897d7f49e",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[python-arango] python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+      "summary": "",
+      "published": "2026-12-29T23:53:56.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-p3g4-mcgr-866r",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "4b6dbc343ae966e6",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[pyarrow] Brotli: Out-of-bounds write in the Brotli decoder (\"Node2Shell\") also affects the PyPI Brotli package",
+      "summary": "",
+      "published": "2026-10-22T15:32:49.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-9v8h-qqgm-4m35",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "38338c390af30660",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[bleach] Bleach linkify(parse_email=True) CPU exhaustion via unbounded email regex scanning",
+      "summary": "",
+      "published": "2026-06-16T14:07:30.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-g75f-g53v-794x",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "85f4e94d4955c881",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[uproot] Uproot: Code Injection via TStreamerInfo Metadata",
+      "summary": "",
+      "published": "2026-12-29T20:59:43.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-6946-mq52-g438",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "b19f0608090fe0da",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[uproot] Duplicate Advisory: Code Injection via TStreamerInfo Metadata",
+      "summary": "",
+      "published": "2026-07-18T15:31:48.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-98vv-9pqj-g87v",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "3eeea1e62bab8273",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[apache-airflow-providers-fab] Apache Airflow FAB auth manager has an Improper Privilege Management issue",
+      "summary": "",
+      "published": "2026-07-13T18:30:50.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-fx25-85xr-cgxm",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "bfe5cc82bffea575",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[apache-airflow-providers-git] Apache Airflow Git provider runs its git-over-SSH operations with `StrictHostKeyChecking=no` by default",
+      "summary": "",
+      "published": "2026-07-13T18:30:50.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-vw6g-9hpf-v3cq",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "e49ddd43d5ecfbd7",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[apache-gravitino] Apache Gravitino JobManager has Authenticated SSRF",
+      "summary": "",
+      "published": "2026-07-13T12:35:01.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-q28r-579j-9qxq",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "cda2cbe982251254",
       "source": "github-advisory-pip",
@@ -234,169 +386,17 @@
       }
     },
     {
-      "id": "7fcd306ed3b2214b",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[apache-airflow] Apache Airflow connections API exposes Apprise configuration credentials",
-      "summary": "",
-      "published": "2026-11-09T12:31:38.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-59x3-x3hh-x23q",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "e136849a5057ac41",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[apache-airflow-core] Apache Airflow connections API exposes Apprise configuration credentials",
-      "summary": "",
-      "published": "2026-11-09T12:31:38.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-59x3-x3hh-x23q",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a91a3a1a8c9926a0",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[apache-airflow-providers-sftp] Apache Airflow SSH and SFTP providers disable host-key verification by default",
-      "summary": "",
-      "published": "2026-10-16T00:31:59.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-p86c-663x-5pxq",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f5cde67fc98da270",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[apache-airflow-providers-ssh] Apache Airflow SSH and SFTP providers disable host-key verification by default",
-      "summary": "",
-      "published": "2026-10-16T00:31:59.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-p86c-663x-5pxq",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "9bc44458214f1677",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[snowflake-core] Snowflake Python API vulnerable to confused-deputy privilege escalation through path traversal and HTTP parameter pollution",
-      "summary": "",
-      "published": "2026-08-12T06:30:51.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-qfpg-v669-8p3h",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "bc56b4eb2dcfebc7",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[zeep] zeep: XML Signature Wrapping in WS-Security signature verification",
-      "summary": "",
-      "published": "2026-12-22T19:48:55.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "7f3fbfc246bb1a71",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[zeep] Duplicate Advisory: XML Signature Wrapping in WS-Security signature verification",
-      "summary": "",
-      "published": "2026-12-11T21:32:52.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6552-jmpc-7cjf",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a6df486c07ef3bc3",
-      "source": "github-advisory-pip",
-      "category": "software-advisory",
-      "title": "[snowflake-connector-python] Snowflake drivers: Workload identity attestation generated before login host validation",
-      "summary": "",
-      "published": "2026-12-22T19:45:53.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "96763c51878cb222",
+      "id": "90798657e8044b14",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[node-forge] Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+      "title": "[html-minifier-terser] HTML Minifier: Template injection through escaped template delimiters that minification decodes",
       "summary": "",
-      "published": "2026-12-28T21:49:22.000Z",
+      "published": "2026-12-30T00:52:20.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
+      "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -405,17 +405,17 @@
       }
     },
     {
-      "id": "6ab7124147149bdb",
+      "id": "82e2fc75bc97290d",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[node-forge] Forge: Host name check of forge.http ignores the names in subjectAltName",
+      "title": "[html-minifier-next] HTML Minifier: Template injection through escaped template delimiters that minification decodes",
       "summary": "",
-      "published": "2026-12-28T21:48:26.000Z",
+      "published": "2026-12-30T00:52:20.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+      "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -424,17 +424,17 @@
       }
     },
     {
-      "id": "6e9ffd40f02fc497",
+      "id": "f0fc31a9d0872f0c",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[node-forge]  Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+      "title": "[html-minifier] HTML Minifier: Template injection through escaped template delimiters that minification decodes",
       "summary": "",
-      "published": "2026-12-28T21:29:37.000Z",
+      "published": "2026-12-30T00:52:20.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+      "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -443,17 +443,17 @@
       }
     },
     {
-      "id": "f7391459dc17d3dd",
+      "id": "ec3b626a8e4239ad",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[node-forge] Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+      "title": "[html-minifier-terser] HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
       "summary": "",
-      "published": "2026-12-28T21:28:48.000Z",
+      "published": "2026-12-30T00:51:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
+      "url": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -462,17 +462,17 @@
       }
     },
     {
-      "id": "94b8682d35e35883",
+      "id": "306dad464fcc9ce6",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[ghost] Ghost: Stored XSS via Embed Card Previews",
+      "title": "[html-minifier-next] HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
       "summary": "",
-      "published": "2026-10-07T20:43:05.000Z",
+      "published": "2026-12-30T00:51:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-69qc-f5m6-889c",
+      "url": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -481,17 +481,17 @@
       }
     },
     {
-      "id": "4dd36596dd2c1ee1",
+      "id": "4d5900af210fc4c0",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[ghost] Ghost: Remote Code Execution via Bookmark Card Images",
+      "title": "[html-minifier] HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
       "summary": "",
-      "published": "2026-10-07T20:43:08.000Z",
+      "published": "2026-12-30T00:51:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-788w-68h3-cvxp",
+      "url": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -500,17 +500,17 @@
       }
     },
     {
-      "id": "8995454921a2e884",
+      "id": "702faa49dc775a9c",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[vnu-jar] Validator has remote code execution in the checker service through request-supplied schemas",
+      "title": "[node-forge] Forge: pem.decode() reads a different PEM message than other parsers",
       "summary": "",
-      "published": "2026-12-28T20:30:37.000Z",
+      "published": "2026-12-30T00:50:51.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+      "url": "https://github.com/advisories/GHSA-2c5r-wgj8-9fr5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -519,17 +519,17 @@
       }
     },
     {
-      "id": "bc9e00e0b5d37781",
+      "id": "2001247043057c3e",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[node-forge] Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+      "title": "[node-forge] Forge: Denial of service via many signature checks in certificate chain verification",
       "summary": "",
-      "published": "2026-12-28T20:08:10.000Z",
+      "published": "2026-12-30T00:49:31.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+      "url": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -538,17 +538,17 @@
       }
     },
     {
-      "id": "0087aa9116d7db19",
+      "id": "fe5e1f78f49cd585",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[tapflow] Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+      "title": "[node-forge] Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
       "summary": "",
-      "published": "2026-12-28T19:09:33.000Z",
+      "published": "2026-12-30T00:48:15.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+      "url": "https://github.com/advisories/GHSA-gf9w-p28v-g2cc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -557,17 +557,17 @@
       }
     },
     {
-      "id": "8a66b45524a0abe4",
+      "id": "1697cf1163f9051e",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@tapflowio/relay] Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+      "title": "[node-forge] Forge: TLS client certificate requirement bypass via session resumption",
       "summary": "",
-      "published": "2026-12-28T19:09:33.000Z",
+      "published": "2026-12-30T00:47:04.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+      "url": "https://github.com/advisories/GHSA-w9q8-q27m-pgqx",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -576,17 +576,17 @@
       }
     },
     {
-      "id": "d4b3e963d3732d78",
+      "id": "ed3e97eb0102e49b",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@tapflowio/relay] Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+      "title": "[node-forge] Forge: TLS server certificate verification bypass via sessions of other hosts",
       "summary": "",
-      "published": "2026-12-28T18:43:56.000Z",
+      "published": "2026-12-30T00:46:16.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+      "url": "https://github.com/advisories/GHSA-wh4r-fjr5-fj52",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -595,17 +595,17 @@
       }
     },
     {
-      "id": "99d5126e882acd35",
+      "id": "22890760cd559778",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[tapflow] Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+      "title": "[node-forge] Forge: TLS certificate verification bypass when replies are processed synchronously",
       "summary": "",
-      "published": "2026-12-28T18:43:56.000Z",
+      "published": "2026-12-30T00:45:55.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+      "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -614,17 +614,17 @@
       }
     },
     {
-      "id": "498e9369cadf4a54",
+      "id": "9ee9e15414c25e16",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[tapflow] Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+      "title": "[node-forge] Forge: Denial of service via long host names in X.509 name constraint checks",
       "summary": "",
-      "published": "2026-12-28T18:43:11.000Z",
+      "published": "2026-12-30T00:45:06.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+      "url": "https://github.com/advisories/GHSA-54mv-5qqw-jjmg",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -633,17 +633,17 @@
       }
     },
     {
-      "id": "cf6041a1bd787369",
+      "id": "958f7d216fd21596",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@tapflowio/relay] Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+      "title": "[tar] node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist",
       "summary": "",
-      "published": "2026-12-28T18:43:11.000Z",
+      "published": "2026-12-30T00:44:21.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+      "url": "https://github.com/advisories/GHSA-h4px-73qx-fmc4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -652,17 +652,17 @@
       }
     },
     {
-      "id": "262e5d05624b37ea",
+      "id": "f8b3ec55e269fa28",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[node-forge] Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+      "title": "[html-minifier-terser] HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
       "summary": "",
-      "published": "2026-12-28T18:16:54.000Z",
+      "published": "2026-12-30T00:43:42.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
+      "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -671,17 +671,17 @@
       }
     },
     {
-      "id": "e5a9f0ee8f91d5b1",
+      "id": "decbe4cbfd0e53f9",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[node-forge] Forge: Certificates can be changed without invalidating their signature through another encoding",
+      "title": "[html-minifier-next] HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
       "summary": "",
-      "published": "2026-12-28T17:00:10.000Z",
+      "published": "2026-12-30T00:43:42.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-4f24-j528-49r3",
+      "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -690,17 +690,17 @@
       }
     },
     {
-      "id": "67ec9b264cbc09a9",
+      "id": "06d2191ccff847dc",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[openapi-typescript-codegen] openapi-typescript-codegen generates executable JavaScript from unescaped OpenAPI strings",
+      "title": "[html-minifier] HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
       "summary": "",
-      "published": "2026-10-10T15:30:23.000Z",
+      "published": "2026-12-30T00:43:42.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-3pr5-x7xf-mg4g",
+      "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -709,17 +709,17 @@
       }
     },
     {
-      "id": "73255453dd436b9a",
+      "id": "9948277d2fceb6bc",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[axios] Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL",
+      "title": "[minimatch] minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
       "summary": "",
-      "published": "2026-12-04T03:30:59.000Z",
+      "published": "2026-12-30T00:40:10.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-26pv-57r2-4g6r",
+      "url": "https://github.com/advisories/GHSA-p9q2-3w37-w9wr",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -728,17 +728,36 @@
       }
     },
     {
-      "id": "78ad6378a66bd980",
+      "id": "c863ea4c6495b877",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[@novu/application-generic] Novu: Environment-scoped API keys can read sibling-environment workflows",
+      "title": "[tar] node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()",
       "summary": "",
-      "published": "2026-12-23T19:16:05.000Z",
+      "published": "2026-12-30T00:37:53.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
+      "url": "https://github.com/advisories/GHSA-q375-c72j-q2hj",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "e5ca31e86ab77a21",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[vite-plus] Vite+: Code execution via project registry settings forwarded by npm",
+      "summary": "",
+      "published": "2026-12-30T00:21:53.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-wjh6-3hx9-jchm",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -1131,74 +1150,17 @@
       }
     },
     {
-      "id": "3dce4fdf144bf763",
+      "id": "8ae74d7cfeb4df79",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
-      "summary": "Long-term memory enables personalized language agents to accumulate user knowledge through ongoing interactions. Reliable memory management also requires selective forgetting: suppressing information and its subsequent influence according to user intent, temporal validity, and long-term value, while preserving valid memories. Existing evaluations emphasize recall and temporal updating, leaving retrieval exposure, indirect leakage, residual behavioral influence, and non-target retention insuffici",
-      "published": "2026-12-28T02:56:46Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.44150v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "13ff98228456038d",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "IncluESD: Towards Inclusive Emotional Support Dialogue Systems",
-      "summary": "Emotional support dialogue systems need to understand not only individuals' emotional experiences but also whether cultural factors shape their concerns and support needs. However, cultural relevance is not always evident from dialogue: overlooking relevant cultural factors may lead to inadequate support, while making unsupported cultural assumptions may result in inappropriate responses.To address this challenge, we propose a structured framework for culturally calibrated emotional support, whi",
-      "published": "2026-12-28T02:53:25Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2612.44147v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "ae3d368ab79e24c6",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Latent Hermite Interpolation for AIS Trajectory Reconstruction with Kinematic Constraints",
-      "summary": "While deep learning has significantly advanced maritime route optimization and safety, frequent signal interruptions in Automatic Identification System (AIS) data degrade the performance of trajectory-dependent tasks. Existing imputation approaches face a fundamental trade-off: conventional interpolation methods fail to preserve geometric and kinematic constraints, whereas deep learning models capture complex patterns but often generate physically inconsistent trajectories. To address this limit",
-      "published": "2026-12-28T02:16:49Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.44115v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a28c6e09830dd059",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "1080p Video Transmission at 1 kbps",
-      "summary": "Conventional video codecs exploit spatial and temporal redundancy but make limited use of generative priors at the receiver. Within the AI Flow framework, we propose action-driven generative transmission. The sender transmits sparse visual references together with actions -- compact signals that describe how the scene evolves. In our implementation, RGB keyframes establish the visual state of the scene, while a compressed sequence of monocular depth maps serves as an action proxy. At the receive",
-      "published": "2026-12-28T02:12:13Z",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where th",
+      "published": "2026-12-29T18:59:57Z",
       "impact_scope": "metadata-only",
       "tags": [
         "cs.CV"
       ],
-      "url": "https://arxiv.org/abs/2612.44113v1",
+      "url": "https://arxiv.org/abs/2612.47191v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -1207,17 +1169,18 @@
       }
     },
     {
-      "id": "79a6b5a89cdf5c03",
+      "id": "2a4128795456b9b9",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Constant-Cost Randomized Communication: Monochromatic Rectangles and Sign-Rank",
-      "summary": "We construct an $n$-bit XOR communication problem with constant randomized communication complexity whose largest monochromatic rectangle has density at most $2^{-Ω(n^{1/4})}$ and whose sign-rank is $Ω(n/\\log n)$, nearly matching the general $O(n)$ upper bound. Our construction builds on the rank-one problem of Sherstov and Storozhenko (FOCS 2024).   Our results give strong quantitative answers to several questions in communication complexity. In particular, constant-cost randomized protocols ca",
-      "published": "2026-12-28T02:10:14Z",
+      "title": "TESS Eclipsing Binary Stars. II. 50,000+ Eclipsing Binaries in Full-Frame Images from Sectors 1--26",
+      "summary": "We present a catalog of eclipsing binaries detected in the full-frame images (FFIs) of Sectors 1--26 of the Transiting Exoplanet Survey Satellite (TESS). Candidates from a quasi-periodic eclipse search of FFI light curves to a TESS magnitude T~15 were triaged and vetted, and we determine ephemerides for those with periods up to 13 days. For each object we estimate the probability that its eclipse comes from the named star using pixel level tests, with a probability below 1% or above 99% for near",
+      "published": "2026-12-29T18:54:12Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "cs.CC"
+        "astro-ph.SR",
+        "astro-ph.EP"
       ],
-      "url": "https://arxiv.org/abs/2612.44110v1",
+      "url": "https://arxiv.org/abs/2612.47172v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -1226,93 +1189,158 @@
       }
     },
     {
-      "id": "7d64dd9fb74f3f1a",
+      "id": "c14badc613afa83b",
       "source": "arxiv-ai-security",
       "category": "research",
-      "title": "Uniformly bounded forms and equidistributed forms on the modular surface",
-      "summary": "We present two constructions of holomorphic cusp forms of weight $k$ on the modular surface. First, we construct orthonormal cusp forms that are uniformly bounded on the entire fundamental domain, including the cusp, as $k\\to\\infty$. They span a subspace whose dimension is at least $99.2\\%$ of the dimension of the space of cusp forms. In contrast, the sup norms of Hecke eigenforms grow with $k$, and every orthonormal basis contains a cusp form whose sup norm is at least of order $k^{\\frac14}$. S",
-      "published": "2026-12-28T02:00:41Z",
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, Fe",
+      "published": "2026-12-29T18:48:09Z",
       "impact_scope": "metadata-only",
       "tags": [
-        "math.NT"
-      ],
-      "url": "https://arxiv.org/abs/2612.44101v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4ba2b408a677c7aa",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Characterizations of Coxeter arrangements",
-      "summary": "Let $\\mathcal{A}$ be a finite arrangement of linear hyperplanes. We prove that $\\mathcal{A}$ is a Coxeter arrangement if all the regions of $\\mathcal{A}$ are isometric, or if all the regions are cones with the same solid angle. These provide characterizations for Coxeter arrangements.   This paper is the result of digesting an AI-generated proof.",
-      "published": "2026-12-28T01:56:02Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "math.CO"
-      ],
-      "url": "https://arxiv.org/abs/2612.44099v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "ccd38e8556e84ac2",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "ArchLean: Formally Verified Multi-Resolution Simulation and Auditing for Pre-RTL Computer Architecture",
-      "summary": "Pre-RTL architecture exploration relies on multi-resolution (zoom-in/zoom-out) simulation, modeling a focal block in cycle detail while folding surrounding memory and fabric layers into coarse approximations. When custom C++ or Python simulators act as both design and evaluator, two silent failures undermine conclusions: conservation collapse (negative times, phantom bandwidth, dropped tensors) and granularity overdraft from unmodeled contention.   We present ArchLean, a postulate-driven Lean 4 ",
-      "published": "2026-12-28T01:54:54Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.AR"
-      ],
-      "url": "https://arxiv.org/abs/2612.44098v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c38ebab040f6ed20",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "HollowReset: Semantics-Preserving Attacks on Dynamic Qubit-Reuse Compilers",
-      "summary": "Dynamic quantum circuits rely on mid-circuit measurement and classical feed-forward to recycle physical qubits mid-execution. Users who delegate this optimization to an untrusted compiler typically validate the compiled binary through noiseless output-equivalence checking. We show that a malicious quantum compiler can exploit this verification boundary to preserve ideal circuit correctness while deliberately reducing execution reliability on real hardware. We present STALE, a malicious qubit-reu",
-      "published": "2026-12-28T01:39:49Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR"
-      ],
-      "url": "https://arxiv.org/abs/2612.44092v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a764440bd4ae4ad3",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Cross-Cultural Understanding and Cultural Alignment in Large Language Models: Evaluation References, Adaptation Mechanisms, and Communication Outcomes",
-      "summary": "Large language models (LLMs) are increasingly used to explain cultural information, generate cross-cultural content, moderate online platforms, and support interpersonal communication. However, agreement between a model and the majority responses of a cultural group does not necessarily mean that the model understands the intentions of a particular interlocutor. This critical narrative review synthesizes recent research on cultural data construction, task-based evaluation, cultural adaptation, a",
-      "published": "2026-12-28T01:37:01Z",
-      "impact_scope": "metadata-only",
-      "tags": [
+        "cs.LG",
         "cs.AI"
       ],
-      "url": "https://arxiv.org/abs/2612.44091v1",
+      "url": "https://arxiv.org/abs/2612.47157v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f2d3fcf05d4987e9",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "PhaseRetrieval: a Lean 4 library",
+      "summary": "We introduce a Lean 4 library for the theory of phase retrieval and stable phase retrieval across its various settings and formulations. Its main goal is to support and simplify the formalization of research papers by providing a carefully designed body of shared definitions and results. This is done following a semiautoformalization approach: LLMs are used to propose code, which is carefully reviewed and usually refined by humans, who make the major decisions about the library's mathematical co",
+      "published": "2026-12-29T18:48:05Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.FA"
+      ],
+      "url": "https://arxiv.org/abs/2612.47156v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "5be871c48b5b64d8",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve de",
+      "published": "2026-12-29T18:47:22Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2612.47153v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "87188dd582a87a44",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
+      "summary": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} reliability, while strict partitioning wastes resources. To address this challenge, we present \\name, a full-stack resource management framework for AI-RAN that jointly addresses flexible workload placement and \\gpu resource allocation across heterogeneous edge c",
+      "published": "2026-12-29T18:45:40Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.DC",
+        "cs.NI"
+      ],
+      "url": "https://arxiv.org/abs/2612.47152v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "72e94f050885c931",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Weak majorization and sharp commutator inequalities for powers of positive operators",
+      "summary": "Let $A,B,X$ be bounded operators on a separable complex Hilbert space, with $A,B\\geq aI$ for some $a\\geq 0$ and $X\\neq 0$. For $0<r<1$ we prove that $$ |A^rX-XB^r|\\prec_w \\|X\\|\\!\\left(\\!\\left(aI+\\frac{|AX-XB|}{\\|X\\|}\\right)^{\\!r}-a^rI\\right), $$ where $\\prec_w$ denotes weak majorization of the corresponding sequences of approximation numbers.   For $a=0$, this majorization proves the conjecture of Bhatia and Kittaneh [SIAM J. Matrix Anal. Appl. 18 (1997), 258-263] for fractional powers and all u",
+      "published": "2026-12-29T18:44:22Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.FA"
+      ],
+      "url": "https://arxiv.org/abs/2612.47149v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "2e2edbc80be776ca",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we int",
+      "published": "2026-12-29T18:44:12Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.47147v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "6c1bcb450c105394",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while o",
+      "published": "2026-12-29T18:35:23Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.47136v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "895d7712cfd649ea",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\\mathrm{spec} \\sim 7.5-14.5$ from full-depth JWST/MIRI imaging",
+      "summary": "We characterise the stellar mass assembly of galaxies during the first $\\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $μ$m, combining all publicly available observations and 1.1-4.4 $μ$m NIRCam imaging across six legacy fields. Our sample includes 185 spectroscopically confirmed galaxies at $z \\sim 7.5-14.5$. At these redshifts MIRI probes the rest-frame optical, which constrains the stellar mass. We median stack the sample in bins of redshift and absolute UV magnitude ($M_\\mathrm{U",
+      "published": "2026-12-29T18:34:11Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.47134v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
